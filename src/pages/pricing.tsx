@@ -71,7 +71,7 @@ const PLANS: Plan[] = [
     name: 'Scale',
     price: '$100',
     period: '/month',
-    tagline: 'For high-volume commercial use.',
+    tagline: 'For a product in daily production use.',
     features: [
       '10,000 requests a month',
       'Keeps working up to 12,000, then refused until the 1st',
@@ -85,10 +85,26 @@ const PLANS: Plan[] = [
 ];
 
 // Shown as a wide banner under the four plans rather than a fifth card.
+const ENQUIRY_BODY = [
+  'Company:',
+  'What you are building:',
+  'Expected requests a month:',
+  'Do you need bulk extracts, invoicing or annual terms?',
+].join('\n\n');
+const ENQUIRY_URL = `mailto:support@overturemapsapi.com?subject=${encodeURIComponent(
+  'Overture Maps API: enterprise enquiry',
+)}&body=${encodeURIComponent(ENQUIRY_BODY)}`;
+
 const CUSTOM = {
-  title: 'Need more than 10,000 requests a month?',
-  body: 'We can size monthly volume to your use, with a commercial licence and terms and invoicing that suit your organisation.',
-  cta: { label: 'Contact us', href: '/contact' },
+  title: 'Enterprise and custom volume',
+  body: 'For teams running the API in production, or keeping their own copy of the data up to date.',
+  points: [
+    'Monthly volume sized to your use, with overage billed rather than refused',
+    'Bulk extracts by country, category or brand, delivered as files',
+    'Annual or monthly terms, invoicing and payment by bank transfer',
+    'A named contact for your team',
+  ],
+  cta: { label: 'Talk to us', href: ENQUIRY_URL },
 };
 
 const FAQ: { q: string; a: React.ReactNode }[] = [
@@ -107,11 +123,10 @@ const FAQ: { q: string; a: React.ReactNode }[] = [
     a: (
       <>
         Requests keep working past the allowance, with an <code>X-Quota-Warning</code> header, up to each plan&apos;s
-        refusal point: 200 on Free, 1,200 on Premium, 4,800 on Growth and 12,000 on Scale. These apply from
-        1 December 2026; until then the paid plans stop at 2,000, 6,000 and 20,000. Requests are then refused
+        refusal point: 200 on Free, 1,200 on Premium, 4,800 on Growth and 12,000 on Scale. Requests are then refused
         with a <code>429</code> until 00:00 UTC on the 1st of next month. That margin is room to upgrade, not a
         second allowance. You can upgrade at any time from your <Link href={UPGRADE_URL}>account</Link> and the
-        limit lifts within a minute.
+        limit lifts within a minute. Enterprise plans are not cut off: usage above the agreed volume is billed.
       </>
     ),
   },
@@ -159,7 +174,13 @@ const FAQ: { q: string; a: React.ReactNode }[] = [
   },
   {
     q: 'How is billing handled?',
-    a: <>Paid plans are billed monthly in US dollars through Stripe, plus tax where it applies.</>,
+    a: (
+      <>
+        Paid plans are billed monthly in US dollars through Stripe, plus tax where it applies. Enterprise plans
+        can be invoiced in advance, monthly or annually, and paid by card or bank transfer.{' '}
+        <Link href={ENQUIRY_URL}>Get in touch</Link> to set this up.
+      </>
+    ),
   },
 ];
 
@@ -220,11 +241,22 @@ export default function Pricing(): JSX.Element {
               {CUSTOM.title}
             </Heading>
             <p className={styles.customBody}>{CUSTOM.body}</p>
+            <ul className={styles.customPoints}>
+              {CUSTOM.points.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
           </div>
           <Link className="button button--secondary button--lg" href={CUSTOM.cta.href}>
             {CUSTOM.cta.label}
           </Link>
         </div>
+
+        <p className={styles.trust}>
+          <Link to="/terms">Terms</Link> · <Link to="/privacy-policy">Privacy</Link> ·{' '}
+          <Link to="/terms#attribution">Data licence and attribution</Link> ·{' '}
+          <Link href="https://github.com/thatapicompany/overture-maps-api">Open source</Link>
+        </p>
 
         <section className={styles.faq}>
           <Heading as="h2">Questions</Heading>
