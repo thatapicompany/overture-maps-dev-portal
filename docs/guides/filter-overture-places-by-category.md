@@ -1,5 +1,7 @@
 ---
 sidebar_position: 6
+sidebar_custom_props:
+  image: /img/guides/filter-overture-places-by-category.png
 title: Filter Overture places by category
 description: Choose the right category filter for Overture Maps places. How the taxonomy filter matches a whole branch, how categories matches exact values and basic_category, how to combine them, and the gotchas. Worked example around Tompkins Square Park, New York.
 keywords:

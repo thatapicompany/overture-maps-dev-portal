@@ -1,5 +1,7 @@
 ---
 sidebar_position: 4
+sidebar_custom_props:
+  image: /img/guides/profile-a-neighbourhood.png
 title: Profile a neighbourhood with Overture places data
 description: Get the category mix of any neighbourhood from the Overture Maps API. Count places by category inside a radius, roll them up into Overture's 13 top-level taxonomy groups, and compare two areas. Worked example in Soho and Canary Wharf, London.
 keywords:

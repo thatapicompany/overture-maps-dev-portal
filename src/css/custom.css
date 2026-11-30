@@ -28,3 +28,94 @@
   --ifm-color-primary-lightest: #4fddbf;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
+
+/* Navbar: sign-in link, "Get API key" button, and icon-only community links */
+.navbar-cta {
+  margin-left: 0.5rem;
+  padding: 0.35rem 0.9rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+.navbar-cta:hover {
+  color: #fff;
+}
+
+.navbar-signin,
+.navbar-cta {
+  white-space: nowrap;
+}
+
+/* These go to the account app, not off-site, so no external-link arrow. */
+.navbar-signin svg,
+.navbar-cta svg,
+.navbar-icon-link svg {
+  display: none;
+}
+
+.navbar-icon-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navbar-icon-link::before {
+  content: '';
+  width: 22px;
+  height: 22px;
+  background-color: var(--ifm-navbar-link-color);
+  -webkit-mask: var(--navbar-icon) center / contain no-repeat;
+  mask: var(--navbar-icon) center / contain no-repeat;
+  transition: background-color 0.15s ease;
+}
+
+.navbar-icon-link:hover::before {
+  background-color: var(--ifm-navbar-link-hover-color);
+}
+
+.navbar-icon-link--github {
+  --navbar-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z'/%3E%3C/svg%3E");
+}
+
+.navbar-icon-link--discord {
+  --navbar-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.5 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1c-.7-.3-1.4-.6-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7ZM8 15.3c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.5 8 10.5s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z'/%3E%3C/svg%3E");
+}
+
+/* Desktop: icons only. The mobile menu keeps the words. */
+@media (min-width: 997px) {
+  .navbar-icon-link__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
+/* Mobile menu: put the button on its own line with breathing room. */
+@media (max-width: 996px) {
+  .menu__link.navbar-cta {
+    display: block;
+    margin: 0.75rem 0.75rem 0;
+    padding: 0.6rem 1rem;
+    text-align: center;
+  }
+}
+
+/* Keep every navbar item on one line, and drop the site title next to the
+   logo on mid-width screens so the menu fits before it collapses. */
+.navbar__item {
+  white-space: nowrap;
+}
+
+@media (min-width: 997px) and (max-width: 1240px) {
+  .navbar__title {
+    display: none;
+  }
+
+  .navbar__item {
+    padding-left: 0.55rem;
+    padding-right: 0.55rem;
+  }
+}

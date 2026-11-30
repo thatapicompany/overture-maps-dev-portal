@@ -1,5 +1,7 @@
 ---
 sidebar_position: 1
+sidebar_custom_props:
+  image: /img/guides/build-a-local-business-directory.png
 ---
 
 # Build a local business directory

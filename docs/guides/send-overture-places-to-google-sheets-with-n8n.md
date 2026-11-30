@@ -1,5 +1,7 @@
 ---
 sidebar_position: 1.7
+sidebar_custom_props:
+  image: /img/guides/send-overture-places-to-google-sheets-with-n8n.png
 title: Send Overture places to Google Sheets with n8n
 description: Build an n8n workflow that pulls every business of one category in an area from the Overture Maps API and appends it to a Google Sheet. No code, four nodes.
 keywords:

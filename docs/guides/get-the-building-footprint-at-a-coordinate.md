@@ -1,5 +1,7 @@
 ---
 sidebar_position: 1.6
+sidebar_custom_props:
+  image: /img/guides/get-the-building-footprint-at-a-coordinate.png
 title: Get the building footprint and address at a coordinate
 description: Look up the Overture building footprint, height, floors and nearest address for any latitude and longitude with two API calls. For roofing, solar, insurance and property tools.
 keywords:

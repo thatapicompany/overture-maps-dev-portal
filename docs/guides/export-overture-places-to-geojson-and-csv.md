@@ -1,5 +1,7 @@
 ---
 sidebar_position: 5
+sidebar_custom_props:
+  image: /img/guides/export-overture-places-to-geojson-and-csv.png
 title: Export Overture places to GeoJSON and CSV
 description: Save Overture Maps places as a GeoJSON file for QGIS, kepler.gl or geojson.io, and as a CSV for spreadsheets. No GeoParquet downloads, no DuckDB. Worked example with bakeries in Le Marais, Paris.
 keywords:

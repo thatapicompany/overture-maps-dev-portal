@@ -1,5 +1,7 @@
 ---
 sidebar_position: 1.5
+sidebar_custom_props:
+  image: /img/guides/build-a-business-list-by-category.png
 title: Build a business list by category and area
 description: Use the Overture Maps API to list every business of one kind in a city or a country, with phone numbers and websites, and save it as a CSV. Worked example with plumbers in London.
 keywords:
