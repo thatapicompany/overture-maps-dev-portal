@@ -118,46 +118,59 @@ const config: Config = {
         src: 'img/api-sq.png',
       },
       items: [
-        // Other navbar items
+        {to: '/explorer', label: 'Explorer', position: 'left'},
         {
-          sidebarId: 'demo',
-          to: '/explorer',
-          label: 'Explorer',
+          to: '/docs/category/guides',
+          label: 'Guides',
           position: 'left',
-        }/*,
-        {
-          to: '/embedpage',
-          label: 'Embedded Page',
-          position: 'left',
-        }*/,
-        {
-          type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
-          position: 'left',
-          label: 'Docs & Guides',
+          activeBaseRegex: '^/docs/(category/guides|guides/)',
         },
-        {to: '/business-listings-api', label: 'Business lists', position: 'left'},
+        {
+          to: '/docs/intro',
+          label: 'Docs',
+          position: 'left',
+          // Every docs page except the guides, which have their own item.
+          activeBaseRegex: '^/docs/(?!category/guides|guides/)',
+        },
+        {href: '/reference', label: 'API Reference', position: 'left'},
+        {
+          type: 'dropdown',
+          label: 'Use cases',
+          position: 'left',
+          items: [
+            {to: '/business-listings-api', label: 'Business lists'},
+            {to: '/building-footprints-api', label: 'Building footprints'},
+            {to: '/poi-data-api', label: 'POI data API'},
+            {to: '/google-places-api-alternative', label: 'Google Places alternative'},
+          ],
+        },
         {to: '/pricing', label: 'Pricing', position: 'left'},
         {to: '/blog', label: 'Blog', position: 'left'},
         {
-          href: '/reference',
-          label: 'API Reference',
-          position: 'left',
-        },
-        {
-          href: 'https://app.overturemapsapi.com',
-          label: 'Account',
-          position: 'right',
-        },
-        {
           href: 'https://discord.com/invite/SRaRFcQ7Yw',
-          label: 'Discord',
           position: 'right',
+          className: 'navbar-icon-link navbar-icon-link--discord',
+          'aria-label': 'Discord community',
+          html: '<span class="navbar-icon-link__label">Discord</span>',
         },
         {
           href: 'https://github.com/thatapicompany/overture-maps-api',
-          label: 'API GitHub',
           position: 'right',
+          className: 'navbar-icon-link navbar-icon-link--github',
+          'aria-label': 'API source code on GitHub',
+          html: '<span class="navbar-icon-link__label">GitHub</span>',
+        },
+        {
+          href: 'https://app.overturemapsapi.com',
+          label: 'Sign in',
+          position: 'right',
+          className: 'navbar-signin',
+        },
+        {
+          href: 'https://app.overturemapsapi.com',
+          label: 'Get API key',
+          position: 'right',
+          className: 'button button--primary navbar-cta',
         },
       ],
     },
@@ -170,6 +183,10 @@ const config: Config = {
             {
               label: 'Intro Guide',
               to: '/docs/intro',
+            },
+            {
+              label: 'Guides',
+              to: '/docs/category/guides',
             },
           ],
         },
@@ -208,7 +225,7 @@ const config: Config = {
           title: 'More',
           items: [
             {
-              label: 'Account',
+              label: 'Sign in',
               href: 'https://app.overturemapsapi.com',
             },
             {

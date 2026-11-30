@@ -1,5 +1,7 @@
 ---
 sidebar_position: 7
+sidebar_custom_props:
+  image: /img/guides/choose-a-min-confidence-for-overture-places.png
 title: Choose a min_confidence for Overture places
 description: Pick the right min_confidence threshold for Overture Maps places. What each threshold keeps and drops, why one address can hold thousands of records, when has_contact helps, and how to remove stacked points. Worked example around Covent Garden, London.
 keywords:

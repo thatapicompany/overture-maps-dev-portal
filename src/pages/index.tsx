@@ -66,8 +66,8 @@ function HomepageHeader() {
           <Link className={clsx('button button--lg', styles.ctaSecondary)} to="/explorer">
             Try the Explorer
           </Link>
-          <Link className={clsx('button button--lg', styles.ctaSecondary)} to="/docs/intro">
-            Docs & Guides
+          <Link className={clsx('button button--lg', styles.ctaSecondary)} to="/docs/category/guides">
+            Browse the guides
           </Link>
         </div>
         <p className={styles.licenceLine}>
@@ -190,6 +190,58 @@ function ExplorerPreview() {
   );
 }
 
+// Three guides to show what people build with the API. The full list lives
+// on the Guides page, which updates itself from the docs sidebar.
+const FEATURED_GUIDES = [
+  {
+    to: '/docs/guides/build-a-whats-near-me-feature',
+    title: 'Build a "what\'s near me" feature',
+    text: 'A nearby places feed with category chips and walking distances, around Bondi Beach.',
+    image: '/img/guides/whats-near-me-bondi.png',
+  },
+  {
+    to: '/docs/guides/export-overture-places-to-geojson-and-csv',
+    title: 'Export places to GeoJSON and CSV',
+    text: 'Get Overture places into QGIS, a spreadsheet or a web map without DuckDB.',
+    image: '/img/guides/export-overture-places-to-geojson-and-csv.png',
+  },
+  {
+    to: '/docs/guides/profile-a-neighbourhood',
+    title: 'Profile a neighbourhood',
+    text: 'The category mix of any area in one request, compared across two London districts.',
+    image: '/img/guides/profile-a-neighbourhood.png',
+  },
+];
+
+function GuidesSection() {
+  return (
+    <section className={styles.guides}>
+      <div className="container">
+        <Heading as="h2" className={styles.explorerTitle}>
+          Guides with code you can run
+        </Heading>
+        <p className={styles.explorerText}>
+          Step-by-step builds using the demo key, so every request works before you sign up.
+        </p>
+        <div className={styles.guideGrid}>
+          {FEATURED_GUIDES.map((guide) => (
+            <Link key={guide.to} to={guide.to} className={styles.guideCard}>
+              <img src={guide.image} alt="" loading="lazy" className={styles.guideImage} />
+              <span className={styles.guideBody}>
+                <strong>{guide.title}</strong>
+                <span>{guide.text}</span>
+              </span>
+            </Link>
+          ))}
+        </div>
+        <p>
+          <Link to="/docs/category/guides">See all guides</Link>
+        </p>
+      </div>
+    </section>
+  );
+}
+
 // For people who want the data as a file: choose a kind of business and a
 // country, see how many Overture has, and carry the choice into the account
 // app's export form.
@@ -225,6 +277,7 @@ export default function Home(): JSX.Element {
       <HomepageHeader />
       <main>
         <ExplorerPreview />
+        <GuidesSection />
         <ListSection />
         <div className="container" style={{ textAlign: 'center', marginTop: '20px' }}>
           <a href="https://overturemaps.org" target="_blank" rel="noopener noreferrer">

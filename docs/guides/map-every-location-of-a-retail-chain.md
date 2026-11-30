@@ -1,5 +1,7 @@
 ---
 sidebar_position: 2
+sidebar_custom_props:
+  image: /img/guides/map-every-location-of-a-retail-chain.png
 title: Map every location of a retail chain
 description: Use the OpenSource Overture Maps API to pull every location of a brand across a country as GeoJSON and drop it on a map — worked example maps all 2,334 Greggs in the UK.
 keywords:

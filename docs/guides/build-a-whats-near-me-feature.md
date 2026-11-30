@@ -1,5 +1,7 @@
 ---
 sidebar_position: 3
+sidebar_custom_props:
+  image: /img/guides/whats-near-me-bondi.png
 title: Build a "what's near me" feature
 description: Build a nearby places feed for a mobile or web app with the OpenSource Overture Maps API. Radius search, category chips, walking distances, and hiding closed or unreachable places. Worked example around Bondi Beach.
 keywords:

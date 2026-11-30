@@ -1,9 +1,9 @@
 {
   "label": "Guides",
-  "position": 5,
+  "position": 1.2,
   "collapsed": false,
   "link": {
-    "type": "generated-index",
-    "description": "Practical, end-to-end guides for common use cases."
+    "type": "doc",
+    "id": "guides/index"
   }
 }
