@@ -26,3 +26,11 @@ divisions:
   label: divisions
   permalink: /divisions
   description: Administrative boundaries - countries, regions, counties, localities and neighborhoods
+games:
+  label: games
+  permalink: /games
+  description: Games and playful projects built on Overture Maps data
+buildings:
+  label: buildings
+  permalink: /buildings
+  description: Building footprints, heights and roof shapes from the Overture buildings theme
