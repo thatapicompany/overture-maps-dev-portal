@@ -1,0 +1,8928 @@
+{
+ "vets-and-pet-services": [
+  {
+   "country": "US",
+   "places": 162996,
+   "withPhone": 156483,
+   "withWebsite": 125944,
+   "withEmail": 97720,
+   "categories": [
+    [
+     "veterinarian",
+     48707
+    ],
+    [
+     "pet_groomer",
+     35161
+    ],
+    [
+     "animal_or_pet_service",
+     23923
+    ],
+    [
+     "animal_shelter",
+     12391
+    ],
+    [
+     "pet_breeder",
+     8130
+    ],
+    [
+     "pet_boarding",
+     7533
+    ]
+   ],
+   "towns": [
+    [
+     "New York",
+     1052
+    ],
+    [
+     "Houston",
+     929
+    ],
+    [
+     "Los Angeles",
+     810
+    ],
+    [
+     "Chicago",
+     774
+    ],
+    [
+     "Phoenix",
+     630
+    ],
+    [
+     "Miami",
+     593
+    ],
+    [
+     "San Antonio",
+     583
+    ],
+    [
+     "Las Vegas",
+     580
+    ]
+   ],
+   "name": "United States",
+   "slug": "united-states"
+  },
+  {
+   "country": "GB",
+   "places": 56296,
+   "withPhone": 53256,
+   "withWebsite": 35791,
+   "withEmail": 17796,
+   "categories": [
+    [
+     "pet_groomer",
+     16140
+    ],
+    [
+     "veterinarian",
+     8282
+    ],
+    [
+     "animal_or_pet_service",
+     7880
+    ],
+    [
+     "dog_walker",
+     7359
+    ],
+    [
+     "pet_boarding",
+     4076
+    ],
+    [
+     "dog_trainer",
+     2951
+    ]
+   ],
+   "towns": [
+    [
+     "London",
+     1634
+    ],
+    [
+     "Glasgow",
+     698
+    ],
+    [
+     "Bristol",
+     583
+    ],
+    [
+     "Nottingham",
+     565
+    ],
+    [
+     "Manchester",
+     547
+    ],
+    [
+     "Leeds",
+     442
+    ],
+    [
+     "Sheffield",
+     379
+    ],
+    [
+     "Liverpool",
+     373
+    ]
+   ],
+   "name": "United Kingdom",
+   "slug": "united-kingdom"
+  },
+  {
+   "country": "DE",
+   "places": 49170,
+   "withPhone": 45947,
+   "withWebsite": 37536,
+   "withEmail": 9281,
+   "categories": [
+    [
+     "veterinarian",
+     12692
+    ],
+    [
+     "pet_breeder",
+     9494
+    ],
+    [
+     "dog_trainer",
+     8455
+    ],
+    [
+     "pet_groomer",
+     5198
+    ],
+    [
+     "horse_boarding",
+     3014
+    ],
+    [
+     "animal_or_pet_service",
+     2418
+    ]
+   ],
+   "towns": [
+    [
+     "Berlin",
+     1160
+    ],
+    [
+     "Hamburg",
+     704
+    ],
+    [
+     "München",
+     260
+    ],
+    [
+     "Munich",
+     255
+    ],
+    [
+     "Essen",
+     245
+    ],
+    [
+     "Düsseldorf",
+     230
+    ],
+    [
+     "Leipzig",
+     228
+    ],
+    [
+     "Dortmund",
+     218
+    ]
+   ],
+   "name": "Germany",
+   "slug": "germany"
+  },
+  {
+   "country": "BR",
+   "places": 43483,
+   "withPhone": 40725,
+   "withWebsite": 15501,
+   "withEmail": 23682,
+   "categories": [
+    [
+     "veterinarian",
+     21444
+    ],
+    [
+     "animal_or_pet_service",
+     10017
+    ],
+    [
+     "pet_groomer",
+     7415
+    ],
+    [
+     "pet_breeder",
+     1376
+    ],
+    [
+     "animal_shelter",
+     999
+    ],
+    [
+     "pet_boarding",
+     504
+    ]
+   ],
+   "towns": [
+    [
+     "São Paulo",
+     3740
+    ],
+    [
+     "Rio De Janeiro",
+     1637
+    ],
+    [
+     "Curitiba",
+     943
+    ],
+    [
+     "Porto Alegre",
+     736
+    ],
+    [
+     "Belo Horizonte",
+     705
+    ],
+    [
+     "Campinas",
+     600
+    ],
+    [
+     "Ribeirão Preto",
+     392
+    ],
+    [
+     "Fortaleza",
+     391
+    ]
+   ],
+   "name": "Brazil",
+   "slug": "brazil"
+  },
+  {
+   "country": "FR",
+   "places": 33068,
+   "withPhone": 31255,
+   "withWebsite": 18990,
+   "withEmail": 9399,
+   "categories": [
+    [
+     "veterinarian",
+     8429
+    ],
+    [
+     "pet_groomer",
+     6126
+    ],
+    [
+     "pet_breeder",
+     5107
+    ],
+    [
+     "dog_trainer",
+     3484
+    ],
+    [
+     "horse_boarding",
+     2435
+    ],
+    [
+     "animal_or_pet_service",
+     2147
+    ]
+   ],
+   "towns": [
+    [
+     "Paris",
+     405
+    ],
+    [
+     "Marseille",
+     175
+    ],
+    [
+     "Lyon",
+     128
+    ],
+    [
+     "Toulouse",
+     124
+    ],
+    [
+     "Nice",
+     117
+    ],
+    [
+     "Bordeaux",
+     79
+    ],
+    [
+     "Nantes",
+     74
+    ],
+    [
+     "Montpellier",
+     72
+    ]
+   ],
+   "name": "France",
+   "slug": "france"
+  },
+  {
+   "country": "IT",
+   "places": 25335,
+   "withPhone": 23868,
+   "withWebsite": 11570,
+   "withEmail": 8147,
+   "categories": [
+    [
+     "veterinarian",
+     8530
+    ],
+    [
+     "pet_groomer",
+     5145
+    ],
+    [
+     "pet_breeder",
+     3298
+    ],
+    [
+     "animal_or_pet_service",
+     2892
+    ],
+    [
+     "dog_trainer",
+     2479
+    ],
+    [
+     "animal_shelter",
+     812
+    ]
+   ],
+   "towns": [
+    [
+     "Roma",
+     809
+    ],
+    [
+     "Rome",
+     362
+    ],
+    [
+     "Milano",
+     272
+    ],
+    [
+     "Palermo",
+     242
+    ],
+    [
+     "Napoli",
+     194
+    ],
+    [
+     "Milan",
+     190
+    ],
+    [
+     "Torino",
+     186
+    ],
+    [
+     "Bologna",
+     173
+    ]
+   ],
+   "name": "Italy",
+   "slug": "italy"
+  },
+  {
+   "country": "MX",
+   "places": 24769,
+   "withPhone": 22770,
+   "withWebsite": 4713,
+   "withEmail": 12813,
+   "categories": [
+    [
+     "veterinarian",
+     16824
+    ],
+    [
+     "animal_or_pet_service",
+     3403
+    ],
+    [
+     "pet_groomer",
+     2307
+    ],
+    [
+     "dog_trainer",
+     417
+    ],
+    [
+     "animal_shelter",
+     349
+    ],
+    [
+     "pet_breeder",
+     336
+    ]
+   ],
+   "towns": [
+    [
+     "Guadalajara",
+     599
+    ],
+    [
+     "Zapopan",
+     580
+    ],
+    [
+     "Mérida",
+     560
+    ],
+    [
+     "Puebla",
+     547
+    ],
+    [
+     "Tijuana",
+     445
+    ],
+    [
+     "Juárez",
+     439
+    ],
+    [
+     "Monterrey",
+     427
+    ],
+    [
+     "Iztapalapa",
+     401
+    ]
+   ],
+   "name": "Mexico",
+   "slug": "mexico"
+  },
+  {
+   "country": "ES",
+   "places": 17141,
+   "withPhone": 16239,
+   "withWebsite": 9467,
+   "withEmail": 5561,
+   "categories": [
+    [
+     "veterinarian",
+     8929
+    ],
+    [
+     "pet_groomer",
+     3432
+    ],
+    [
+     "animal_or_pet_service",
+     1543
+    ],
+    [
+     "dog_trainer",
+     858
+    ],
+    [
+     "pet_breeder",
+     471
+    ],
+    [
+     "animal_shelter",
+     404
+    ]
+   ],
+   "towns": [
+    [
+     "Madrid",
+     937
+    ],
+    [
+     "Barcelona",
+     558
+    ],
+    [
+     "Málaga",
+     213
+    ],
+    [
+     "Zaragoza",
+     212
+    ],
+    [
+     "Valencia",
+     187
+    ],
+    [
+     "Murcia",
+     183
+    ],
+    [
+     "Sevilla",
+     153
+    ],
+    [
+     "Córdoba",
+     153
+    ]
+   ],
+   "name": "Spain",
+   "slug": "spain"
+  },
+  {
+   "country": "CA",
+   "places": 15215,
+   "withPhone": 14613,
+   "withWebsite": 10802,
+   "withEmail": 10558,
+   "categories": [
+    [
+     "pet_groomer",
+     4269
+    ],
+    [
+     "veterinarian",
+     3892
+    ],
+    [
+     "animal_or_pet_service",
+     2309
+    ],
+    [
+     "animal_shelter",
+     1122
+    ],
+    [
+     "pet_boarding",
+     877
+    ],
+    [
+     "dog_trainer",
+     808
+    ]
+   ],
+   "towns": [
+    [
+     "Toronto",
+     710
+    ],
+    [
+     "Calgary",
+     390
+    ],
+    [
+     "Ottawa",
+     317
+    ],
+    [
+     "Edmonton",
+     285
+    ],
+    [
+     "Montréal",
+     236
+    ],
+    [
+     "Vancouver",
+     216
+    ],
+    [
+     "Hamilton",
+     206
+    ],
+    [
+     "Winnipeg",
+     184
+    ]
+   ],
+   "name": "Canada",
+   "slug": "canada"
+  },
+  {
+   "country": "NL",
+   "places": 14980,
+   "withPhone": 13528,
+   "withWebsite": 10652,
+   "withEmail": 3474,
+   "categories": [
+    [
+     "pet_groomer",
+     3623
+    ],
+    [
+     "veterinarian",
+     2299
+    ],
+    [
+     "dog_trainer",
+     1599
+    ],
+    [
+     "horse_boarding",
+     1594
+    ],
+    [
+     "pet_breeder",
+     1290
+    ],
+    [
+     "animal_or_pet_service",
+     993
+    ]
+   ],
+   "towns": [
+    [
+     "Amsterdam",
+     237
+    ],
+    [
+     "Rotterdam",
+     156
+    ],
+    [
+     "Enschede",
+     112
+    ],
+    [
+     "Utrecht",
+     96
+    ],
+    [
+     "Arnhem",
+     92
+    ],
+    [
+     "Eindhoven",
+     92
+    ],
+    [
+     "Hengelo",
+     90
+    ],
+    [
+     "Breda",
+     88
+    ]
+   ],
+   "name": "Netherlands",
+   "slug": "netherlands"
+  },
+  {
+   "country": "JP",
+   "places": 13719,
+   "withPhone": 13111,
+   "withWebsite": 8427,
+   "withEmail": 2860,
+   "categories": [
+    [
+     "veterinarian",
+     6318
+    ],
+    [
+     "animal_or_pet_service",
+     2502
+    ],
+    [
+     "pet_groomer",
+     2410
+    ],
+    [
+     "pet_sitting",
+     1183
+    ],
+    [
+     "dog_trainer",
+     280
+    ],
+    [
+     "pet_breeder",
+     267
+    ]
+   ],
+   "towns": [
+    [
+     "世田谷区",
+     216
+    ],
+    [
+     "大田区",
+     109
+    ],
+    [
+     "港区",
+     99
+    ],
+    [
+     "渋谷区",
+     97
+    ],
+    [
+     "杉並区",
+     96
+    ],
+    [
+     "目黒区",
+     93
+    ],
+    [
+     "練馬区",
+     91
+    ],
+    [
+     "藤沢市",
+     88
+    ]
+   ],
+   "name": "Japan",
+   "slug": "japan"
+  },
+  {
+   "country": "PL",
+   "places": 12256,
+   "withPhone": 11802,
+   "withWebsite": 5712,
+   "withEmail": 8821,
+   "categories": [
+    [
+     "veterinarian",
+     3774
+    ],
+    [
+     "pet_groomer",
+     3252
+    ],
+    [
+     "pet_breeder",
+     2226
+    ],
+    [
+     "animal_or_pet_service",
+     1066
+    ],
+    [
+     "horse_boarding",
+     750
+    ],
+    [
+     "dog_trainer",
+     513
+    ]
+   ],
+   "towns": [
+    [
+     "Warszawa",
+     713
+    ],
+    [
+     "Kraków",
+     293
+    ],
+    [
+     "Wrocław",
+     263
+    ],
+    [
+     "Łódź",
+     226
+    ],
+    [
+     "Poznań",
+     217
+    ],
+    [
+     "Gdańsk",
+     158
+    ],
+    [
+     "Szczecin",
+     126
+    ],
+    [
+     "Bydgoszcz",
+     115
+    ]
+   ],
+   "name": "Poland",
+   "slug": "poland"
+  },
+  {
+   "country": "BE",
+   "places": 11739,
+   "withPhone": 10577,
+   "withWebsite": 6107,
+   "withEmail": 2934,
+   "categories": [
+    [
+     "veterinarian",
+     3546
+    ],
+    [
+     "pet_groomer",
+     2616
+    ],
+    [
+     "horse_boarding",
+     1281
+    ],
+    [
+     "animal_or_pet_service",
+     934
+    ],
+    [
+     "pet_breeder",
+     876
+    ],
+    [
+     "dog_trainer",
+     810
+    ]
+   ],
+   "towns": [
+    [
+     "Bruxelles",
+     164
+    ],
+    [
+     "Liège",
+     104
+    ],
+    [
+     "Antwerpen",
+     101
+    ],
+    [
+     "Namur",
+     94
+    ],
+    [
+     "Hasselt",
+     89
+    ],
+    [
+     "Charleroi",
+     87
+    ],
+    [
+     "Aalst",
+     74
+    ],
+    [
+     "Beveren-Kruibeke-Zwijndrecht",
+     74
+    ]
+   ],
+   "name": "Belgium",
+   "slug": "belgium"
+  },
+  {
+   "country": "AU",
+   "places": 11195,
+   "withPhone": 10619,
+   "withWebsite": 8112,
+   "withEmail": 7222,
+   "categories": [
+    [
+     "veterinarian",
+     3505
+    ],
+    [
+     "pet_groomer",
+     2436
+    ],
+    [
+     "animal_or_pet_service",
+     1866
+    ],
+    [
+     "animal_shelter",
+     701
+    ],
+    [
+     "pet_boarding",
+     548
+    ],
+    [
+     "pet_breeder",
+     539
+    ]
+   ],
+   "towns": [
+    [
+     "Melbourne",
+     1191
+    ],
+    [
+     "Sydney",
+     1004
+    ],
+    [
+     "Brisbane",
+     886
+    ],
+    [
+     "Perth",
+     703
+    ],
+    [
+     "Adelaide",
+     324
+    ],
+    [
+     "Gold Coast",
+     251
+    ],
+    [
+     "Sunshine Coast",
+     145
+    ],
+    [
+     "Central Coast",
+     128
+    ]
+   ],
+   "name": "Australia",
+   "slug": "australia"
+  },
+  {
+   "country": "TH",
+   "places": 8622,
+   "withPhone": 7623,
+   "withWebsite": 1841,
+   "withEmail": 3138,
+   "categories": [
+    [
+     "veterinarian",
+     3610
+    ],
+    [
+     "animal_or_pet_service",
+     2870
+    ],
+    [
+     "pet_groomer",
+     983
+    ],
+    [
+     "pet_sitting",
+     410
+    ],
+    [
+     "animal_shelter",
+     293
+    ],
+    [
+     "pet_breeder",
+     269
+    ]
+   ],
+   "towns": [
+    [
+     "กรุงเทพมหานคร",
+     1755
+    ],
+    [
+     "เชียงใหม่",
+     201
+    ],
+    [
+     "นนทบุรี",
+     154
+    ],
+    [
+     "ชลบุรี",
+     153
+    ],
+    [
+     "ขอนแก่น",
+     147
+    ],
+    [
+     "สมุทรปราการ",
+     146
+    ],
+    [
+     "นครราชสีมา",
+     107
+    ],
+    [
+     "พิษณุโลก",
+     99
+    ]
+   ],
+   "name": "Thailand",
+   "slug": "thailand"
+  },
+  {
+   "country": "AR",
+   "places": 8571,
+   "withPhone": 7993,
+   "withWebsite": 1983,
+   "withEmail": 4794,
+   "categories": [
+    [
+     "veterinarian",
+     5223
+    ],
+    [
+     "animal_or_pet_service",
+     1604
+    ],
+    [
+     "pet_groomer",
+     1072
+    ],
+    [
+     "pet_boarding",
+     158
+    ],
+    [
+     "pet_breeder",
+     136
+    ],
+    [
+     "horse_boarding",
+     89
+    ]
+   ],
+   "towns": [
+    [
+     "Ciudad De Buenos Aires",
+     856
+    ],
+    [
+     "Córdoba",
+     406
+    ],
+    [
+     "Rosario",
+     235
+    ],
+    [
+     "Mar Del Plata",
+     200
+    ],
+    [
+     "San Miguel De Tucumán",
+     166
+    ],
+    [
+     "Salta",
+     144
+    ],
+    [
+     "La Plata",
+     135
+    ],
+    [
+     "Corrientes",
+     119
+    ]
+   ],
+   "name": "Argentina",
+   "slug": "argentina"
+  },
+  {
+   "country": "TR",
+   "places": 8397,
+   "withPhone": 6900,
+   "withWebsite": 2625,
+   "withEmail": 3633,
+   "categories": [
+    [
+     "veterinarian",
+     5755
+    ],
+    [
+     "animal_shelter",
+     724
+    ],
+    [
+     "animal_or_pet_service",
+     646
+    ],
+    [
+     "pet_breeder",
+     379
+    ],
+    [
+     "pet_groomer",
+     338
+    ],
+    [
+     "horse_boarding",
+     318
+    ]
+   ],
+   "towns": [
+    [
+     "Çankaya",
+     239
+    ],
+    [
+     "Kadıköy",
+     203
+    ],
+    [
+     "Nilüfer",
+     155
+    ],
+    [
+     "Muratpaşa",
+     149
+    ],
+    [
+     "Karşıyaka",
+     119
+    ],
+    [
+     "Osmangazi",
+     87
+    ],
+    [
+     "Bornova",
+     82
+    ],
+    [
+     "Beşiktaş",
+     77
+    ]
+   ],
+   "name": "Türkiye",
+   "slug": "turkiye"
+  },
+  {
+   "country": "CO",
+   "places": 7019,
+   "withPhone": 6598,
+   "withWebsite": 2299,
+   "withEmail": 4841,
+   "categories": [
+    [
+     "veterinarian",
+     4348
+    ],
+    [
+     "animal_or_pet_service",
+     1165
+    ],
+    [
+     "pet_groomer",
+     713
+    ],
+    [
+     "pet_boarding",
+     192
+    ],
+    [
+     "pet_breeder",
+     133
+    ],
+    [
+     "animal_shelter",
+     103
+    ]
+   ],
+   "towns": [
+    [
+     "Bogotá, D.C.",
+     1690
+    ],
+    [
+     "Cali",
+     460
+    ],
+    [
+     "Medellín",
+     444
+    ],
+    [
+     "Bucaramanga",
+     197
+    ],
+    [
+     "Ibagué",
+     172
+    ],
+    [
+     "Barranquilla",
+     163
+    ],
+    [
+     "Villavicencio",
+     149
+    ],
+    [
+     "Pereira",
+     128
+    ]
+   ],
+   "name": "Colombia",
+   "slug": "colombia"
+  },
+  {
+   "country": "SE",
+   "places": 6720,
+   "withPhone": 5763,
+   "withWebsite": 4338,
+   "withEmail": 3075,
+   "categories": [
+    [
+     "veterinarian",
+     1166
+    ],
+    [
+     "animal_or_pet_service",
+     1032
+    ],
+    [
+     "dog_trainer",
+     1020
+    ],
+    [
+     "pet_breeder",
+     750
+    ],
+    [
+     "animal_shelter",
+     610
+    ],
+    [
+     "horse_boarding",
+     568
+    ]
+   ],
+   "towns": [
+    [
+     "Stockholm",
+     161
+    ],
+    [
+     "Uppsala",
+     93
+    ],
+    [
+     "Göteborg",
+     85
+    ],
+    [
+     "Malmö",
+     75
+    ],
+    [
+     "Västerås",
+     60
+    ],
+    [
+     "Enköping",
+     55
+    ],
+    [
+     "Örebro",
+     45
+    ],
+    [
+     "Halmstad",
+     42
+    ]
+   ],
+   "name": "Sweden",
+   "slug": "sweden"
+  },
+  {
+   "country": "IN",
+   "places": 6140,
+   "withPhone": 5544,
+   "withWebsite": 2170,
+   "withEmail": 3822,
+   "categories": [
+    [
+     "veterinarian",
+     2051
+    ],
+    [
+     "animal_or_pet_service",
+     2046
+    ],
+    [
+     "animal_shelter",
+     539
+    ],
+    [
+     "pet_breeder",
+     400
+    ],
+    [
+     "pet_groomer",
+     399
+    ],
+    [
+     "pet_boarding",
+     265
+    ]
+   ],
+   "towns": [
+    [
+     "Bengaluru",
+     430
+    ],
+    [
+     "Delhi",
+     331
+    ],
+    [
+     "Mumbai",
+     290
+    ],
+    [
+     "Kolkata",
+     268
+    ],
+    [
+     "Chennai",
+     242
+    ],
+    [
+     "Pune",
+     225
+    ],
+    [
+     "Hyderabad",
+     161
+    ],
+    [
+     "Gurugram",
+     141
+    ]
+   ],
+   "name": "India",
+   "slug": "india"
+  }
+ ],
+ "car-dealers": [
+  {
+   "country": "US",
+   "places": 156630,
+   "withPhone": 150688,
+   "withWebsite": 118388,
+   "withEmail": 83557,
+   "categories": [
+    [
+     "auto_dealer",
+     111671
+    ],
+    [
+     "used_auto_dealer",
+     42733
+    ],
+    [
+     "auto_broker",
+     1589
+    ],
+    [
+     "auto_leasing",
+     637
+    ]
+   ],
+   "towns": [
+    [
+     "Houston",
+     2684
+    ],
+    [
+     "Miami",
+     1379
+    ],
+    [
+     "Orlando",
+     1305
+    ],
+    [
+     "Dallas",
+     1213
+    ],
+    [
+     "San Antonio",
+     1184
+    ],
+    [
+     "Phoenix",
+     984
+    ],
+    [
+     "Jacksonville",
+     931
+    ],
+    [
+     "Columbus",
+     886
+    ]
+   ],
+   "name": "United States",
+   "slug": "united-states"
+  },
+  {
+   "country": "BR",
+   "places": 58138,
+   "withPhone": 54050,
+   "withWebsite": 29123,
+   "withEmail": 30434,
+   "categories": [
+    [
+     "auto_dealer",
+     51387
+    ],
+    [
+     "used_auto_dealer",
+     6690
+    ],
+    [
+     "auto_leasing",
+     49
+    ],
+    [
+     "auto_broker",
+     12
+    ]
+   ],
+   "towns": [
+    [
+     "São Paulo",
+     3995
+    ],
+    [
+     "Rio De Janeiro",
+     1580
+    ],
+    [
+     "Curitiba",
+     1565
+    ],
+    [
+     "Fortaleza",
+     1079
+    ],
+    [
+     "Belo Horizonte",
+     1002
+    ],
+    [
+     "Goiânia",
+     822
+    ],
+    [
+     "Porto Alegre",
+     650
+    ],
+    [
+     "Campinas",
+     644
+    ]
+   ],
+   "name": "Brazil",
+   "slug": "brazil"
+  },
+  {
+   "country": "IN",
+   "places": 43433,
+   "withPhone": 37901,
+   "withWebsite": 19668,
+   "withEmail": 17460,
+   "categories": [
+    [
+     "auto_dealer",
+     40999
+    ],
+    [
+     "used_auto_dealer",
+     2262
+    ],
+    [
+     "auto_leasing",
+     152
+    ],
+    [
+     "auto_broker",
+     20
+    ]
+   ],
+   "towns": [
+    [
+     "Delhi",
+     1629
+    ],
+    [
+     "Bengaluru",
+     1235
+    ],
+    [
+     "Chennai",
+     1032
+    ],
+    [
+     "Mumbai",
+     965
+    ],
+    [
+     "Hyderabad",
+     963
+    ],
+    [
+     "Kolkata",
+     723
+    ],
+    [
+     "Ahmedabad",
+     702
+    ],
+    [
+     "Pune",
+     699
+    ]
+   ],
+   "name": "India",
+   "slug": "india"
+  },
+  {
+   "country": "DE",
+   "places": 36083,
+   "withPhone": 32832,
+   "withWebsite": 28442,
+   "withEmail": 14930,
+   "categories": [
+    [
+     "auto_dealer",
+     31406
+    ],
+    [
+     "used_auto_dealer",
+     4112
+    ],
+    [
+     "auto_broker",
+     343
+    ],
+    [
+     "auto_leasing",
+     222
+    ]
+   ],
+   "towns": [
+    [
+     "Berlin",
+     982
+    ],
+    [
+     "Hamburg",
+     626
+    ],
+    [
+     "München",
+     314
+    ],
+    [
+     "Düsseldorf",
+     296
+    ],
+    [
+     "Köln",
+     246
+    ],
+    [
+     "Essen",
+     236
+    ],
+    [
+     "Leipzig",
+     228
+    ],
+    [
+     "Frankfurt Am Main",
+     212
+    ]
+   ],
+   "name": "Germany",
+   "slug": "germany"
+  },
+  {
+   "country": "GB",
+   "places": 32997,
+   "withPhone": 30544,
+   "withWebsite": 26787,
+   "withEmail": 11593,
+   "categories": [
+    [
+     "auto_dealer",
+     22053
+    ],
+    [
+     "used_auto_dealer",
+     9640
+    ],
+    [
+     "auto_broker",
+     1067
+    ],
+    [
+     "auto_leasing",
+     237
+    ]
+   ],
+   "towns": [
+    [
+     "London",
+     1311
+    ],
+    [
+     "Birmingham",
+     546
+    ],
+    [
+     "Manchester",
+     431
+    ],
+    [
+     "Bristol",
+     396
+    ],
+    [
+     "Leicester",
+     341
+    ],
+    [
+     "Sheffield",
+     325
+    ],
+    [
+     "Nottingham",
+     321
+    ],
+    [
+     "Leeds",
+     320
+    ]
+   ],
+   "name": "United Kingdom",
+   "slug": "united-kingdom"
+  },
+  {
+   "country": "JP",
+   "places": 30224,
+   "withPhone": 26705,
+   "withWebsite": 21918,
+   "withEmail": 5277,
+   "categories": [
+    [
+     "auto_dealer",
+     27068
+    ],
+    [
+     "used_auto_dealer",
+     3094
+    ],
+    [
+     "auto_leasing",
+     58
+    ],
+    [
+     "auto_broker",
+     4
+    ]
+   ],
+   "towns": [
+    [
+     "浜松市中央区",
+     230
+    ],
+    [
+     "宇都宮市",
+     164
+    ],
+    [
+     "富山市",
+     160
+    ],
+    [
+     "岐阜市",
+     150
+    ],
+    [
+     "鹿児島市",
+     145
+    ],
+    [
+     "横浜市都筑区",
+     143
+    ],
+    [
+     "大分市",
+     143
+    ],
+    [
+     "世田谷区",
+     138
+    ]
+   ],
+   "name": "Japan",
+   "slug": "japan"
+  },
+  {
+   "country": "FR",
+   "places": 28499,
+   "withPhone": 24149,
+   "withWebsite": 19147,
+   "withEmail": 9527,
+   "categories": [
+    [
+     "auto_dealer",
+     23988
+    ],
+    [
+     "used_auto_dealer",
+     4000
+    ],
+    [
+     "auto_broker",
+     429
+    ],
+    [
+     "auto_leasing",
+     82
+    ]
+   ],
+   "towns": [
+    [
+     "Paris",
+     517
+    ],
+    [
+     "Marseille",
+     185
+    ],
+    [
+     "Toulouse",
+     169
+    ],
+    [
+     "Nice",
+     149
+    ],
+    [
+     "Perpignan",
+     112
+    ],
+    [
+     "Lyon",
+     106
+    ],
+    [
+     "Reims",
+     97
+    ],
+    [
+     "Limoges",
+     95
+    ]
+   ],
+   "name": "France",
+   "slug": "france"
+  },
+  {
+   "country": "ID",
+   "places": 24726,
+   "withPhone": 22650,
+   "withWebsite": 11005,
+   "withEmail": 14458,
+   "categories": [
+    [
+     "auto_dealer",
+     23792
+    ],
+    [
+     "used_auto_dealer",
+     776
+    ],
+    [
+     "auto_leasing",
+     157
+    ],
+    [
+     "auto_broker",
+     1
+    ]
+   ],
+   "towns": [
+    [
+     "Jakarta",
+     1255
+    ],
+    [
+     "Surabaya",
+     990
+    ],
+    [
+     "Bekasi",
+     812
+    ],
+    [
+     "Medan",
+     767
+    ],
+    [
+     "Makassar",
+     656
+    ],
+    [
+     "Pekanbaru",
+     634
+    ],
+    [
+     "Jakarta Selatan",
+     603
+    ],
+    [
+     "Bandung",
+     569
+    ]
+   ],
+   "name": "Indonesia",
+   "slug": "indonesia"
+  },
+  {
+   "country": "TR",
+   "places": 23023,
+   "withPhone": 17293,
+   "withWebsite": 8124,
+   "withEmail": 6768,
+   "categories": [
+    [
+     "auto_dealer",
+     21839
+    ],
+    [
+     "used_auto_dealer",
+     668
+    ],
+    [
+     "auto_leasing",
+     515
+    ],
+    [
+     "auto_broker",
+     1
+    ]
+   ],
+   "towns": [
+    [
+     "Karatay",
+     463
+    ],
+    [
+     "Osmangazi",
+     461
+    ],
+    [
+     "Yenimahalle",
+     394
+    ],
+    [
+     "Kepez",
+     381
+    ],
+    [
+     "Seyhan",
+     350
+    ],
+    [
+     "Bağcılar",
+     346
+    ],
+    [
+     "Şehitkamil",
+     334
+    ],
+    [
+     "Muratpaşa",
+     318
+    ]
+   ],
+   "name": "Türkiye",
+   "slug": "turkiye"
+  },
+  {
+   "country": "IT",
+   "places": 22385,
+   "withPhone": 20420,
+   "withWebsite": 14285,
+   "withEmail": 8657,
+   "categories": [
+    [
+     "auto_dealer",
+     19094
+    ],
+    [
+     "used_auto_dealer",
+     1995
+    ],
+    [
+     "auto_broker",
+     1216
+    ],
+    [
+     "auto_leasing",
+     80
+    ]
+   ],
+   "towns": [
+    [
+     "Roma",
+     630
+    ],
+    [
+     "Rome",
+     273
+    ],
+    [
+     "Torino",
+     230
+    ],
+    [
+     "Milano",
+     222
+    ],
+    [
+     "Napoli",
+     167
+    ],
+    [
+     "Palermo",
+     152
+    ],
+    [
+     "Bologna",
+     126
+    ],
+    [
+     "Genova",
+     125
+    ]
+   ],
+   "name": "Italy",
+   "slug": "italy"
+  },
+  {
+   "country": "VN",
+   "places": 20385,
+   "withPhone": 19468,
+   "withWebsite": 10607,
+   "withEmail": 14757,
+   "categories": [
+    [
+     "auto_dealer",
+     19390
+    ],
+    [
+     "used_auto_dealer",
+     810
+    ],
+    [
+     "auto_leasing",
+     185
+    ]
+   ],
+   "towns": [
+    [
+     "Thủ Đức",
+     926
+    ],
+    [
+     "Quận Nam Từ Liêm",
+     536
+    ],
+    [
+     "Quận Long Biên",
+     506
+    ],
+    [
+     "Quận 12",
+     476
+    ],
+    [
+     "Biên Hòa",
+     430
+    ],
+    [
+     "Quận Cầu Giấy",
+     377
+    ],
+    [
+     "Vinh",
+     367
+    ],
+    [
+     "Quận Hà Đông",
+     362
+    ]
+   ],
+   "name": "Vietnam",
+   "slug": "vietnam"
+  },
+  {
+   "country": "TH",
+   "places": 19876,
+   "withPhone": 16508,
+   "withWebsite": 6584,
+   "withEmail": 7720,
+   "categories": [
+    [
+     "auto_dealer",
+     17530
+    ],
+    [
+     "used_auto_dealer",
+     2148
+    ],
+    [
+     "auto_leasing",
+     198
+    ]
+   ],
+   "towns": [
+    [
+     "กรุงเทพมหานคร",
+     4242
+    ],
+    [
+     "นครราชสีมา",
+     413
+    ],
+    [
+     "เชียงใหม่",
+     390
+    ],
+    [
+     "ชลบุรี",
+     385
+    ],
+    [
+     "ขอนแก่น",
+     335
+    ],
+    [
+     "สมุทรปราการ",
+     327
+    ],
+    [
+     "หาดใหญ่",
+     287
+    ],
+    [
+     "ระยอง",
+     258
+    ]
+   ],
+   "name": "Thailand",
+   "slug": "thailand"
+  },
+  {
+   "country": "MX",
+   "places": 17569,
+   "withPhone": 15723,
+   "withWebsite": 8227,
+   "withEmail": 9931,
+   "categories": [
+    [
+     "auto_dealer",
+     16659
+    ],
+    [
+     "used_auto_dealer",
+     784
+    ],
+    [
+     "auto_leasing",
+     121
+    ],
+    [
+     "auto_broker",
+     5
+    ]
+   ],
+   "towns": [
+    [
+     "Monterrey",
+     694
+    ],
+    [
+     "Guadalajara",
+     637
+    ],
+    [
+     "Zapopan",
+     467
+    ],
+    [
+     "Puebla",
+     437
+    ],
+    [
+     "Tijuana",
+     383
+    ],
+    [
+     "Mérida",
+     352
+    ],
+    [
+     "Aguascalientes",
+     346
+    ],
+    [
+     "Hermosillo",
+     334
+    ]
+   ],
+   "name": "Mexico",
+   "slug": "mexico"
+  },
+  {
+   "country": "ES",
+   "places": 15201,
+   "withPhone": 13399,
+   "withWebsite": 10308,
+   "withEmail": 4509,
+   "categories": [
+    [
+     "auto_dealer",
+     11735
+    ],
+    [
+     "used_auto_dealer",
+     2136
+    ],
+    [
+     "auto_broker",
+     1267
+    ],
+    [
+     "auto_leasing",
+     63
+    ]
+   ],
+   "towns": [
+    [
+     "Madrid",
+     610
+    ],
+    [
+     "Barcelona",
+     376
+    ],
+    [
+     "Málaga",
+     235
+    ],
+    [
+     "Murcia",
+     219
+    ],
+    [
+     "Zaragoza",
+     155
+    ],
+    [
+     "Las Palmas De Gran Canaria",
+     146
+    ],
+    [
+     "Córdoba",
+     144
+    ],
+    [
+     "Sevilla",
+     141
+    ]
+   ],
+   "name": "Spain",
+   "slug": "spain"
+  },
+  {
+   "country": "CA",
+   "places": 14250,
+   "withPhone": 13657,
+   "withWebsite": 11918,
+   "withEmail": 9724,
+   "categories": [
+    [
+     "auto_dealer",
+     11878
+    ],
+    [
+     "used_auto_dealer",
+     2253
+    ],
+    [
+     "auto_leasing",
+     98
+    ],
+    [
+     "auto_broker",
+     21
+    ]
+   ],
+   "towns": [
+    [
+     "Toronto",
+     804
+    ],
+    [
+     "Calgary",
+     514
+    ],
+    [
+     "Edmonton",
+     466
+    ],
+    [
+     "Montréal",
+     354
+    ],
+    [
+     "Mississauga",
+     352
+    ],
+    [
+     "Winnipeg",
+     352
+    ],
+    [
+     "Ottawa",
+     324
+    ],
+    [
+     "Surrey",
+     287
+    ]
+   ],
+   "name": "Canada",
+   "slug": "canada"
+  },
+  {
+   "country": "MY",
+   "places": 14007,
+   "withPhone": 11696,
+   "withWebsite": 5566,
+   "withEmail": 8108,
+   "categories": [
+    [
+     "auto_dealer",
+     13107
+    ],
+    [
+     "used_auto_dealer",
+     581
+    ],
+    [
+     "auto_leasing",
+     319
+    ]
+   ],
+   "towns": [
+    [
+     "Johor Bahru",
+     692
+    ],
+    [
+     "Petaling Jaya",
+     679
+    ],
+    [
+     "Shah Alam",
+     675
+    ],
+    [
+     "Bandar Kuala Lumpur",
+     505
+    ],
+    [
+     "Kuala Lumpur",
+     503
+    ],
+    [
+     "Kota Kinabalu",
+     469
+    ],
+    [
+     "Kuching",
+     432
+    ],
+    [
+     "Ipoh",
+     425
+    ]
+   ],
+   "name": "Malaysia",
+   "slug": "malaysia"
+  },
+  {
+   "country": "PH",
+   "places": 12780,
+   "withPhone": 11665,
+   "withWebsite": 4179,
+   "withEmail": 9545,
+   "categories": [
+    [
+     "auto_dealer",
+     12510
+    ],
+    [
+     "auto_leasing",
+     155
+    ],
+    [
+     "used_auto_dealer",
+     115
+    ]
+   ],
+   "towns": [
+    [
+     "Quezon City",
+     1171
+    ],
+    [
+     "Davao City",
+     477
+    ],
+    [
+     "Manila",
+     442
+    ],
+    [
+     "Cebu City",
+     378
+    ],
+    [
+     "Cagayan De Oro City",
+     319
+    ],
+    [
+     "Pasig",
+     307
+    ],
+    [
+     "Makati",
+     292
+    ],
+    [
+     "Muntinlupa",
+     286
+    ]
+   ],
+   "name": "Philippines",
+   "slug": "philippines"
+  },
+  {
+   "country": "NL",
+   "places": 9297,
+   "withPhone": 8428,
+   "withWebsite": 6958,
+   "withEmail": 2238,
+   "categories": [
+    [
+     "auto_dealer",
+     8037
+    ],
+    [
+     "used_auto_dealer",
+     651
+    ],
+    [
+     "auto_leasing",
+     429
+    ],
+    [
+     "auto_broker",
+     180
+    ]
+   ],
+   "towns": [
+    [
+     "Rotterdam",
+     162
+    ],
+    [
+     "Amsterdam",
+     141
+    ],
+    [
+     "Apeldoorn",
+     118
+    ],
+    [
+     "Eindhoven",
+     115
+    ],
+    [
+     "Hengelo",
+     108
+    ],
+    [
+     "Tilburg",
+     100
+    ],
+    [
+     "Breda",
+     90
+    ],
+    [
+     "Groningen",
+     84
+    ]
+   ],
+   "name": "Netherlands",
+   "slug": "netherlands"
+  },
+  {
+   "country": "AU",
+   "places": 8542,
+   "withPhone": 7748,
+   "withWebsite": 7163,
+   "withEmail": 5164,
+   "categories": [
+    [
+     "auto_dealer",
+     7319
+    ],
+    [
+     "used_auto_dealer",
+     1161
+    ],
+    [
+     "auto_leasing",
+     45
+    ],
+    [
+     "auto_broker",
+     17
+    ]
+   ],
+   "towns": [
+    [
+     "Melbourne",
+     1277
+    ],
+    [
+     "Sydney",
+     986
+    ],
+    [
+     "Brisbane",
+     740
+    ],
+    [
+     "Perth",
+     555
+    ],
+    [
+     "Adelaide",
+     350
+    ],
+    [
+     "Gold Coast",
+     214
+    ],
+    [
+     "Sunshine Coast",
+     92
+    ],
+    [
+     "Newcastle",
+     90
+    ]
+   ],
+   "name": "Australia",
+   "slug": "australia"
+  },
+  {
+   "country": "ZA",
+   "places": 8067,
+   "withPhone": 7515,
+   "withWebsite": 5019,
+   "withEmail": 5236,
+   "categories": [
+    [
+     "auto_dealer",
+     7533
+    ],
+    [
+     "used_auto_dealer",
+     503
+    ],
+    [
+     "auto_leasing",
+     30
+    ],
+    [
+     "auto_broker",
+     1
+    ]
+   ],
+   "towns": [
+    [
+     "Tshwane",
+     649
+    ],
+    [
+     "Johannesburg",
+     638
+    ],
+    [
+     "Durban",
+     392
+    ],
+    [
+     "Cape Town",
+     376
+    ],
+    [
+     "Sandton",
+     254
+    ],
+    [
+     "Boksburg",
+     214
+    ],
+    [
+     "Bloemfontein",
+     182
+    ],
+    [
+     "Vereeniging",
+     164
+    ]
+   ],
+   "name": "South Africa",
+   "slug": "south-africa"
+  }
+ ],
+ "auto-repair": [
+  {
+   "country": "US",
+   "places": 275500,
+   "withPhone": 263953,
+   "withWebsite": 171579,
+   "withEmail": 132916,
+   "categories": [
+    [
+     "automotive_repair",
+     224501
+    ],
+    [
+     "tire_dealer_and_repair",
+     38893
+    ],
+    [
+     "transmission_repair",
+     3783
+    ],
+    [
+     "brake_service_and_repair",
+     3660
+    ],
+    [
+     "engine_repair_service",
+     2342
+    ],
+    [
+     "trailer_repair",
+     764
+    ]
+   ],
+   "towns": [
+    [
+     "Houston",
+     4104
+    ],
+    [
+     "Los Angeles",
+     2001
+    ],
+    [
+     "Phoenix",
+     1627
+    ],
+    [
+     "San Antonio",
+     1614
+    ],
+    [
+     "Chicago",
+     1493
+    ],
+    [
+     "Dallas",
+     1452
+    ],
+    [
+     "Las Vegas",
+     1366
+    ],
+    [
+     "Miami",
+     1190
+    ]
+   ],
+   "name": "United States",
+   "slug": "united-states"
+  },
+  {
+   "country": "BR",
+   "places": 106503,
+   "withPhone": 99051,
+   "withWebsite": 25724,
+   "withEmail": 49282,
+   "categories": [
+    [
+     "automotive_repair",
+     93228
+    ],
+    [
+     "tire_dealer_and_repair",
+     13007
+    ],
+    [
+     "wheel_and_rim_repair",
+     145
+    ],
+    [
+     "auto_electrical_repair",
+     43
+    ],
+    [
+     "brake_service_and_repair",
+     40
+    ],
+    [
+     "engine_repair_service",
+     36
+    ]
+   ],
+   "towns": [
+    [
+     "São Paulo",
+     7660
+    ],
+    [
+     "Rio De Janeiro",
+     2586
+    ],
+    [
+     "Curitiba",
+     2245
+    ],
+    [
+     "Belo Horizonte",
+     1636
+    ],
+    [
+     "Porto Alegre",
+     1476
+    ],
+    [
+     "Goiânia",
+     1365
+    ],
+    [
+     "Fortaleza",
+     1306
+    ],
+    [
+     "Campinas",
+     1152
+    ]
+   ],
+   "name": "Brazil",
+   "slug": "brazil"
+  },
+  {
+   "country": "GB",
+   "places": 78571,
+   "withPhone": 74916,
+   "withWebsite": 53016,
+   "withEmail": 19367,
+   "categories": [
+    [
+     "automotive_repair",
+     65314
+    ],
+    [
+     "tire_dealer_and_repair",
+     5251
+    ],
+    [
+     "auto_electrical_repair",
+     4313
+    ],
+    [
+     "engine_repair_service",
+     2112
+    ],
+    [
+     "brake_service_and_repair",
+     903
+    ],
+    [
+     "transmission_repair",
+     308
+    ]
+   ],
+   "towns": [
+    [
+     "London",
+     3098
+    ],
+    [
+     "Birmingham",
+     1292
+    ],
+    [
+     "Glasgow",
+     1109
+    ],
+    [
+     "Manchester",
+     1081
+    ],
+    [
+     "Nottingham",
+     890
+    ],
+    [
+     "Bristol",
+     883
+    ],
+    [
+     "Leeds",
+     734
+    ],
+    [
+     "Leicester",
+     722
+    ]
+   ],
+   "name": "United Kingdom",
+   "slug": "united-kingdom"
+  },
+  {
+   "country": "FR",
+   "places": 69917,
+   "withPhone": 56797,
+   "withWebsite": 42276,
+   "withEmail": 22526,
+   "categories": [
+    [
+     "automotive_repair",
+     66419
+    ],
+    [
+     "tire_dealer_and_repair",
+     3156
+    ],
+    [
+     "auto_electrical_repair",
+     154
+    ],
+    [
+     "engine_repair_service",
+     74
+    ],
+    [
+     "transmission_repair",
+     50
+    ],
+    [
+     "wheel_and_rim_repair",
+     42
+    ]
+   ],
+   "towns": [
+    [
+     "Marseille",
+     710
+    ],
+    [
+     "Paris",
+     492
+    ],
+    [
+     "Toulouse",
+     351
+    ],
+    [
+     "Nice",
+     350
+    ],
+    [
+     "Lyon",
+     236
+    ],
+    [
+     "Perpignan",
+     213
+    ],
+    [
+     "Nîmes",
+     164
+    ],
+    [
+     "Reims",
+     155
+    ]
+   ],
+   "name": "France",
+   "slug": "france"
+  },
+  {
+   "country": "DE",
+   "places": 67759,
+   "withPhone": 62529,
+   "withWebsite": 43514,
+   "withEmail": 15926,
+   "categories": [
+    [
+     "automotive_repair",
+     63408
+    ],
+    [
+     "tire_dealer_and_repair",
+     3012
+    ],
+    [
+     "brake_service_and_repair",
+     701
+    ],
+    [
+     "engine_repair_service",
+     304
+    ],
+    [
+     "auto_electrical_repair",
+     157
+    ],
+    [
+     "transmission_repair",
+     79
+    ]
+   ],
+   "towns": [
+    [
+     "Berlin",
+     1987
+    ],
+    [
+     "Hamburg",
+     1100
+    ],
+    [
+     "Essen",
+     429
+    ],
+    [
+     "Köln",
+     413
+    ],
+    [
+     "Düsseldorf",
+     410
+    ],
+    [
+     "Dortmund",
+     379
+    ],
+    [
+     "München",
+     367
+    ],
+    [
+     "Leipzig",
+     339
+    ]
+   ],
+   "name": "Germany",
+   "slug": "germany"
+  },
+  {
+   "country": "IT",
+   "places": 54664,
+   "withPhone": 49788,
+   "withWebsite": 22460,
+   "withEmail": 13102,
+   "categories": [
+    [
+     "automotive_repair",
+     47259
+    ],
+    [
+     "tire_dealer_and_repair",
+     4059
+    ],
+    [
+     "auto_electrical_repair",
+     2768
+    ],
+    [
+     "engine_repair_service",
+     423
+    ],
+    [
+     "brake_service_and_repair",
+     68
+    ],
+    [
+     "transmission_repair",
+     27
+    ]
+   ],
+   "towns": [
+    [
+     "Rome",
+     1309
+    ],
+    [
+     "Roma",
+     1262
+    ],
+    [
+     "Palermo",
+     525
+    ],
+    [
+     "Torino",
+     480
+    ],
+    [
+     "Turin",
+     431
+    ],
+    [
+     "Milano",
+     423
+    ],
+    [
+     "Naples",
+     391
+    ],
+    [
+     "Milan",
+     391
+    ]
+   ],
+   "name": "Italy",
+   "slug": "italy"
+  },
+  {
+   "country": "MX",
+   "places": 53699,
+   "withPhone": 47899,
+   "withWebsite": 9011,
+   "withEmail": 25162,
+   "categories": [
+    [
+     "automotive_repair",
+     45171
+    ],
+    [
+     "tire_dealer_and_repair",
+     7539
+    ],
+    [
+     "wheel_and_rim_repair",
+     880
+    ],
+    [
+     "engine_repair_service",
+     44
+    ],
+    [
+     "brake_service_and_repair",
+     29
+    ],
+    [
+     "auto_electrical_repair",
+     16
+    ]
+   ],
+   "towns": [
+    [
+     "Monterrey",
+     1679
+    ],
+    [
+     "Guadalajara",
+     1647
+    ],
+    [
+     "Tijuana",
+     1315
+    ],
+    [
+     "Puebla",
+     1282
+    ],
+    [
+     "Mérida",
+     1276
+    ],
+    [
+     "Mexicali",
+     1206
+    ],
+    [
+     "Zapopan",
+     941
+    ],
+    [
+     "Juárez",
+     928
+    ]
+   ],
+   "name": "Mexico",
+   "slug": "mexico"
+  },
+  {
+   "country": "ES",
+   "places": 44913,
+   "withPhone": 39381,
+   "withWebsite": 17516,
+   "withEmail": 9311,
+   "categories": [
+    [
+     "automotive_repair",
+     42122
+    ],
+    [
+     "tire_dealer_and_repair",
+     1507
+    ],
+    [
+     "auto_electrical_repair",
+     523
+    ],
+    [
+     "brake_service_and_repair",
+     371
+    ],
+    [
+     "engine_repair_service",
+     306
+    ],
+    [
+     "wheel_and_rim_repair",
+     31
+    ]
+   ],
+   "towns": [
+    [
+     "Madrid",
+     1901
+    ],
+    [
+     "Barcelona",
+     956
+    ],
+    [
+     "Málaga",
+     624
+    ],
+    [
+     "Valencia",
+     495
+    ],
+    [
+     "Palma",
+     473
+    ],
+    [
+     "Zaragoza",
+     452
+    ],
+    [
+     "Murcia",
+     407
+    ],
+    [
+     "Córdoba",
+     327
+    ]
+   ],
+   "name": "Spain",
+   "slug": "spain"
+  },
+  {
+   "country": "TH",
+   "places": 44327,
+   "withPhone": 35804,
+   "withWebsite": 5190,
+   "withEmail": 9119,
+   "categories": [
+    [
+     "automotive_repair",
+     39452
+    ],
+    [
+     "tire_dealer_and_repair",
+     4774
+    ],
+    [
+     "wheel_and_rim_repair",
+     95
+    ],
+    [
+     "auto_electrical_repair",
+     4
+    ],
+    [
+     "engine_repair_service",
+     1
+    ],
+    [
+     "brake_service_and_repair",
+     1
+    ]
+   ],
+   "towns": [
+    [
+     "กรุงเทพมหานคร",
+     6035
+    ],
+    [
+     "ชลบุรี",
+     753
+    ],
+    [
+     "นครราชสีมา",
+     751
+    ],
+    [
+     "สมุทรปราการ",
+     631
+    ],
+    [
+     "ศรีราชา",
+     559
+    ],
+    [
+     "ขอนแก่น",
+     527
+    ],
+    [
+     "หาดใหญ่",
+     511
+    ],
+    [
+     "นนทบุรี",
+     484
+    ]
+   ],
+   "name": "Thailand",
+   "slug": "thailand"
+  },
+  {
+   "country": "IN",
+   "places": 29011,
+   "withPhone": 24439,
+   "withWebsite": 8300,
+   "withEmail": 11351,
+   "categories": [
+    [
+     "automotive_repair",
+     22338
+    ],
+    [
+     "tire_dealer_and_repair",
+     5912
+    ],
+    [
+     "engine_repair_service",
+     377
+    ],
+    [
+     "auto_electrical_repair",
+     209
+    ],
+    [
+     "brake_service_and_repair",
+     91
+    ],
+    [
+     "wheel_and_rim_repair",
+     78
+    ]
+   ],
+   "towns": [
+    [
+     "Delhi",
+     1040
+    ],
+    [
+     "Bengaluru",
+     924
+    ],
+    [
+     "Chennai",
+     781
+    ],
+    [
+     "Mumbai",
+     684
+    ],
+    [
+     "Hyderabad",
+     640
+    ],
+    [
+     "Ahmedabad",
+     604
+    ],
+    [
+     "Pune",
+     565
+    ],
+    [
+     "Gurugram",
+     389
+    ]
+   ],
+   "name": "India",
+   "slug": "india"
+  },
+  {
+   "country": "AU",
+   "places": 28227,
+   "withPhone": 27076,
+   "withWebsite": 18946,
+   "withEmail": 16464,
+   "categories": [
+    [
+     "automotive_repair",
+     24762
+    ],
+    [
+     "tire_dealer_and_repair",
+     2855
+    ],
+    [
+     "brake_service_and_repair",
+     294
+    ],
+    [
+     "auto_electrical_repair",
+     136
+    ],
+    [
+     "engine_repair_service",
+     82
+    ],
+    [
+     "wheel_and_rim_repair",
+     60
+    ]
+   ],
+   "towns": [
+    [
+     "Melbourne",
+     3973
+    ],
+    [
+     "Sydney",
+     3002
+    ],
+    [
+     "Brisbane",
+     2069
+    ],
+    [
+     "Perth",
+     1630
+    ],
+    [
+     "Adelaide",
+     1049
+    ],
+    [
+     "Gold Coast",
+     683
+    ],
+    [
+     "Sunshine Coast",
+     315
+    ],
+    [
+     "Central Coast",
+     261
+    ]
+   ],
+   "name": "Australia",
+   "slug": "australia"
+  },
+  {
+   "country": "TR",
+   "places": 26200,
+   "withPhone": 23174,
+   "withWebsite": 7906,
+   "withEmail": 9754,
+   "categories": [
+    [
+     "automotive_repair",
+     23176
+    ],
+    [
+     "tire_dealer_and_repair",
+     2960
+    ],
+    [
+     "wheel_and_rim_repair",
+     42
+    ],
+    [
+     "engine_repair_service",
+     7
+    ],
+    [
+     "brake_service_and_repair",
+     6
+    ],
+    [
+     "auto_electrical_repair",
+     5
+    ]
+   ],
+   "towns": [
+    [
+     "Yenimahalle",
+     908
+    ],
+    [
+     "Selçuklu",
+     815
+    ],
+    [
+     "Etimesgut",
+     635
+    ],
+    [
+     "Kepez",
+     555
+    ],
+    [
+     "Osmangazi",
+     542
+    ],
+    [
+     "Bornova",
+     519
+    ],
+    [
+     "Merkezefendi",
+     416
+    ],
+    [
+     "Seyhan",
+     403
+    ]
+   ],
+   "name": "Türkiye",
+   "slug": "turkiye"
+  },
+  {
+   "country": "CA",
+   "places": 25420,
+   "withPhone": 24908,
+   "withWebsite": 17619,
+   "withEmail": 14152,
+   "categories": [
+    [
+     "automotive_repair",
+     21108
+    ],
+    [
+     "tire_dealer_and_repair",
+     3426
+    ],
+    [
+     "brake_service_and_repair",
+     432
+    ],
+    [
+     "engine_repair_service",
+     237
+    ],
+    [
+     "transmission_repair",
+     107
+    ],
+    [
+     "wheel_and_rim_repair",
+     49
+    ]
+   ],
+   "towns": [
+    [
+     "Toronto",
+     1271
+    ],
+    [
+     "Calgary",
+     885
+    ],
+    [
+     "Edmonton",
+     775
+    ],
+    [
+     "Montréal",
+     752
+    ],
+    [
+     "Mississauga",
+     602
+    ],
+    [
+     "Ottawa",
+     522
+    ],
+    [
+     "Winnipeg",
+     398
+    ],
+    [
+     "Brampton",
+     376
+    ]
+   ],
+   "name": "Canada",
+   "slug": "canada"
+  },
+  {
+   "country": "PL",
+   "places": 24741,
+   "withPhone": 24079,
+   "withWebsite": 12152,
+   "withEmail": 18606,
+   "categories": [
+    [
+     "automotive_repair",
+     22685
+    ],
+    [
+     "tire_dealer_and_repair",
+     1945
+    ],
+    [
+     "auto_electrical_repair",
+     46
+    ],
+    [
+     "brake_service_and_repair",
+     30
+    ],
+    [
+     "engine_repair_service",
+     24
+    ],
+    [
+     "wheel_and_rim_repair",
+     10
+    ]
+   ],
+   "towns": [
+    [
+     "Warszawa",
+     1171
+    ],
+    [
+     "Kraków",
+     607
+    ],
+    [
+     "Wrocław",
+     581
+    ],
+    [
+     "Łódź",
+     428
+    ],
+    [
+     "Szczecin",
+     379
+    ],
+    [
+     "Poznań",
+     373
+    ],
+    [
+     "Gdańsk",
+     334
+    ],
+    [
+     "Lublin",
+     276
+    ]
+   ],
+   "name": "Poland",
+   "slug": "poland"
+  },
+  {
+   "country": "ID",
+   "places": 23709,
+   "withPhone": 21015,
+   "withWebsite": 5514,
+   "withEmail": 7722,
+   "categories": [
+    [
+     "automotive_repair",
+     21880
+    ],
+    [
+     "tire_dealer_and_repair",
+     1796
+    ],
+    [
+     "wheel_and_rim_repair",
+     19
+    ],
+    [
+     "engine_repair_service",
+     5
+    ],
+    [
+     "auto_electrical_repair",
+     5
+    ],
+    [
+     "brake_service_and_repair",
+     3
+    ]
+   ],
+   "towns": [
+    [
+     "Bekasi",
+     810
+    ],
+    [
+     "Jakarta",
+     766
+    ],
+    [
+     "Surabaya",
+     714
+    ],
+    [
+     "Medan",
+     697
+    ],
+    [
+     "Jakarta Timur",
+     505
+    ],
+    [
+     "Bandung Kota",
+     479
+    ],
+    [
+     "Depok",
+     473
+    ],
+    [
+     "Jakarta Selatan",
+     463
+    ]
+   ],
+   "name": "Indonesia",
+   "slug": "indonesia"
+  },
+  {
+   "country": "NL",
+   "places": 17784,
+   "withPhone": 16490,
+   "withWebsite": 13512,
+   "withEmail": 4150,
+   "categories": [
+    [
+     "automotive_repair",
+     16582
+    ],
+    [
+     "tire_dealer_and_repair",
+     456
+    ],
+    [
+     "engine_repair_service",
+     346
+    ],
+    [
+     "auto_electrical_repair",
+     256
+    ],
+    [
+     "trailer_repair",
+     67
+    ],
+    [
+     "brake_service_and_repair",
+     52
+    ]
+   ],
+   "towns": [
+    [
+     "Amsterdam",
+     359
+    ],
+    [
+     "Rotterdam",
+     350
+    ],
+    [
+     "Utrecht",
+     184
+    ],
+    [
+     "Breda",
+     177
+    ],
+    [
+     "Eindhoven",
+     163
+    ],
+    [
+     "Den Haag",
+     163
+    ],
+    [
+     "Apeldoorn",
+     161
+    ],
+    [
+     "Tilburg",
+     155
+    ]
+   ],
+   "name": "Netherlands",
+   "slug": "netherlands"
+  },
+  {
+   "country": "MY",
+   "places": 17751,
+   "withPhone": 16489,
+   "withWebsite": 3664,
+   "withEmail": 8107,
+   "categories": [
+    [
+     "automotive_repair",
+     15248
+    ],
+    [
+     "tire_dealer_and_repair",
+     2440
+    ],
+    [
+     "wheel_and_rim_repair",
+     47
+    ],
+    [
+     "brake_service_and_repair",
+     10
+    ],
+    [
+     "auto_electrical_repair",
+     5
+    ],
+    [
+     "engine_repair_service",
+     1
+    ]
+   ],
+   "towns": [
+    [
+     "Shah Alam",
+     807
+    ],
+    [
+     "Petaling Jaya",
+     653
+    ],
+    [
+     "Johor Bahru",
+     622
+    ],
+    [
+     "Ipoh",
+     432
+    ],
+    [
+     "Puchong",
+     423
+    ],
+    [
+     "Kuching",
+     407
+    ],
+    [
+     "Subang Jaya",
+     385
+    ],
+    [
+     "Kuantan",
+     383
+    ]
+   ],
+   "name": "Malaysia",
+   "slug": "malaysia"
+  },
+  {
+   "country": "JP",
+   "places": 15135,
+   "withPhone": 13571,
+   "withWebsite": 7555,
+   "withEmail": 2685,
+   "categories": [
+    [
+     "automotive_repair",
+     13074
+    ],
+    [
+     "tire_dealer_and_repair",
+     2020
+    ],
+    [
+     "brake_service_and_repair",
+     18
+    ],
+    [
+     "wheel_and_rim_repair",
+     17
+    ],
+    [
+     "auto_electrical_repair",
+     3
+    ],
+    [
+     "engine_repair_service",
+     3
+    ]
+   ],
+   "towns": [
+    [
+     "宇都宮市",
+     95
+    ],
+    [
+     "横浜市都筑区",
+     81
+    ],
+    [
+     "姫路市",
+     78
+    ],
+    [
+     "大分市",
+     77
+    ],
+    [
+     "江戸川区",
+     77
+    ],
+    [
+     "足立区",
+     76
+    ],
+    [
+     "八王子市",
+     76
+    ],
+    [
+     "川口市",
+     75
+    ]
+   ],
+   "name": "Japan",
+   "slug": "japan"
+  },
+  {
+   "country": "AR",
+   "places": 14801,
+   "withPhone": 13712,
+   "withWebsite": 3834,
+   "withEmail": 8787,
+   "categories": [
+    [
+     "automotive_repair",
+     13316
+    ],
+    [
+     "tire_dealer_and_repair",
+     1426
+    ],
+    [
+     "wheel_and_rim_repair",
+     48
+    ],
+    [
+     "engine_repair_service",
+     4
+    ],
+    [
+     "brake_service_and_repair",
+     3
+    ],
+    [
+     "auto_electrical_repair",
+     3
+    ]
+   ],
+   "towns": [
+    [
+     "Ciudad De Buenos Aires",
+     1147
+    ],
+    [
+     "Córdoba",
+     874
+    ],
+    [
+     "Rosario",
+     431
+    ],
+    [
+     "Mar Del Plata",
+     354
+    ],
+    [
+     "Salta",
+     249
+    ],
+    [
+     "San Miguel De Tucumán",
+     246
+    ],
+    [
+     "Bahía Blanca",
+     194
+    ],
+    [
+     "Neuquén",
+     169
+    ]
+   ],
+   "name": "Argentina",
+   "slug": "argentina"
+  },
+  {
+   "country": "TW",
+   "places": 14149,
+   "withPhone": 12480,
+   "withWebsite": 2657,
+   "withEmail": 3110,
+   "categories": [
+    [
+     "automotive_repair",
+     12575
+    ],
+    [
+     "tire_dealer_and_repair",
+     1534
+    ],
+    [
+     "wheel_and_rim_repair",
+     33
+    ],
+    [
+     "engine_repair_service",
+     3
+    ],
+    [
+     "auto_electrical_repair",
+     2
+    ],
+    [
+     "brake_service_and_repair",
+     2
+    ]
+   ],
+   "towns": [
+    [
+     "新北市",
+     2009
+    ],
+    [
+     "台中市",
+     1997
+    ],
+    [
+     "高雄市",
+     1663
+    ],
+    [
+     "桃園市",
+     1633
+    ],
+    [
+     "台南市",
+     1233
+    ],
+    [
+     "台北市",
+     1076
+    ],
+    [
+     "新竹市",
+     266
+    ],
+    [
+     "嘉義市",
+     211
+    ]
+   ],
+   "name": "Taiwan",
+   "slug": "taiwan"
+  }
+ ],
+ "banks": [
+  {
+   "country": "US",
+   "places": 154804,
+   "withPhone": 146548,
+   "withWebsite": 145106,
+   "withEmail": 38610,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     96919
+    ],
+    [
+     "bank",
+     35994
+    ],
+    [
+     "credit_union",
+     21891
+    ]
+   ],
+   "towns": [
+    [
+     "New York",
+     1646
+    ],
+    [
+     "Houston",
+     1393
+    ],
+    [
+     "Chicago",
+     1231
+    ],
+    [
+     "Dallas",
+     794
+    ],
+    [
+     "Los Angeles",
+     743
+    ],
+    [
+     "San Antonio",
+     651
+    ],
+    [
+     "Washington",
+     627
+    ],
+    [
+     "Springfield",
+     592
+    ]
+   ],
+   "name": "United States",
+   "slug": "united-states"
+  },
+  {
+   "country": "IN",
+   "places": 152537,
+   "withPhone": 105492,
+   "withWebsite": 111858,
+   "withEmail": 17385,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     64919
+    ],
+    [
+     "bank",
+     61266
+    ],
+    [
+     "credit_union",
+     26352
+    ]
+   ],
+   "towns": [
+    [
+     "Bengaluru",
+     3555
+    ],
+    [
+     "New Delhi",
+     3374
+    ],
+    [
+     "Mumbai",
+     3321
+    ],
+    [
+     "Chennai",
+     3086
+    ],
+    [
+     "Hyderabad",
+     2674
+    ],
+    [
+     "Pune",
+     2562
+    ],
+    [
+     "Kolkata",
+     2378
+    ],
+    [
+     "Ahmedabad",
+     1705
+    ]
+   ],
+   "name": "India",
+   "slug": "india"
+  },
+  {
+   "country": "DE",
+   "places": 37518,
+   "withPhone": 31837,
+   "withWebsite": 34284,
+   "withEmail": 8687,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     20024
+    ],
+    [
+     "bank",
+     11157
+    ],
+    [
+     "credit_union",
+     6337
+    ]
+   ],
+   "towns": [
+    [
+     "Berlin",
+     978
+    ],
+    [
+     "Hamburg",
+     786
+    ],
+    [
+     "München",
+     522
+    ],
+    [
+     "Frankfurt Am Main",
+     396
+    ],
+    [
+     "Köln",
+     351
+    ],
+    [
+     "Stuttgart",
+     348
+    ],
+    [
+     "Düsseldorf",
+     332
+    ],
+    [
+     "Bremen",
+     240
+    ]
+   ],
+   "name": "Germany",
+   "slug": "germany"
+  },
+  {
+   "country": "FR",
+   "places": 30834,
+   "withPhone": 10612,
+   "withWebsite": 29005,
+   "withEmail": 6868,
+   "categories": [
+    [
+     "bank",
+     25947
+    ],
+    [
+     "bank_or_credit_union",
+     4552
+    ],
+    [
+     "credit_union",
+     335
+    ]
+   ],
+   "towns": [
+    [
+     "Paris",
+     1466
+    ],
+    [
+     "Lyon",
+     276
+    ],
+    [
+     "Marseille",
+     272
+    ],
+    [
+     "Toulouse",
+     232
+    ],
+    [
+     "Nice",
+     192
+    ],
+    [
+     "Nantes",
+     183
+    ],
+    [
+     "Strasbourg",
+     180
+    ],
+    [
+     "Bordeaux",
+     175
+    ]
+   ],
+   "name": "France",
+   "slug": "france"
+  },
+  {
+   "country": "ID",
+   "places": 28152,
+   "withPhone": 22242,
+   "withWebsite": 9161,
+   "withEmail": 1397,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     21124
+    ],
+    [
+     "bank",
+     3972
+    ],
+    [
+     "credit_union",
+     3056
+    ]
+   ],
+   "towns": [
+    [
+     "Surabaya",
+     798
+    ],
+    [
+     "Jakarta",
+     758
+    ],
+    [
+     "Jakarta Selatan",
+     667
+    ],
+    [
+     "Medan",
+     586
+    ],
+    [
+     "Bandung Kota",
+     536
+    ],
+    [
+     "Jakarta Pusat",
+     526
+    ],
+    [
+     "Jakarta Barat",
+     519
+    ],
+    [
+     "Denpasar",
+     454
+    ]
+   ],
+   "name": "Indonesia",
+   "slug": "indonesia"
+  },
+  {
+   "country": "BR",
+   "places": 27355,
+   "withPhone": 20121,
+   "withWebsite": 15461,
+   "withEmail": 1289,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     14180
+    ],
+    [
+     "bank",
+     9846
+    ],
+    [
+     "credit_union",
+     3329
+    ]
+   ],
+   "towns": [
+    [
+     "São Paulo",
+     2100
+    ],
+    [
+     "Rio De Janeiro",
+     911
+    ],
+    [
+     "Porto Alegre",
+     470
+    ],
+    [
+     "Curitiba",
+     433
+    ],
+    [
+     "Belo Horizonte",
+     412
+    ],
+    [
+     "Brasília",
+     332
+    ],
+    [
+     "Goiânia",
+     280
+    ],
+    [
+     "Salvador",
+     272
+    ]
+   ],
+   "name": "Brazil",
+   "slug": "brazil"
+  },
+  {
+   "country": "IT",
+   "places": 25940,
+   "withPhone": 13468,
+   "withWebsite": 17649,
+   "withEmail": 7919,
+   "categories": [
+    [
+     "bank",
+     16773
+    ],
+    [
+     "bank_or_credit_union",
+     8983
+    ],
+    [
+     "credit_union",
+     184
+    ]
+   ],
+   "towns": [
+    [
+     "Roma",
+     1055
+    ],
+    [
+     "Milano",
+     707
+    ],
+    [
+     "Torino",
+     324
+    ],
+    [
+     "Bologna",
+     243
+    ],
+    [
+     "Napoli",
+     227
+    ],
+    [
+     "Genova",
+     220
+    ],
+    [
+     "Firenze",
+     203
+    ],
+    [
+     "Palermo",
+     184
+    ]
+   ],
+   "name": "Italy",
+   "slug": "italy"
+  },
+  {
+   "country": "ES",
+   "places": 19562,
+   "withPhone": 17456,
+   "withWebsite": 17870,
+   "withEmail": 375,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     14017
+    ],
+    [
+     "bank",
+     4994
+    ],
+    [
+     "credit_union",
+     551
+    ]
+   ],
+   "towns": [
+    [
+     "Madrid",
+     1305
+    ],
+    [
+     "Barcelona",
+     701
+    ],
+    [
+     "Valencia",
+     270
+    ],
+    [
+     "Sevilla",
+     253
+    ],
+    [
+     "Zaragoza",
+     235
+    ],
+    [
+     "Murcia",
+     178
+    ],
+    [
+     "Valladolid",
+     143
+    ],
+    [
+     "Málaga",
+     142
+    ]
+   ],
+   "name": "Spain",
+   "slug": "spain"
+  },
+  {
+   "country": "TR",
+   "places": 17918,
+   "withPhone": 11630,
+   "withWebsite": 11562,
+   "withEmail": 599,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     9205
+    ],
+    [
+     "bank",
+     8481
+    ],
+    [
+     "credit_union",
+     232
+    ]
+   ],
+   "towns": [
+    [
+     "İstanbul",
+     2207
+    ],
+    [
+     "Ankara",
+     761
+    ],
+    [
+     "İzmir",
+     417
+    ],
+    [
+     "Bursa",
+     369
+    ],
+    [
+     "Antalya",
+     312
+    ],
+    [
+     "Çankaya",
+     281
+    ],
+    [
+     "Adana",
+     201
+    ],
+    [
+     "İzmi̇r",
+     180
+    ]
+   ],
+   "name": "Türkiye",
+   "slug": "turkiye"
+  },
+  {
+   "country": "JP",
+   "places": 17897,
+   "withPhone": 10362,
+   "withWebsite": 9237,
+   "withEmail": 28,
+   "categories": [
+    [
+     "bank",
+     11761
+    ],
+    [
+     "bank_or_credit_union",
+     4671
+    ],
+    [
+     "credit_union",
+     1465
+    ]
+   ],
+   "towns": [
+    [
+     "中央区",
+     128
+    ],
+    [
+     "千代田区",
+     127
+    ],
+    [
+     "大阪市",
+     95
+    ],
+    [
+     "港区",
+     88
+    ],
+    [
+     "大阪市中央区",
+     81
+    ],
+    [
+     "新宿区",
+     80
+    ],
+    [
+     "横浜市",
+     79
+    ],
+    [
+     "福岡市",
+     74
+    ]
+   ],
+   "name": "Japan",
+   "slug": "japan"
+  },
+  {
+   "country": "GB",
+   "places": 16137,
+   "withPhone": 13921,
+   "withWebsite": 15292,
+   "withEmail": 433,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     7708
+    ],
+    [
+     "bank",
+     7562
+    ],
+    [
+     "credit_union",
+     867
+    ]
+   ],
+   "towns": [
+    [
+     "London",
+     1376
+    ],
+    [
+     "Glasgow",
+     234
+    ],
+    [
+     "Manchester",
+     217
+    ],
+    [
+     "Birmingham",
+     204
+    ],
+    [
+     "Bristol",
+     155
+    ],
+    [
+     "Edinburgh",
+     148
+    ],
+    [
+     "Leeds",
+     136
+    ],
+    [
+     "Liverpool",
+     115
+    ]
+   ],
+   "name": "United Kingdom",
+   "slug": "united-kingdom"
+  },
+  {
+   "country": "MX",
+   "places": 15419,
+   "withPhone": 12120,
+   "withWebsite": 11097,
+   "withEmail": 485,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     10512
+    ],
+    [
+     "bank",
+     4345
+    ],
+    [
+     "credit_union",
+     562
+    ]
+   ],
+   "towns": [
+    [
+     "Monterrey",
+     447
+    ],
+    [
+     "Guadalajara",
+     397
+    ],
+    [
+     "Ciudad De México",
+     364
+    ],
+    [
+     "Cuauhtémoc",
+     256
+    ],
+    [
+     "Puebla",
+     254
+    ],
+    [
+     "Tijuana",
+     232
+    ],
+    [
+     "Zapopan",
+     231
+    ],
+    [
+     "Mérida",
+     213
+    ]
+   ],
+   "name": "Mexico",
+   "slug": "mexico"
+  },
+  {
+   "country": "CA",
+   "places": 12690,
+   "withPhone": 11261,
+   "withWebsite": 12321,
+   "withEmail": 1554,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     6345
+    ],
+    [
+     "bank",
+     4629
+    ],
+    [
+     "credit_union",
+     1716
+    ]
+   ],
+   "towns": [
+    [
+     "Toronto",
+     817
+    ],
+    [
+     "Calgary",
+     476
+    ],
+    [
+     "Edmonton",
+     332
+    ],
+    [
+     "Vancouver",
+     317
+    ],
+    [
+     "Montréal",
+     272
+    ],
+    [
+     "Winnipeg",
+     268
+    ],
+    [
+     "Ottawa",
+     255
+    ],
+    [
+     "Mississauga",
+     245
+    ]
+   ],
+   "name": "Canada",
+   "slug": "canada"
+  },
+  {
+   "country": "TH",
+   "places": 11871,
+   "withPhone": 6918,
+   "withWebsite": 4518,
+   "withEmail": 620,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     8872
+    ],
+    [
+     "bank",
+     2503
+    ],
+    [
+     "credit_union",
+     496
+    ]
+   ],
+   "towns": [
+    [
+     "กรุงเทพมหานคร",
+     2048
+    ],
+    [
+     "เชียงใหม่",
+     188
+    ],
+    [
+     "ชลบุรี",
+     151
+    ],
+    [
+     "หาดใหญ่",
+     139
+    ],
+    [
+     "ภูเก็ต",
+     137
+    ],
+    [
+     "นครราชสีมา",
+     125
+    ],
+    [
+     "พัทยา",
+     124
+    ],
+    [
+     "ขอนแก่น",
+     121
+    ]
+   ],
+   "name": "Thailand",
+   "slug": "thailand"
+  },
+  {
+   "country": "PH",
+   "places": 11623,
+   "withPhone": 7528,
+   "withWebsite": 6323,
+   "withEmail": 1051,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     8474
+    ],
+    [
+     "bank",
+     2825
+    ],
+    [
+     "credit_union",
+     324
+    ]
+   ],
+   "towns": [
+    [
+     "Quezon City",
+     884
+    ],
+    [
+     "Manila",
+     542
+    ],
+    [
+     "Makati",
+     410
+    ],
+    [
+     "Davao City",
+     324
+    ],
+    [
+     "Cebu City",
+     273
+    ],
+    [
+     "Pasig",
+     216
+    ],
+    [
+     "Taguig City",
+     185
+    ],
+    [
+     "Parañaque",
+     153
+    ]
+   ],
+   "name": "Philippines",
+   "slug": "philippines"
+  },
+  {
+   "country": "RU",
+   "places": 11203,
+   "withPhone": 6209,
+   "withWebsite": 7639,
+   "withEmail": 919,
+   "categories": [
+    [
+     "bank",
+     7371
+    ],
+    [
+     "bank_or_credit_union",
+     3824
+    ],
+    [
+     "credit_union",
+     8
+    ]
+   ],
+   "towns": [
+    [
+     "Москва",
+     1411
+    ],
+    [
+     "Санкт-Петербург",
+     563
+    ],
+    [
+     "Moscow",
+     286
+    ],
+    [
+     "Новосибирск",
+     176
+    ],
+    [
+     "Екатеринбург",
+     166
+    ],
+    [
+     "Казань",
+     157
+    ],
+    [
+     "Ростов-На-Дону",
+     152
+    ],
+    [
+     "Краснодар",
+     148
+    ]
+   ],
+   "name": "Russia",
+   "slug": "russia"
+  },
+  {
+   "country": "VN",
+   "places": 8159,
+   "withPhone": 6722,
+   "withWebsite": 3177,
+   "withEmail": 1502,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     6636
+    ],
+    [
+     "bank",
+     1140
+    ],
+    [
+     "credit_union",
+     383
+    ]
+   ],
+   "towns": [
+    [
+     "Quận 1",
+     230
+    ],
+    [
+     "Quận Đống Đa",
+     188
+    ],
+    [
+     "Thủ Đức",
+     184
+    ],
+    [
+     "Quận Cầu Giấy",
+     158
+    ],
+    [
+     "Quận Hoàn Kiếm",
+     158
+    ],
+    [
+     "Quận Hai Bà Trưng",
+     144
+    ],
+    [
+     "Quận Tân Bình",
+     140
+    ],
+    [
+     "Biên Hòa",
+     138
+    ]
+   ],
+   "name": "Vietnam",
+   "slug": "vietnam"
+  },
+  {
+   "country": "BE",
+   "places": 7246,
+   "withPhone": 4854,
+   "withWebsite": 5513,
+   "withEmail": 1380,
+   "categories": [
+    [
+     "bank",
+     5367
+    ],
+    [
+     "bank_or_credit_union",
+     1854
+    ],
+    [
+     "credit_union",
+     25
+    ]
+   ],
+   "towns": [
+    [
+     "Antwerpen",
+     137
+    ],
+    [
+     "Bruxelles",
+     129
+    ],
+    [
+     "Brussels",
+     102
+    ],
+    [
+     "Gent",
+     92
+    ],
+    [
+     "Liège",
+     72
+    ],
+    [
+     "Charleroi",
+     66
+    ],
+    [
+     "Antwerp",
+     62
+    ],
+    [
+     "Hasselt",
+     60
+    ]
+   ],
+   "name": "Belgium",
+   "slug": "belgium"
+  },
+  {
+   "country": "PL",
+   "places": 6718,
+   "withPhone": 3937,
+   "withWebsite": 4255,
+   "withEmail": 1451,
+   "categories": [
+    [
+     "bank",
+     3600
+    ],
+    [
+     "bank_or_credit_union",
+     2993
+    ],
+    [
+     "credit_union",
+     125
+    ]
+   ],
+   "towns": [
+    [
+     "Warszawa",
+     447
+    ],
+    [
+     "Kraków",
+     171
+    ],
+    [
+     "Wrocław",
+     150
+    ],
+    [
+     "Poznań",
+     116
+    ],
+    [
+     "Łódź",
+     111
+    ],
+    [
+     "Szczecin",
+     83
+    ],
+    [
+     "Gdańsk",
+     83
+    ],
+    [
+     "Lublin",
+     69
+    ]
+   ],
+   "name": "Poland",
+   "slug": "poland"
+  },
+  {
+   "country": "AU",
+   "places": 5998,
+   "withPhone": 5422,
+   "withWebsite": 5401,
+   "withEmail": 1043,
+   "categories": [
+    [
+     "bank_or_credit_union",
+     3508
+    ],
+    [
+     "bank",
+     2274
+    ],
+    [
+     "credit_union",
+     216
+    ]
+   ],
+   "towns": [
+    [
+     "Melbourne",
+     368
+    ],
+    [
+     "Sydney",
+     368
+    ],
+    [
+     "Brisbane",
+     191
+    ],
+    [
+     "Perth",
+     151
+    ],
+    [
+     "Adelaide",
+     99
+    ],
+    [
+     "Gold Coast",
+     33
+    ],
+    [
+     "Cairns",
+     30
+    ],
+    [
+     "Newcastle",
+     27
+    ]
+   ],
+   "name": "Australia",
+   "slug": "australia"
+  }
+ ],
+ "home-services": [
+  {
+   "country": "US",
+   "places": 1096264,
+   "withPhone": 1040044,
+   "withWebsite": 875393,
+   "withEmail": 382220,
+   "categories": [
+    [
+     "contractor",
+     213908
+    ],
+    [
+     "hvac_service",
+     65968
+    ],
+    [
+     "home_service",
+     57979
+    ],
+    [
+     "roofing",
+     57278
+    ],
+    [
+     "landscaping",
+     55572
+    ],
+    [
+     "plumbing",
+     47997
+    ]
+   ],
+   "towns": [
+    [
+     "Houston",
+     12750
+    ],
+    [
+     "New York",
+     9430
+    ],
+    [
+     "Los Angeles",
+     6628
+    ],
+    [
+     "Dallas",
+     6296
+    ],
+    [
+     "Phoenix",
+     6086
+    ],
+    [
+     "Chicago",
+     6080
+    ],
+    [
+     "Miami",
+     5828
+    ],
+    [
+     "San Antonio",
+     5784
+    ]
+   ],
+   "name": "United States",
+   "slug": "united-states"
+  },
+  {
+   "country": "DE",
+   "places": 338917,
+   "withPhone": 327969,
+   "withWebsite": 247527,
+   "withEmail": 44642,
+   "categories": [
+    [
+     "contractor",
+     38757
+    ],
+    [
+     "carpenter",
+     32824
+    ],
+    [
+     "electrician",
+     30931
+    ],
+    [
+     "painting",
+     24897
+    ],
+    [
+     "plumbing",
+     20617
+    ],
+    [
+     "hvac_service",
+     19070
+    ]
+   ],
+   "towns": [
+    [
+     "Berlin",
+     10646
+    ],
+    [
+     "Hamburg",
+     6296
+    ],
+    [
+     "Düsseldorf",
+     2440
+    ],
+    [
+     "Munich",
+     2367
+    ],
+    [
+     "München",
+     2291
+    ],
+    [
+     "Essen",
+     2141
+    ],
+    [
+     "Stuttgart",
+     1933
+    ],
+    [
+     "Dortmund",
+     1788
+    ]
+   ],
+   "name": "Germany",
+   "slug": "germany"
+  },
+  {
+   "country": "GB",
+   "places": 315444,
+   "withPhone": 293551,
+   "withWebsite": 214116,
+   "withEmail": 47934,
+   "categories": [
+    [
+     "contractor",
+     43787
+    ],
+    [
+     "electrician",
+     26567
+    ],
+    [
+     "plumbing",
+     21290
+    ],
+    [
+     "roofing",
+     16965
+    ],
+    [
+     "gardener",
+     15816
+    ],
+    [
+     "carpenter",
+     14833
+    ]
+   ],
+   "towns": [
+    [
+     "London",
+     22696
+    ],
+    [
+     "Glasgow",
+     4111
+    ],
+    [
+     "Manchester",
+     3955
+    ],
+    [
+     "Bristol",
+     3887
+    ],
+    [
+     "Birmingham",
+     3593
+    ],
+    [
+     "Nottingham",
+     3236
+    ],
+    [
+     "Leeds",
+     2934
+    ],
+    [
+     "Leicester",
+     2401
+    ]
+   ],
+   "name": "United Kingdom",
+   "slug": "united-kingdom"
+  },
+  {
+   "country": "FR",
+   "places": 286933,
+   "withPhone": 273238,
+   "withWebsite": 164295,
+   "withEmail": 51875,
+   "categories": [
+    [
+     "contractor",
+     39861
+    ],
+    [
+     "carpenter",
+     26101
+    ],
+    [
+     "electrician",
+     24756
+    ],
+    [
+     "roofing",
+     20123
+    ],
+    [
+     "painting",
+     18007
+    ],
+    [
+     "plumbing",
+     17737
+    ]
+   ],
+   "towns": [
+    [
+     "Paris",
+     7135
+    ],
+    [
+     "Marseille",
+     2497
+    ],
+    [
+     "Lyon",
+     1863
+    ],
+    [
+     "Toulouse",
+     1791
+    ],
+    [
+     "Nice",
+     1730
+    ],
+    [
+     "Bordeaux",
+     1266
+    ],
+    [
+     "Montpellier",
+     1038
+    ],
+    [
+     "Nantes",
+     938
+    ]
+   ],
+   "name": "France",
+   "slug": "france"
+  },
+  {
+   "country": "IT",
+   "places": 140213,
+   "withPhone": 132916,
+   "withWebsite": 74582,
+   "withEmail": 25400,
+   "categories": [
+    [
+     "plumbing",
+     15586
+    ],
+    [
+     "electrician",
+     15053
+    ],
+    [
+     "contractor",
+     13774
+    ],
+    [
+     "carpenter",
+     11299
+    ],
+    [
+     "interior_design",
+     8830
+    ],
+    [
+     "building_contractor",
+     8456
+    ]
+   ],
+   "towns": [
+    [
+     "Rome",
+     3007
+    ],
+    [
+     "Roma",
+     2455
+    ],
+    [
+     "Milan",
+     1795
+    ],
+    [
+     "Milano",
+     1389
+    ],
+    [
+     "Turin",
+     1178
+    ],
+    [
+     "Palermo",
+     1060
+    ],
+    [
+     "Bologna",
+     983
+    ],
+    [
+     "Torino",
+     927
+    ]
+   ],
+   "name": "Italy",
+   "slug": "italy"
+  },
+  {
+   "country": "BR",
+   "places": 104745,
+   "withPhone": 101140,
+   "withWebsite": 43486,
+   "withEmail": 67335,
+   "categories": [
+    [
+     "contractor",
+     9801
+    ],
+    [
+     "glass_and_mirror_sales_service",
+     9358
+    ],
+    [
+     "home_cleaning",
+     7910
+    ],
+    [
+     "appliance_repair_service",
+     6876
+    ],
+    [
+     "hvac_service",
+     5699
+    ],
+    [
+     "sewing_and_alterations",
+     5507
+    ]
+   ],
+   "towns": [
+    [
+     "São Paulo",
+     9399
+    ],
+    [
+     "Rio De Janeiro",
+     3672
+    ],
+    [
+     "Curitiba",
+     2653
+    ],
+    [
+     "Belo Horizonte",
+     1971
+    ],
+    [
+     "Porto Alegre",
+     1641
+    ],
+    [
+     "Campinas",
+     1285
+    ],
+    [
+     "Goiânia",
+     1251
+    ],
+    [
+     "Fortaleza",
+     1168
+    ]
+   ],
+   "name": "Brazil",
+   "slug": "brazil"
+  },
+  {
+   "country": "NL",
+   "places": 100953,
+   "withPhone": 94573,
+   "withWebsite": 63417,
+   "withEmail": 10156,
+   "categories": [
+    [
+     "contractor",
+     27783
+    ],
+    [
+     "painting",
+     8541
+    ],
+    [
+     "carpenter",
+     5417
+    ],
+    [
+     "interior_design",
+     4004
+    ],
+    [
+     "electrician",
+     3893
+    ],
+    [
+     "landscaping",
+     3845
+    ]
+   ],
+   "towns": [
+    [
+     "Amsterdam",
+     2654
+    ],
+    [
+     "Rotterdam",
+     1719
+    ],
+    [
+     "The Hague",
+     1570
+    ],
+    [
+     "Utrecht",
+     1022
+    ],
+    [
+     "Eindhoven",
+     986
+    ],
+    [
+     "Tilburg",
+     833
+    ],
+    [
+     "Almere",
+     824
+    ],
+    [
+     "Haarlem",
+     804
+    ]
+   ],
+   "name": "Netherlands",
+   "slug": "netherlands"
+  },
+  {
+   "country": "ES",
+   "places": 100802,
+   "withPhone": 91798,
+   "withWebsite": 54721,
+   "withEmail": 13900,
+   "categories": [
+    [
+     "electrician",
+     12010
+    ],
+    [
+     "contractor",
+     10305
+    ],
+    [
+     "carpenter",
+     6762
+    ],
+    [
+     "interior_design",
+     6757
+    ],
+    [
+     "plumbing",
+     5854
+    ],
+    [
+     "hvac_service",
+     5575
+    ]
+   ],
+   "towns": [
+    [
+     "Madrid",
+     7304
+    ],
+    [
+     "Barcelona",
+     4334
+    ],
+    [
+     "Valencia",
+     1610
+    ],
+    [
+     "Zaragoza",
+     1477
+    ],
+    [
+     "Málaga",
+     1284
+    ],
+    [
+     "Palma",
+     1215
+    ],
+    [
+     "Alicante",
+     802
+    ],
+    [
+     "Murcia",
+     757
+    ]
+   ],
+   "name": "Spain",
+   "slug": "spain"
+  },
+  {
+   "country": "CA",
+   "places": 97210,
+   "withPhone": 96132,
+   "withWebsite": 80691,
+   "withEmail": 57650,
+   "categories": [
+    [
+     "contractor",
+     16925
+    ],
+    [
+     "home_service",
+     9723
+    ],
+    [
+     "electrician",
+     5155
+    ],
+    [
+     "landscaping",
+     4879
+    ],
+    [
+     "home_cleaning",
+     4621
+    ],
+    [
+     "hvac_service",
+     4582
+    ]
+   ],
+   "towns": [
+    [
+     "Toronto",
+     5272
+    ],
+    [
+     "Calgary",
+     4031
+    ],
+    [
+     "Edmonton",
+     3182
+    ],
+    [
+     "Montréal",
+     2433
+    ],
+    [
+     "Ottawa",
+     2244
+    ],
+    [
+     "Mississauga",
+     2179
+    ],
+    [
+     "Surrey",
+     1704
+    ],
+    [
+     "Winnipeg",
+     1540
+    ]
+   ],
+   "name": "Canada",
+   "slug": "canada"
+  },
+  {
+   "country": "AU",
+   "places": 77265,
+   "withPhone": 75693,
+   "withWebsite": 64038,
+   "withEmail": 43994,
+   "categories": [
+    [
+     "contractor",
+     11487
+    ],
+    [
+     "home_service",
+     9057
+    ],
+    [
+     "electrician",
+     6576
+    ],
+    [
+     "plumbing",
+     4837
+    ],
+    [
+     "home_cleaning",
+     3808
+    ],
+    [
+     "landscaping",
+     2637
+    ]
+   ],
+   "towns": [
+    [
+     "Sydney",
+     8610
+    ],
+    [
+     "Melbourne",
+     8450
+    ],
+    [
+     "Brisbane",
+     5031
+    ],
+    [
+     "Perth",
+     4478
+    ],
+    [
+     "Adelaide",
+     2215
+    ],
+    [
+     "Gold Coast",
+     1774
+    ],
+    [
+     "Sunshine Coast",
+     864
+    ],
+    [
+     "Central Coast",
+     783
+    ]
+   ],
+   "name": "Australia",
+   "slug": "australia"
+  },
+  {
+   "country": "IN",
+   "places": 66595,
+   "withPhone": 62186,
+   "withWebsite": 37694,
+   "withEmail": 41829,
+   "categories": [
+    [
+     "interior_design",
+     22330
+    ],
+    [
+     "home_cleaning",
+     3796
+    ],
+    [
+     "contractor",
+     3438
+    ],
+    [
+     "home_service",
+     3028
+    ],
+    [
+     "solar_installation",
+     2844
+    ],
+    [
+     "hvac_service",
+     2609
+    ]
+   ],
+   "towns": [
+    [
+     "Bengaluru",
+     4220
+    ],
+    [
+     "Delhi",
+     3342
+    ],
+    [
+     "Mumbai",
+     3323
+    ],
+    [
+     "Chennai",
+     3275
+    ],
+    [
+     "Hyderabad",
+     2907
+    ],
+    [
+     "Kolkata",
+     2358
+    ],
+    [
+     "Pune",
+     2138
+    ],
+    [
+     "Ahmedabad",
+     1724
+    ]
+   ],
+   "name": "India",
+   "slug": "india"
+  },
+  {
+   "country": "MX",
+   "places": 56866,
+   "withPhone": 53451,
+   "withWebsite": 18287,
+   "withEmail": 35443,
+   "categories": [
+    [
+     "home_cleaning",
+     5378
+    ],
+    [
+     "carpenter",
+     4965
+    ],
+    [
+     "hvac_service",
+     3811
+    ],
+    [
+     "key_and_locksmith",
+     3557
+    ],
+    [
+     "home_service",
+     3413
+    ],
+    [
+     "interior_design",
+     3247
+    ]
+   ],
+   "towns": [
+    [
+     "Monterrey",
+     1868
+    ],
+    [
+     "Guadalajara",
+     1849
+    ],
+    [
+     "Mérida",
+     1431
+    ],
+    [
+     "Zapopan",
+     1340
+    ],
+    [
+     "Puebla",
+     1285
+    ],
+    [
+     "Tijuana",
+     1251
+    ],
+    [
+     "León",
+     1069
+    ],
+    [
+     "Mexicali",
+     986
+    ]
+   ],
+   "name": "Mexico",
+   "slug": "mexico"
+  },
+  {
+   "country": "BE",
+   "places": 53342,
+   "withPhone": 49688,
+   "withWebsite": 30880,
+   "withEmail": 7287,
+   "categories": [
+    [
+     "contractor",
+     10120
+    ],
+    [
+     "electrician",
+     4808
+    ],
+    [
+     "hvac_service",
+     4418
+    ],
+    [
+     "roofing",
+     4216
+    ],
+    [
+     "carpenter",
+     2850
+    ],
+    [
+     "painting",
+     2485
+    ]
+   ],
+   "towns": [
+    [
+     "Bruxelles",
+     1562
+    ],
+    [
+     "Antwerp",
+     982
+    ],
+    [
+     "Brussels",
+     715
+    ],
+    [
+     "Ghent",
+     605
+    ],
+    [
+     "Charleroi",
+     572
+    ],
+    [
+     "Liège",
+     510
+    ],
+    [
+     "Antwerpen",
+     451
+    ],
+    [
+     "Namur",
+     431
+    ]
+   ],
+   "name": "Belgium",
+   "slug": "belgium"
+  },
+  {
+   "country": "CH",
+   "places": 47258,
+   "withPhone": 43449,
+   "withWebsite": 30015,
+   "withEmail": 4810,
+   "categories": [
+    [
+     "contractor",
+     5856
+    ],
+    [
+     "painting",
+     5747
+    ],
+    [
+     "carpenter",
+     4930
+    ],
+    [
+     "electrician",
+     3051
+    ],
+    [
+     "landscape_architect",
+     2079
+    ],
+    [
+     "building_contractor",
+     2065
+    ]
+   ],
+   "towns": [
+    [
+     "Zürich",
+     1493
+    ],
+    [
+     "Genève",
+     971
+    ],
+    [
+     "Basel",
+     846
+    ],
+    [
+     "Bern",
+     625
+    ],
+    [
+     "Lausanne",
+     589
+    ],
+    [
+     "Winterthur",
+     503
+    ],
+    [
+     "Lugano",
+     321
+    ],
+    [
+     "St. Gallen",
+     316
+    ]
+   ],
+   "name": "Switzerland",
+   "slug": "switzerland"
+  },
+  {
+   "country": "PL",
+   "places": 39831,
+   "withPhone": 39097,
+   "withWebsite": 24284,
+   "withEmail": 33580,
+   "categories": [
+    [
+     "contractor",
+     7073
+    ],
+    [
+     "interior_design",
+     2826
+    ],
+    [
+     "hvac_service",
+     2600
+    ],
+    [
+     "electrician",
+     2524
+    ],
+    [
+     "carpenter",
+     2396
+    ],
+    [
+     "home_cleaning",
+     2060
+    ]
+   ],
+   "towns": [
+    [
+     "Warszawa",
+     2238
+    ],
+    [
+     "Kraków",
+     1103
+    ],
+    [
+     "Wrocław",
+     1035
+    ],
+    [
+     "Poznań",
+     833
+    ],
+    [
+     "Łódź",
+     781
+    ],
+    [
+     "Gdańsk",
+     551
+    ],
+    [
+     "Szczecin",
+     488
+    ],
+    [
+     "Lublin",
+     458
+    ]
+   ],
+   "name": "Poland",
+   "slug": "poland"
+  },
+  {
+   "country": "TR",
+   "places": 36833,
+   "withPhone": 34186,
+   "withWebsite": 18021,
+   "withEmail": 20609,
+   "categories": [
+    [
+     "contractor",
+     4912
+    ],
+    [
+     "home_cleaning",
+     3186
+    ],
+    [
+     "hvac_service",
+     2920
+    ],
+    [
+     "electrician",
+     2747
+    ],
+    [
+     "carpet_cleaning",
+     2523
+    ],
+    [
+     "glass_and_mirror_sales_service",
+     2043
+    ]
+   ],
+   "towns": [
+    [
+     "Çankaya",
+     698
+    ],
+    [
+     "Osmangazi",
+     620
+    ],
+    [
+     "Ümraniye",
+     602
+    ],
+    [
+     "Muratpaşa",
+     586
+    ],
+    [
+     "Yenimahalle",
+     564
+    ],
+    [
+     "Selçuklu",
+     540
+    ],
+    [
+     "Nilüfer",
+     518
+    ],
+    [
+     "Şişli",
+     451
+    ]
+   ],
+   "name": "Türkiye",
+   "slug": "turkiye"
+  },
+  {
+   "country": "SE",
+   "places": 31557,
+   "withPhone": 27439,
+   "withWebsite": 20190,
+   "withEmail": 6419,
+   "categories": [
+    [
+     "contractor",
+     8028
+    ],
+    [
+     "electrician",
+     3191
+    ],
+    [
+     "painting",
+     1624
+    ],
+    [
+     "plumbing",
+     1554
+    ],
+    [
+     "carpenter",
+     1488
+    ],
+    [
+     "home_cleaning",
+     1298
+    ]
+   ],
+   "towns": [
+    [
+     "Stockholm",
+     1517
+    ],
+    [
+     "Malmö",
+     800
+    ],
+    [
+     "Uppsala",
+     483
+    ],
+    [
+     "Göteborg",
+     472
+    ],
+    [
+     "Västerås",
+     417
+    ],
+    [
+     "Örebro",
+     413
+    ],
+    [
+     "Gothenburg",
+     410
+    ],
+    [
+     "Linköping",
+     357
+    ]
+   ],
+   "name": "Sweden",
+   "slug": "sweden"
+  },
+  {
+   "country": "DK",
+   "places": 30714,
+   "withPhone": 29005,
+   "withWebsite": 19166,
+   "withEmail": 4739,
+   "categories": [
+    [
+     "carpenter",
+     6689
+    ],
+    [
+     "contractor",
+     5041
+    ],
+    [
+     "electrician",
+     2319
+    ],
+    [
+     "painting",
+     2225
+    ],
+    [
+     "hvac_service",
+     1461
+    ],
+    [
+     "home_service",
+     1422
+    ]
+   ],
+   "towns": [
+    [
+     "Copenhagen",
+     761
+    ],
+    [
+     "København",
+     662
+    ],
+    [
+     "Odense",
+     640
+    ],
+    [
+     "Aarhus",
+     541
+    ],
+    [
+     "Aalborg",
+     454
+    ],
+    [
+     "Roskilde",
+     396
+    ],
+    [
+     "Rødovre",
+     381
+    ],
+    [
+     "Hvidovre",
+     344
+    ]
+   ],
+   "name": "Denmark",
+   "slug": "denmark"
+  },
+  {
+   "country": "NO",
+   "places": 29153,
+   "withPhone": 27133,
+   "withWebsite": 13978,
+   "withEmail": 4672,
+   "categories": [
+    [
+     "contractor",
+     9760
+    ],
+    [
+     "carpenter",
+     2687
+    ],
+    [
+     "plumbing",
+     2672
+    ],
+    [
+     "electrician",
+     2347
+    ],
+    [
+     "building_contractor",
+     1267
+    ],
+    [
+     "painting",
+     1210
+    ]
+   ],
+   "towns": [
+    [
+     "Oslo",
+     2834
+    ],
+    [
+     "Trondheim",
+     670
+    ],
+    [
+     "Stavanger",
+     406
+    ],
+    [
+     "Bergen",
+     394
+    ],
+    [
+     "Drammen",
+     361
+    ],
+    [
+     "Sandnes",
+     354
+    ],
+    [
+     "Skien",
+     330
+    ],
+    [
+     "Sandefjord",
+     327
+    ]
+   ],
+   "name": "Norway",
+   "slug": "norway"
+  },
+  {
+   "country": "AT",
+   "places": 27610,
+   "withPhone": 26214,
+   "withWebsite": 19803,
+   "withEmail": 5153,
+   "categories": [
+    [
+     "contractor",
+     3421
+    ],
+    [
+     "carpenter",
+     3377
+    ],
+    [
+     "painting",
+     2102
+    ],
+    [
+     "electrician",
+     2045
+    ],
+    [
+     "plumbing",
+     1629
+    ],
+    [
+     "roofing",
+     1262
+    ]
+   ],
+   "towns": [
+    [
+     "Vienna",
+     2369
+    ],
+    [
+     "Wien",
+     1694
+    ],
+    [
+     "Graz",
+     666
+    ],
+    [
+     "Salzburg",
+     451
+    ],
+    [
+     "Linz",
+     406
+    ],
+    [
+     "Innsbruck",
+     367
+    ],
+    [
+     "Klagenfurt Am Wörthersee",
+     313
+    ],
+    [
+     "Dornbirn",
+     187
+    ]
+   ],
+   "name": "Austria",
+   "slug": "austria"
+  }
+ ],
+ "estate-agents": [
+  {
+   "country": "US",
+   "places": 413564,
+   "withPhone": 404704,
+   "withWebsite": 352513,
+   "withEmail": 254082,
+   "categories": [
+    [
+     "real_estate_agent",
+     411893
+    ],
+    [
+     "apartment_agent",
+     1671
+    ]
+   ],
+   "towns": [
+    [
+     "New York",
+     4002
+    ],
+    [
+     "Houston",
+     3824
+    ],
+    [
+     "Las Vegas",
+     3300
+    ],
+    [
+     "Chicago",
+     3104
+    ],
+    [
+     "Miami",
+     2845
+    ],
+    [
+     "Orlando",
+     2689
+    ],
+    [
+     "Austin",
+     2676
+    ],
+    [
+     "San Diego",
+     2384
+    ]
+   ],
+   "name": "United States",
+   "slug": "united-states"
+  },
+  {
+   "country": "DE",
+   "places": 58531,
+   "withPhone": 54548,
+   "withWebsite": 42106,
+   "withEmail": 8108,
+   "categories": [
+    [
+     "real_estate_agent",
+     57156
+    ],
+    [
+     "apartment_agent",
+     1375
+    ]
+   ],
+   "towns": [
+    [
+     "Berlin",
+     3843
+    ],
+    [
+     "Hamburg",
+     2351
+    ],
+    [
+     "Munich",
+     1102
+    ],
+    [
+     "Düsseldorf",
+     1009
+    ],
+    [
+     "Frankfurt Am Main",
+     772
+    ],
+    [
+     "Stuttgart",
+     713
+    ],
+    [
+     "Cologne",
+     699
+    ],
+    [
+     "Leipzig",
+     675
+    ]
+   ],
+   "name": "Germany",
+   "slug": "germany"
+  },
+  {
+   "country": "FR",
+   "places": 47587,
+   "withPhone": 42082,
+   "withWebsite": 32547,
+   "withEmail": 12065,
+   "categories": [
+    [
+     "real_estate_agent",
+     46815
+    ],
+    [
+     "apartment_agent",
+     772
+    ]
+   ],
+   "towns": [
+    [
+     "Paris",
+     3871
+    ],
+    [
+     "Marseille",
+     838
+    ],
+    [
+     "Nice",
+     833
+    ],
+    [
+     "Lyon",
+     777
+    ],
+    [
+     "Toulouse",
+     665
+    ],
+    [
+     "Bordeaux",
+     535
+    ],
+    [
+     "Montpellier",
+     436
+    ],
+    [
+     "Cannes",
+     384
+    ]
+   ],
+   "name": "France",
+   "slug": "france"
+  },
+  {
+   "country": "ES",
+   "places": 38214,
+   "withPhone": 33453,
+   "withWebsite": 21988,
+   "withEmail": 6649,
+   "categories": [
+    [
+     "real_estate_agent",
+     36643
+    ],
+    [
+     "apartment_agent",
+     1571
+    ]
+   ],
+   "towns": [
+    [
+     "Madrid",
+     3437
+    ],
+    [
+     "Barcelona",
+     2448
+    ],
+    [
+     "Valencia",
+     936
+    ],
+    [
+     "Marbella",
+     835
+    ],
+    [
+     "Málaga",
+     657
+    ],
+    [
+     "Palma",
+     634
+    ],
+    [
+     "Torrevieja",
+     560
+    ],
+    [
+     "Alicante",
+     537
+    ]
+   ],
+   "name": "Spain",
+   "slug": "spain"
+  },
+  {
+   "country": "GB",
+   "places": 34972,
+   "withPhone": 32568,
+   "withWebsite": 28605,
+   "withEmail": 8420,
+   "categories": [
+    [
+     "real_estate_agent",
+     34413
+    ],
+    [
+     "apartment_agent",
+     559
+    ]
+   ],
+   "towns": [
+    [
+     "London",
+     6117
+    ],
+    [
+     "Manchester",
+     568
+    ],
+    [
+     "Birmingham",
+     538
+    ],
+    [
+     "Glasgow",
+     410
+    ],
+    [
+     "Bristol",
+     385
+    ],
+    [
+     "Leeds",
+     369
+    ],
+    [
+     "Liverpool",
+     320
+    ],
+    [
+     "Leicester",
+     313
+    ]
+   ],
+   "name": "United Kingdom",
+   "slug": "united-kingdom"
+  },
+  {
+   "country": "CA",
+   "places": 34156,
+   "withPhone": 33437,
+   "withWebsite": 29243,
+   "withEmail": 26876,
+   "categories": [
+    [
+     "real_estate_agent",
+     34144
+    ],
+    [
+     "apartment_agent",
+     12
+    ]
+   ],
+   "towns": [
+    [
+     "Toronto",
+     3176
+    ],
+    [
+     "Mississauga",
+     1736
+    ],
+    [
+     "Calgary",
+     1421
+    ],
+    [
+     "Vancouver",
+     1177
+    ],
+    [
+     "Brampton",
+     965
+    ],
+    [
+     "Montréal",
+     929
+    ],
+    [
+     "Edmonton",
+     880
+    ],
+    [
+     "Ottawa",
+     842
+    ]
+   ],
+   "name": "Canada",
+   "slug": "canada"
+  },
+  {
+   "country": "IT",
+   "places": 33382,
+   "withPhone": 30656,
+   "withWebsite": 22870,
+   "withEmail": 11063,
+   "categories": [
+    [
+     "real_estate_agent",
+     33070
+    ],
+    [
+     "apartment_agent",
+     312
+    ]
+   ],
+   "towns": [
+    [
+     "Roma",
+     1307
+    ],
+    [
+     "Milan",
+     1077
+    ],
+    [
+     "Rome",
+     998
+    ],
+    [
+     "Milano",
+     814
+    ],
+    [
+     "Torino",
+     473
+    ],
+    [
+     "Turin",
+     434
+    ],
+    [
+     "Bologna",
+     402
+    ],
+    [
+     "Palermo",
+     325
+    ]
+   ],
+   "name": "Italy",
+   "slug": "italy"
+  },
+  {
+   "country": "BR",
+   "places": 29022,
+   "withPhone": 26872,
+   "withWebsite": 17081,
+   "withEmail": 19930,
+   "categories": [
+    [
+     "real_estate_agent",
+     29009
+    ],
+    [
+     "apartment_agent",
+     13
+    ]
+   ],
+   "towns": [
+    [
+     "São Paulo",
+     2700
+    ],
+    [
+     "Rio De Janeiro",
+     1146
+    ],
+    [
+     "Porto Alegre",
+     615
+    ],
+    [
+     "Curitiba",
+     571
+    ],
+    [
+     "Belo Horizonte",
+     554
+    ],
+    [
+     "Goiânia",
+     433
+    ],
+    [
+     "Fortaleza",
+     374
+    ],
+    [
+     "Florianópolis",
+     341
+    ]
+   ],
+   "name": "Brazil",
+   "slug": "brazil"
+  },
+  {
+   "country": "TR",
+   "places": 25152,
+   "withPhone": 21496,
+   "withWebsite": 11741,
+   "withEmail": 12662,
+   "categories": [
+    [
+     "real_estate_agent",
+     25152
+    ]
+   ],
+   "towns": [
+    [
+     "Esenyurt",
+     675
+    ],
+    [
+     "Çankaya",
+     598
+    ],
+    [
+     "Alanya",
+     581
+    ],
+    [
+     "Muratpaşa",
+     461
+    ],
+    [
+     "Nilüfer",
+     408
+    ],
+    [
+     "Kadıköy",
+     390
+    ],
+    [
+     "Bodrum",
+     381
+    ],
+    [
+     "Beylikdüzü",
+     310
+    ]
+   ],
+   "name": "Türkiye",
+   "slug": "turkiye"
+  },
+  {
+   "country": "CH",
+   "places": 16972,
+   "withPhone": 11140,
+   "withWebsite": 5786,
+   "withEmail": 888,
+   "categories": [
+    [
+     "real_estate_agent",
+     16886
+    ],
+    [
+     "apartment_agent",
+     86
+    ]
+   ],
+   "towns": [
+    [
+     "Genève",
+     858
+    ],
+    [
+     "Zürich",
+     550
+    ],
+    [
+     "Lugano",
+     449
+    ],
+    [
+     "Basel",
+     414
+    ],
+    [
+     "Lausanne",
+     344
+    ],
+    [
+     "Bern",
+     331
+    ],
+    [
+     "Zug",
+     317
+    ],
+    [
+     "Luzern",
+     258
+    ]
+   ],
+   "name": "Switzerland",
+   "slug": "switzerland"
+  },
+  {
+   "country": "AU",
+   "places": 16006,
+   "withPhone": 15261,
+   "withWebsite": 14714,
+   "withEmail": 10180,
+   "categories": [
+    [
+     "real_estate_agent",
+     16001
+    ],
+    [
+     "apartment_agent",
+     5
+    ]
+   ],
+   "towns": [
+    [
+     "Sydney",
+     2203
+    ],
+    [
+     "Melbourne",
+     1575
+    ],
+    [
+     "Brisbane",
+     1341
+    ],
+    [
+     "Perth",
+     754
+    ],
+    [
+     "Gold Coast",
+     538
+    ],
+    [
+     "Adelaide",
+     397
+    ],
+    [
+     "Sunshine Coast",
+     247
+    ],
+    [
+     "Central Coast",
+     174
+    ]
+   ],
+   "name": "Australia",
+   "slug": "australia"
+  },
+  {
+   "country": "IN",
+   "places": 11603,
+   "withPhone": 10123,
+   "withWebsite": 4965,
+   "withEmail": 6981,
+   "categories": [
+    [
+     "real_estate_agent",
+     11562
+    ],
+    [
+     "apartment_agent",
+     41
+    ]
+   ],
+   "towns": [
+    [
+     "Mumbai",
+     976
+    ],
+    [
+     "Gurugram",
+     673
+    ],
+    [
+     "Bengaluru",
+     641
+    ],
+    [
+     "Delhi",
+     637
+    ],
+    [
+     "Pune",
+     451
+    ],
+    [
+     "Chennai",
+     405
+    ],
+    [
+     "Hyderabad",
+     396
+    ],
+    [
+     "Ahmedabad",
+     359
+    ]
+   ],
+   "name": "India",
+   "slug": "india"
+  },
+  {
+   "country": "NL",
+   "places": 10162,
+   "withPhone": 9020,
+   "withWebsite": 7524,
+   "withEmail": 1789,
+   "categories": [
+    [
+     "real_estate_agent",
+     9828
+    ],
+    [
+     "apartment_agent",
+     334
+    ]
+   ],
+   "towns": [
+    [
+     "Amsterdam",
+     910
+    ],
+    [
+     "Rotterdam",
+     415
+    ],
+    [
+     "Utrecht",
+     243
+    ],
+    [
+     "The Hague",
+     226
+    ],
+    [
+     "Eindhoven",
+     195
+    ],
+    [
+     "Groningen",
+     160
+    ],
+    [
+     "Haarlem",
+     131
+    ],
+    [
+     "Breda",
+     125
+    ]
+   ],
+   "name": "Netherlands",
+   "slug": "netherlands"
+  },
+  {
+   "country": "VN",
+   "places": 8503,
+   "withPhone": 8061,
+   "withWebsite": 4813,
+   "withEmail": 6150,
+   "categories": [
+    [
+     "real_estate_agent",
+     8503
+    ]
+   ],
+   "towns": [
+    [
+     "Thủ Đức",
+     724
+    ],
+    [
+     "Quận Bình Thạnh",
+     300
+    ],
+    [
+     "Quận 7",
+     290
+    ],
+    [
+     "Quận 1",
+     218
+    ],
+    [
+     "Nha Trang",
+     213
+    ],
+    [
+     "Quận Nam Từ Liêm",
+     189
+    ],
+    [
+     "Thủ Dầu Một",
+     161
+    ],
+    [
+     "Quận Hà Đông",
+     159
+    ]
+   ],
+   "name": "Vietnam",
+   "slug": "vietnam"
+  },
+  {
+   "country": "PL",
+   "places": 7520,
+   "withPhone": 7370,
+   "withWebsite": 6492,
+   "withEmail": 6660,
+   "categories": [
+    [
+     "real_estate_agent",
+     7516
+    ],
+    [
+     "apartment_agent",
+     4
+    ]
+   ],
+   "towns": [
+    [
+     "Warszawa",
+     754
+    ],
+    [
+     "Wrocław",
+     385
+    ],
+    [
+     "Poznań",
+     373
+    ],
+    [
+     "Kraków",
+     367
+    ],
+    [
+     "Gdańsk",
+     243
+    ],
+    [
+     "Łódź",
+     224
+    ],
+    [
+     "Szczecin",
+     214
+    ],
+    [
+     "Lublin",
+     152
+    ]
+   ],
+   "name": "Poland",
+   "slug": "poland"
+  },
+  {
+   "country": "BE",
+   "places": 7080,
+   "withPhone": 6417,
+   "withWebsite": 4200,
+   "withEmail": 1498,
+   "categories": [
+    [
+     "real_estate_agent",
+     6994
+    ],
+    [
+     "apartment_agent",
+     86
+    ]
+   ],
+   "towns": [
+    [
+     "Bruxelles",
+     482
+    ],
+    [
+     "Brussels",
+     330
+    ],
+    [
+     "Antwerp",
+     208
+    ],
+    [
+     "Liège",
+     142
+    ],
+    [
+     "Ghent",
+     134
+    ],
+    [
+     "Antwerpen",
+     125
+    ],
+    [
+     "Brussel",
+     106
+    ],
+    [
+     "Knokke-Heist",
+     99
+    ]
+   ],
+   "name": "Belgium",
+   "slug": "belgium"
+  },
+  {
+   "country": "JP",
+   "places": 6900,
+   "withPhone": 6663,
+   "withWebsite": 6159,
+   "withEmail": 2874,
+   "categories": [
+    [
+     "real_estate_agent",
+     6899
+    ],
+    [
+     "apartment_agent",
+     1
+    ]
+   ],
+   "towns": [
+    [
+     "渋谷区",
+     139
+    ],
+    [
+     "新宿区",
+     135
+    ],
+    [
+     "港区",
+     109
+    ],
+    [
+     "世田谷区",
+     106
+    ],
+    [
+     "千代田区",
+     93
+    ],
+    [
+     "豊島区",
+     88
+    ],
+    [
+     "大阪市中央区",
+     87
+    ],
+    [
+     "中央区",
+     84
+    ]
+   ],
+   "name": "Japan",
+   "slug": "japan"
+  },
+  {
+   "country": "MX",
+   "places": 6586,
+   "withPhone": 6199,
+   "withWebsite": 3564,
+   "withEmail": 4827,
+   "categories": [
+    [
+     "real_estate_agent",
+     6586
+    ]
+   ],
+   "towns": [
+    [
+     "Tijuana",
+     292
+    ],
+    [
+     "Mérida",
+     260
+    ],
+    [
+     "Monterrey",
+     197
+    ],
+    [
+     "Playa Del Carmen",
+     190
+    ],
+    [
+     "Puerto Vallarta",
+     184
+    ],
+    [
+     "Cancún",
+     182
+    ],
+    [
+     "Hermosillo",
+     181
+    ],
+    [
+     "Guadalajara",
+     162
+    ]
+   ],
+   "name": "Mexico",
+   "slug": "mexico"
+  },
+  {
+   "country": "AT",
+   "places": 5760,
+   "withPhone": 4965,
+   "withWebsite": 3690,
+   "withEmail": 945,
+   "categories": [
+    [
+     "real_estate_agent",
+     5603
+    ],
+    [
+     "apartment_agent",
+     157
+    ]
+   ],
+   "towns": [
+    [
+     "Vienna",
+     1277
+    ],
+    [
+     "Wien",
+     447
+    ],
+    [
+     "Graz",
+     308
+    ],
+    [
+     "Salzburg",
+     214
+    ],
+    [
+     "Linz",
+     188
+    ],
+    [
+     "Innsbruck",
+     151
+    ],
+    [
+     "Klagenfurt Am Wörthersee",
+     120
+    ],
+    [
+     "Wels",
+     53
+    ]
+   ],
+   "name": "Austria",
+   "slug": "austria"
+  },
+  {
+   "country": "PT",
+   "places": 5572,
+   "withPhone": 5429,
+   "withWebsite": 4842,
+   "withEmail": 4995,
+   "categories": [
+    [
+     "real_estate_agent",
+     5570
+    ],
+    [
+     "apartment_agent",
+     2
+    ]
+   ],
+   "towns": [
+    [
+     "Lisboa",
+     737
+    ],
+    [
+     "Porto",
+     346
+    ],
+    [
+     "Cascais",
+     217
+    ],
+    [
+     "Braga",
+     171
+    ],
+    [
+     "Vila Nova De Gaia",
+     166
+    ],
+    [
+     "Coimbra",
+     160
+    ],
+    [
+     "Funchal",
+     134
+    ],
+    [
+     "Oeiras",
+     121
+    ]
+   ],
+   "name": "Portugal",
+   "slug": "portugal"
+  }
+ ],
+ "restaurants": [
+  {
+   "country": "US",
+   "places": 917974,
+   "withPhone": 811613,
+   "withWebsite": 707631,
+   "withEmail": 342827,
+   "categories": [
+    [
+     "restaurant",
+     177610
+    ],
+    [
+     "pizza_restaurant",
+     113250
+    ],
+    [
+     "mexican_restaurant",
+     96170
+    ],
+    [
+     "american_restaurant",
+     56829
+    ],
+    [
+     "chinese_restaurant",
+     36695
+    ],
+    [
+     "bar_and_grill_restaurant",
+     34608
+    ]
+   ],
+   "towns": [
+    [
+     "New York",
+     19095
+    ],
+    [
+     "Houston",
+     11775
+    ],
+    [
+     "Los Angeles",
+     10655
+    ],
+    [
+     "Chicago",
+     10337
+    ],
+    [
+     "Brooklyn",
+     6794
+    ],
+    [
+     "Las Vegas",
+     6696
+    ],
+    [
+     "San Antonio",
+     5883
+    ],
+    [
+     "Miami",
+     5856
+    ]
+   ],
+   "name": "United States",
+   "slug": "united-states"
+  },
+  {
+   "country": "JP",
+   "places": 510157,
+   "withPhone": 474351,
+   "withWebsite": 253272,
+   "withEmail": 38137,
+   "categories": [
+    [
+     "japanese_restaurant",
+     265713
+    ],
+    [
+     "restaurant",
+     69332
+    ],
+    [
+     "chinese_restaurant",
+     28308
+    ],
+    [
+     "sushi_restaurant",
+     27241
+    ],
+    [
+     "italian_restaurant",
+     23133
+    ],
+    [
+     "barbecue_restaurant",
+     20208
+    ]
+   ],
+   "towns": [
+    [
+     "港区",
+     9551
+    ],
+    [
+     "新宿区",
+     7965
+    ],
+    [
+     "大阪市中央区",
+     7269
+    ],
+    [
+     "中央区",
+     7145
+    ],
+    [
+     "渋谷区",
+     6886
+    ],
+    [
+     "千代田区",
+     6304
+    ],
+    [
+     "大阪市北区",
+     5955
+    ],
+    [
+     "世田谷区",
+     4437
+    ]
+   ],
+   "name": "Japan",
+   "slug": "japan"
+  },
+  {
+   "country": "MX",
+   "places": 403327,
+   "withPhone": 341843,
+   "withWebsite": 62409,
+   "withEmail": 119532,
+   "categories": [
+    [
+     "mexican_restaurant",
+     124100
+    ],
+    [
+     "restaurant",
+     83071
+    ],
+    [
+     "seafood_restaurant",
+     33859
+    ],
+    [
+     "taco_restaurant",
+     32717
+    ],
+    [
+     "burger_restaurant",
+     24183
+    ],
+    [
+     "pizza_restaurant",
+     21188
+    ]
+   ],
+   "towns": [
+    [
+     "Guadalajara",
+     9572
+    ],
+    [
+     "Monterrey",
+     7587
+    ],
+    [
+     "Tijuana",
+     7185
+    ],
+    [
+     "Cuauhtémoc",
+     7080
+    ],
+    [
+     "Zapopan",
+     6737
+    ],
+    [
+     "Puebla",
+     6512
+    ],
+    [
+     "Mérida",
+     6444
+    ],
+    [
+     "Juárez",
+     5437
+    ]
+   ],
+   "name": "Mexico",
+   "slug": "mexico"
+  },
+  {
+   "country": "TH",
+   "places": 358616,
+   "withPhone": 270045,
+   "withWebsite": 45249,
+   "withEmail": 77597,
+   "categories": [
+    [
+     "restaurant",
+     196714
+    ],
+    [
+     "thai_restaurant",
+     68115
+    ],
+    [
+     "ramen_restaurant",
+     16812
+    ],
+    [
+     "japanese_restaurant",
+     8440
+    ],
+    [
+     "seafood_restaurant",
+     7158
+    ],
+    [
+     "steakhouse",
+     6030
+    ]
+   ],
+   "towns": [
+    [
+     "กรุงเทพมหานคร",
+     61095
+    ],
+    [
+     "เชียงใหม่",
+     9320
+    ],
+    [
+     "ชลบุรี",
+     5517
+    ],
+    [
+     "นครราชสีมา",
+     5369
+    ],
+    [
+     "ภูเก็ต",
+     5124
+    ],
+    [
+     "ขอนแก่น",
+     5059
+    ],
+    [
+     "หาดใหญ่",
+     5040
+    ],
+    [
+     "พัทยา",
+     4307
+    ]
+   ],
+   "name": "Thailand",
+   "slug": "thailand"
+  },
+  {
+   "country": "BR",
+   "places": 356695,
+   "withPhone": 312355,
+   "withWebsite": 119456,
+   "withEmail": 124599,
+   "categories": [
+    [
+     "restaurant",
+     130343
+    ],
+    [
+     "pizza_restaurant",
+     57283
+    ],
+    [
+     "brazilian_restaurant",
+     42253
+    ],
+    [
+     "burger_restaurant",
+     37022
+    ],
+    [
+     "barbecue_restaurant",
+     12286
+    ],
+    [
+     "buffet_restaurant",
+     8701
+    ]
+   ],
+   "towns": [
+    [
+     "São Paulo",
+     30372
+    ],
+    [
+     "Rio De Janeiro",
+     15001
+    ],
+    [
+     "Curitiba",
+     6334
+    ],
+    [
+     "Fortaleza",
+     6140
+    ],
+    [
+     "Belo Horizonte",
+     5710
+    ],
+    [
+     "Manaus",
+     4126
+    ],
+    [
+     "Salvador",
+     4021
+    ],
+    [
+     "Porto Alegre",
+     4016
+    ]
+   ],
+   "name": "Brazil",
+   "slug": "brazil"
+  },
+  {
+   "country": "IT",
+   "places": 245448,
+   "withPhone": 227432,
+   "withWebsite": 120168,
+   "withEmail": 84208,
+   "categories": [
+    [
+     "restaurant",
+     77984
+    ],
+    [
+     "italian_restaurant",
+     73875
+    ],
+    [
+     "pizza_restaurant",
+     56976
+    ],
+    [
+     "seafood_restaurant",
+     7341
+    ],
+    [
+     "sushi_restaurant",
+     3943
+    ],
+    [
+     "burger_restaurant",
+     2666
+    ]
+   ],
+   "towns": [
+    [
+     "Roma",
+     10772
+    ],
+    [
+     "Milano",
+     6499
+    ],
+    [
+     "Torino",
+     2844
+    ],
+    [
+     "Napoli",
+     2789
+    ],
+    [
+     "Palermo",
+     2285
+    ],
+    [
+     "Rome",
+     2206
+    ],
+    [
+     "Firenze",
+     2128
+    ],
+    [
+     "Bologna",
+     1774
+    ]
+   ],
+   "name": "Italy",
+   "slug": "italy"
+  },
+  {
+   "country": "FR",
+   "places": 220079,
+   "withPhone": 202422,
+   "withWebsite": 118943,
+   "withEmail": 63810,
+   "categories": [
+    [
+     "restaurant",
+     81826
+    ],
+    [
+     "french_restaurant",
+     44780
+    ],
+    [
+     "pizza_restaurant",
+     28119
+    ],
+    [
+     "italian_restaurant",
+     8578
+    ],
+    [
+     "burger_restaurant",
+     4789
+    ],
+    [
+     "pancake_house",
+     3627
+    ]
+   ],
+   "towns": [
+    [
+     "Paris",
+     20958
+    ],
+    [
+     "Marseille",
+     3934
+    ],
+    [
+     "Lyon",
+     3496
+    ],
+    [
+     "Toulouse",
+     2324
+    ],
+    [
+     "Nice",
+     2307
+    ],
+    [
+     "Bordeaux",
+     1939
+    ],
+    [
+     "Lille",
+     1551
+    ],
+    [
+     "Montpellier",
+     1519
+    ]
+   ],
+   "name": "France",
+   "slug": "france"
+  },
+  {
+   "country": "ID",
+   "places": 216005,
+   "withPhone": 160319,
+   "withWebsite": 29888,
+   "withEmail": 39870,
+   "categories": [
+    [
+     "restaurant",
+     88803
+    ],
+    [
+     "indonesian_restaurant",
+     56676
+    ],
+    [
+     "chicken_restaurant",
+     11833
+    ],
+    [
+     "asian_restaurant",
+     9477
+    ],
+    [
+     "ramen_restaurant",
+     7997
+    ],
+    [
+     "seafood_restaurant",
+     5904
+    ]
+   ],
+   "towns": [
+    [
+     "Surabaya",
+     7142
+    ],
+    [
+     "Jakarta Selatan",
+     7096
+    ],
+    [
+     "Bandung Kota",
+     6042
+    ],
+    [
+     "Jakarta",
+     5876
+    ],
+    [
+     "Badung",
+     5339
+    ],
+    [
+     "Jakarta Barat",
+     5216
+    ],
+    [
+     "Denpasar",
+     4814
+    ],
+    [
+     "Bekasi",
+     4708
+    ]
+   ],
+   "name": "Indonesia",
+   "slug": "indonesia"
+  },
+  {
+   "country": "DE",
+   "places": 195616,
+   "withPhone": 182527,
+   "withWebsite": 136874,
+   "withEmail": 61755,
+   "categories": [
+    [
+     "restaurant",
+     64152
+    ],
+    [
+     "german_restaurant",
+     23827
+    ],
+    [
+     "italian_restaurant",
+     17962
+    ],
+    [
+     "pizza_restaurant",
+     17953
+    ],
+    [
+     "doner_kebab_restaurant",
+     7698
+    ],
+    [
+     "greek_restaurant",
+     7133
+    ]
+   ],
+   "towns": [
+    [
+     "Berlin",
+     11557
+    ],
+    [
+     "Hamburg",
+     5214
+    ],
+    [
+     "München",
+     3759
+    ],
+    [
+     "Köln",
+     2719
+    ],
+    [
+     "Frankfurt Am Main",
+     2660
+    ],
+    [
+     "Düsseldorf",
+     2363
+    ],
+    [
+     "Stuttgart",
+     1935
+    ],
+    [
+     "Bremen",
+     1500
+    ]
+   ],
+   "name": "Germany",
+   "slug": "germany"
+  },
+  {
+   "country": "IN",
+   "places": 182174,
+   "withPhone": 148654,
+   "withWebsite": 44969,
+   "withEmail": 60577,
+   "categories": [
+    [
+     "restaurant",
+     94423
+    ],
+    [
+     "indian_restaurant",
+     45264
+    ],
+    [
+     "pizza_restaurant",
+     10808
+    ],
+    [
+     "vegetarian_restaurant",
+     4802
+    ],
+    [
+     "chinese_restaurant",
+     4462
+    ],
+    [
+     "asian_restaurant",
+     2726
+    ]
+   ],
+   "towns": [
+    [
+     "Bengaluru",
+     10568
+    ],
+    [
+     "Mumbai",
+     9065
+    ],
+    [
+     "Delhi",
+     7740
+    ],
+    [
+     "Chennai",
+     6524
+    ],
+    [
+     "Hyderabad",
+     5884
+    ],
+    [
+     "Kolkata",
+     5793
+    ],
+    [
+     "Pune",
+     5782
+    ],
+    [
+     "Ahmedabad",
+     3262
+    ]
+   ],
+   "name": "India",
+   "slug": "india"
+  },
+  {
+   "country": "ES",
+   "places": 178413,
+   "withPhone": 161084,
+   "withWebsite": 80377,
+   "withEmail": 44248,
+   "categories": [
+    [
+     "restaurant",
+     74895
+    ],
+    [
+     "spanish_restaurant",
+     22780
+    ],
+    [
+     "pizza_restaurant",
+     10945
+    ],
+    [
+     "bar_and_grill_restaurant",
+     7999
+    ],
+    [
+     "italian_restaurant",
+     6331
+    ],
+    [
+     "mediterranean_restaurant",
+     6242
+    ]
+   ],
+   "towns": [
+    [
+     "Madrid",
+     12681
+    ],
+    [
+     "Barcelona",
+     10128
+    ],
+    [
+     "Valencia",
+     2837
+    ],
+    [
+     "Málaga",
+     2662
+    ],
+    [
+     "Palma",
+     2421
+    ],
+    [
+     "Sevilla",
+     1831
+    ],
+    [
+     "Marbella",
+     1732
+    ],
+    [
+     "València",
+     1657
+    ]
+   ],
+   "name": "Spain",
+   "slug": "spain"
+  },
+  {
+   "country": "TW",
+   "places": 177891,
+   "withPhone": 157917,
+   "withWebsite": 34156,
+   "withEmail": 32736,
+   "categories": [
+    [
+     "restaurant",
+     67776
+    ],
+    [
+     "chinese_restaurant",
+     22310
+    ],
+    [
+     "breakfast_and_brunch_restaurant",
+     20642
+    ],
+    [
+     "japanese_restaurant",
+     12127
+    ],
+    [
+     "taiwanese_restaurant",
+     6574
+    ],
+    [
+     "ramen_restaurant",
+     4730
+    ]
+   ],
+   "towns": [
+    [
+     "台北市",
+     28032
+    ],
+    [
+     "新北市",
+     25071
+    ],
+    [
+     "台中市",
+     23826
+    ],
+    [
+     "高雄市",
+     21072
+    ],
+    [
+     "台南市",
+     15715
+    ],
+    [
+     "桃園市",
+     14418
+    ],
+    [
+     "新竹市",
+     4179
+    ],
+    [
+     "嘉義市",
+     2826
+    ]
+   ],
+   "name": "Taiwan",
+   "slug": "taiwan"
+  },
+  {
+   "country": "GB",
+   "places": 160092,
+   "withPhone": 144949,
+   "withWebsite": 114438,
+   "withEmail": 39820,
+   "categories": [
+    [
+     "restaurant",
+     41798
+    ],
+    [
+     "indian_restaurant",
+     16415
+    ],
+    [
+     "pizza_restaurant",
+     13473
+    ],
+    [
+     "chinese_restaurant",
+     12544
+    ],
+    [
+     "fish_and_chips_restaurant",
+     12242
+    ],
+    [
+     "italian_restaurant",
+     7468
+    ]
+   ],
+   "towns": [
+    [
+     "London",
+     25637
+    ],
+    [
+     "Manchester",
+     3809
+    ],
+    [
+     "Birmingham",
+     3492
+    ],
+    [
+     "Glasgow",
+     2826
+    ],
+    [
+     "Liverpool",
+     1960
+    ],
+    [
+     "Edinburgh",
+     1920
+    ],
+    [
+     "Leeds",
+     1911
+    ],
+    [
+     "Bristol",
+     1904
+    ]
+   ],
+   "name": "United Kingdom",
+   "slug": "united-kingdom"
+  },
+  {
+   "country": "VN",
+   "places": 140442,
+   "withPhone": 121109,
+   "withWebsite": 25907,
+   "withEmail": 49078,
+   "categories": [
+    [
+     "restaurant",
+     83304
+    ],
+    [
+     "vietnamese_restaurant",
+     16017
+    ],
+    [
+     "seafood_restaurant",
+     8154
+    ],
+    [
+     "chinese_restaurant",
+     3209
+    ],
+    [
+     "korean_restaurant",
+     3151
+    ],
+    [
+     "barbecue_restaurant",
+     2829
+    ]
+   ],
+   "towns": [
+    [
+     "Thủ Đức",
+     4511
+    ],
+    [
+     "Quận 1",
+     4042
+    ],
+    [
+     "Quận Đống Đa",
+     3083
+    ],
+    [
+     "Nha Trang",
+     2934
+    ],
+    [
+     "Quận Cầu Giấy",
+     2656
+    ],
+    [
+     "Quận Bình Thạnh",
+     2433
+    ],
+    [
+     "Quận Hoàn Kiếm",
+     2426
+    ],
+    [
+     "Quận Tân Bình",
+     2396
+    ]
+   ],
+   "name": "Vietnam",
+   "slug": "vietnam"
+  },
+  {
+   "country": "KR",
+   "places": 139452,
+   "withPhone": 116372,
+   "withWebsite": 25410,
+   "withEmail": 6713,
+   "categories": [
+    [
+     "korean_restaurant",
+     53776
+    ],
+    [
+     "restaurant",
+     39182
+    ],
+    [
+     "japanese_restaurant",
+     7698
+    ],
+    [
+     "chinese_restaurant",
+     5486
+    ],
+    [
+     "chicken_restaurant",
+     5481
+    ],
+    [
+     "seafood_restaurant",
+     4768
+    ]
+   ],
+   "towns": [
+    [
+     "서울",
+     17207
+    ],
+    [
+     "Seoul",
+     4145
+    ],
+    [
+     "부산",
+     3233
+    ],
+    [
+     "대구",
+     2047
+    ],
+    [
+     "인천",
+     1847
+    ],
+    [
+     "부산광역시",
+     1766
+    ],
+    [
+     "광주",
+     1281
+    ],
+    [
+     "성남시",
+     1277
+    ]
+   ],
+   "name": "South Korea",
+   "slug": "south-korea"
+  },
+  {
+   "country": "MY",
+   "places": 126722,
+   "withPhone": 88394,
+   "withWebsite": 18645,
+   "withEmail": 30581,
+   "categories": [
+    [
+     "restaurant",
+     50396
+    ],
+    [
+     "chinese_restaurant",
+     14427
+    ],
+    [
+     "malaysian_restaurant",
+     12213
+    ],
+    [
+     "asian_restaurant",
+     9349
+    ],
+    [
+     "seafood_restaurant",
+     5096
+    ],
+    [
+     "thai_restaurant",
+     3529
+    ]
+   ],
+   "towns": [
+    [
+     "Bandar Kuala Lumpur",
+     5104
+    ],
+    [
+     "Petaling Jaya",
+     4850
+    ],
+    [
+     "Kuala Lumpur",
+     4168
+    ],
+    [
+     "Johor Bahru",
+     3843
+    ],
+    [
+     "Ipoh",
+     3751
+    ],
+    [
+     "Shah Alam",
+     3405
+    ],
+    [
+     "Batu",
+     2349
+    ],
+    [
+     "Kuching",
+     2330
+    ]
+   ],
+   "name": "Malaysia",
+   "slug": "malaysia"
+  },
+  {
+   "country": "TR",
+   "places": 126581,
+   "withPhone": 96773,
+   "withWebsite": 32839,
+   "withEmail": 29057,
+   "categories": [
+    [
+     "restaurant",
+     50735
+    ],
+    [
+     "turkish_restaurant",
+     22547
+    ],
+    [
+     "steakhouse",
+     7773
+    ],
+    [
+     "doner_kebab_restaurant",
+     5091
+    ],
+    [
+     "seafood_restaurant",
+     4960
+    ],
+    [
+     "barbecue_restaurant",
+     4286
+    ]
+   ],
+   "towns": [
+    [
+     "Çankaya",
+     2917
+    ],
+    [
+     "Fatih",
+     2050
+    ],
+    [
+     "Kadıköy",
+     1930
+    ],
+    [
+     "Bodrum",
+     1913
+    ],
+    [
+     "Muratpaşa",
+     1842
+    ],
+    [
+     "Osmangazi",
+     1439
+    ],
+    [
+     "Beyoğlu",
+     1420
+    ],
+    [
+     "İstanbul",
+     1392
+    ]
+   ],
+   "name": "Türkiye",
+   "slug": "turkiye"
+  },
+  {
+   "country": "PH",
+   "places": 105259,
+   "withPhone": 77401,
+   "withWebsite": 18277,
+   "withEmail": 35163,
+   "categories": [
+    [
+     "restaurant",
+     50726
+    ],
+    [
+     "filipino_restaurant",
+     9124
+    ],
+    [
+     "pizza_restaurant",
+     5461
+    ],
+    [
+     "japanese_restaurant",
+     4365
+    ],
+    [
+     "barbecue_restaurant",
+     3702
+    ],
+    [
+     "korean_restaurant",
+     3510
+    ]
+   ],
+   "towns": [
+    [
+     "Quezon City",
+     7637
+    ],
+    [
+     "Manila",
+     4675
+    ],
+    [
+     "Makati",
+     2869
+    ],
+    [
+     "Cebu City",
+     2670
+    ],
+    [
+     "Davao City",
+     2509
+    ],
+    [
+     "Taguig City",
+     2056
+    ],
+    [
+     "Pasig",
+     1976
+    ],
+    [
+     "Parañaque",
+     1661
+    ]
+   ],
+   "name": "Philippines",
+   "slug": "philippines"
+  },
+  {
+   "country": "CA",
+   "places": 78968,
+   "withPhone": 75299,
+   "withWebsite": 63811,
+   "withEmail": 35043,
+   "categories": [
+    [
+     "restaurant",
+     12917
+    ],
+    [
+     "pizza_restaurant",
+     11807
+    ],
+    [
+     "chinese_restaurant",
+     4064
+    ],
+    [
+     "sushi_restaurant",
+     3958
+    ],
+    [
+     "indian_restaurant",
+     3913
+    ],
+    [
+     "burger_restaurant",
+     3175
+    ]
+   ],
+   "towns": [
+    [
+     "Toronto",
+     8128
+    ],
+    [
+     "Montréal",
+     4682
+    ],
+    [
+     "Calgary",
+     3348
+    ],
+    [
+     "Vancouver",
+     2863
+    ],
+    [
+     "Edmonton",
+     2492
+    ],
+    [
+     "Ottawa",
+     2116
+    ],
+    [
+     "Mississauga",
+     1830
+    ],
+    [
+     "Winnipeg",
+     1487
+    ]
+   ],
+   "name": "Canada",
+   "slug": "canada"
+  },
+  {
+   "country": "AU",
+   "places": 67160,
+   "withPhone": 62180,
+   "withWebsite": 45426,
+   "withEmail": 28032,
+   "categories": [
+    [
+     "restaurant",
+     16094
+    ],
+    [
+     "pizza_restaurant",
+     5575
+    ],
+    [
+     "chinese_restaurant",
+     3954
+    ],
+    [
+     "indian_restaurant",
+     3589
+    ],
+    [
+     "thai_restaurant",
+     3328
+    ],
+    [
+     "italian_restaurant",
+     3243
+    ]
+   ],
+   "towns": [
+    [
+     "Sydney",
+     12416
+    ],
+    [
+     "Melbourne",
+     12167
+    ],
+    [
+     "Brisbane",
+     5087
+    ],
+    [
+     "Perth",
+     4292
+    ],
+    [
+     "Adelaide",
+     3013
+    ],
+    [
+     "Gold Coast",
+     1881
+    ],
+    [
+     "Sunshine Coast",
+     771
+    ],
+    [
+     "Central Coast",
+     583
+    ]
+   ],
+   "name": "Australia",
+   "slug": "australia"
+  }
+ ]
+}

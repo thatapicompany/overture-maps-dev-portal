@@ -98,7 +98,7 @@ const config: Config = {
   ],
 
   // Markdown copies of the docs, llms-full.txt and openapi.json for AI tools.
-  plugins: ['./plugins/llms-txt.js'],
+  plugins: ['./plugins/llms-txt.js', './plugins/country-list-pages.js'],
 
   // Remembers the visitor's first source for sign-up attribution.
   clientModules: ['./src/clientModules/firstTouch.ts'],

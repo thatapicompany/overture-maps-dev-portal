@@ -22,7 +22,7 @@ curl -H "x-api-key: DEMO-API-KEY" -G 'https://api.overturemapsapi.com/places' \
 ## Where Overture fits well
 
 - **You want to keep the data.** Results are open data. Store them, join them to your own records, export them and publish them, as [Overture's licences](/terms#data-licences) allow. That holds on every plan and after you cancel.
-- **You need lists, not single lookups.** One request returns up to 25,000 places. A paid plan can pull every place of a category or brand across a country, and the [account app](https://app.overturemapsapi.com/exports) downloads the same as a CSV.
+- **You need lists, not single lookups.** On a paid plan one request returns up to 25,000 places, and it can pull every place of a category or brand across a country, and the [account app](https://app.overturemapsapi.com/exports) downloads the same as a CSV.
 - **You want a predictable bill.** Plans are a fixed monthly price for a number of requests, from $25 a month. There is no per-field pricing. See [pricing](/pricing).
 - **You want to see how it works.** The API is [open source](https://github.com/thatapicompany/overture-maps-api), and the data is published monthly by the Overture Maps Foundation, which was launched by Amazon Web Services, Meta, Microsoft and TomTom ([about Overture](/docs/what-is-overture-maps)).
 
