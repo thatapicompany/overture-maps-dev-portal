@@ -28,6 +28,10 @@ The headers are exposed via CORS, so browser code can read them.
 
 Only successful requests count. Errors (`4xx`/`5xx`), including validation errors, `403`s and `429`s, do not use up your allowance.
 
+## Results per request
+
+On the Free plan a request returns at most 100 results, whatever `limit` you send, on `/places`, `/places/buildings`, `/buildings`, `/addresses`, `/base` and `/transportation`. Page through more with `page`, one request per page: `Pagination-Count` is the total and `Pagination-Limit` the page size used. Responses where this applies carry an `X-Plan-Row-Limit` header. The lookup lists (`/places/categories`, `/places/brands`, `/places/countries`) and `/divisions` are not capped. Paid plans take `limit` up to 25,000.
+
 ## Per-minute rate limit
 
 There is also a per-minute limit on each endpoint: 60 requests a minute on the Free plan and 120 on paid plans, counted per account. Every response carries `X-RateLimit-Limit`, `X-RateLimit-Remaining` and `X-RateLimit-Reset` (seconds until the window resets). Going over returns `429` with `"error": "rate_limited"` and a `Retry-After` header; wait that many seconds and retry. Like other errors, these `429`s do not use up your monthly allowance.

@@ -4,7 +4,7 @@ import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import CodeBlock from '@theme/CodeBlock';
 
-import {APP_URL, CATEGORY_LISTS, COUNTED_ON, exportLink, findList} from '@site/src/data/category-lists';
+import {APP_URL, CATEGORY_LISTS, COUNTED_ON, LIST_PRICES, MAX_FILE_ROWS, exportLink, findList} from '@site/src/data/category-lists';
 import styles from './styles.module.css';
 
 const number = (n: number) => new Intl.NumberFormat('en-GB').format(n);
@@ -73,14 +73,28 @@ export default function ListPage({slug}: {slug: string}): JSX.Element {
             </Link>
           </div>
           <p className={styles.note}>
-            Creating an account is free and needs no card. You see the count and a sample before you
-            download anything.
+            Creating an account is free and needs no card. You see the count and a free sample file before
+            you pay for anything.
+          </p>
+
+          <div className={styles.prices} aria-label="List prices">
+            {LIST_PRICES.map(({rows, usd}) => (
+              <div key={rows}>
+                <strong>US${usd}</strong>
+                <span>up to {number(rows)} places</span>
+              </div>
+            ))}
+          </div>
+          <p className={styles.note}>
+            One payment per file, no plan needed. Buying lists every month, or need the API too?{' '}
+            <Link to="/pricing">Premium</Link> is US$25 a month.
           </p>
 
           <Heading as="h2">By country</Heading>
           <p>
             The ten countries with the most {list.plural} in Overture. Every other country is in the
-            export form.
+            export form. One file holds up to {number(MAX_FILE_ROWS)} places, so for a large country choose
+            some of the categories, or a city or area, to get the part you need.
           </p>
           <table className={styles.table}>
             <thead>
@@ -142,8 +156,9 @@ export default function ListPage({slug}: {slug: string}): JSX.Element {
               <p>
                 In the <Link href={`${APP_URL}/exports`}>account app</Link>, choose the country and the
                 categories, check the count and a sample for free, then download a CSV or GeoJSON. One
-                file holds up to 25,000 places, and a larger list can be narrowed by category first.
-                Downloads draw on your plan&apos;s monthly allowance. See <Link to="/pricing">pricing</Link>.
+                file holds up to {number(MAX_FILE_ROWS)} places. Buy the file on its own, from US${LIST_PRICES[0].usd}, or on a paid plan it comes out of
+                the monthly allowance. See{' '}
+                <Link to="/pricing">pricing</Link>.
               </p>
             </div>
             <div className="col col--6">

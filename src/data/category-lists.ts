@@ -6,6 +6,15 @@
 
 export const COUNTED_ON = '24 November 2026';
 
+// One-off list prices in the account app, by the most rows a file holds. Keep in
+// step with the one-time prices on the list export product in Stripe.
+export const LIST_PRICES: {rows: number; usd: number}[] = [
+  {rows: 2500, usd: 9},
+  {rows: 10000, usd: 15},
+  {rows: 25000, usd: 19},
+];
+export const MAX_FILE_ROWS = 25000;
+
 export type CategoryList = {
   /** URL slug under /lists. */
   slug: string;

@@ -50,9 +50,10 @@ export default function BusinessListings(): JSX.Element {
           <p>
             The <Link href={`${APP_URL}/exports`}>account app</Link> has three exports: every location of
             a brand in a country, every place of some categories in a country, and everything round a
-            point. Each one shows the count and a sample for free. You then download a CSV or GeoJSON,
-            which draws on your plan&apos;s monthly allowance. Tick phone, website, email or social to
-            keep only the places you can contact.
+            point. Each one shows the count and a sample file for free. You then buy the CSV or GeoJSON
+            on its own (US$9 up to 2,500 places, US$15 up to 10,000, US$19 up to 25,000), or download it
+            on a paid plan, where it comes out of the monthly allowance. Tick phone, website, email or
+            social to keep only the places you can contact.
           </p>
 
           <Heading as="h2">With the API</Heading>
