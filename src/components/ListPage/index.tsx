@@ -5,6 +5,7 @@ import Heading from '@theme/Heading';
 import CodeBlock from '@theme/CodeBlock';
 
 import {APP_URL, CATEGORY_LISTS, COUNTED_ON, LIST_PRICES, MAX_FILE_ROWS, exportLink, findList} from '@site/src/data/category-lists';
+import {COUNTRY_LISTS} from '@site/src/data/country-lists';
 import styles from './styles.module.css';
 
 const number = (n: number) => new Intl.NumberFormat('en-GB').format(n);
@@ -18,6 +19,8 @@ export const inCountry = (code: string) => (['US', 'GB', 'NL', 'AE', 'PH'].inclu
 export default function ListPage({slug}: {slug: string}): JSX.Element {
   const list = findList(slug);
   const [topCode, topCount] = list.top[0];
+  const countryPages = COUNTRY_LISTS[list.slug] ?? [];
+  const pageFor = (code: string) => countryPages.find((c) => c.country === code);
   const title = `${list.title} data: ${number(list.places)} places in ${list.countries} countries, as CSV or API`;
   const description = `Download ${list.plural} from Overture Maps open data as a CSV, or query them through the API. ${number(list.places)} places, ${percent(list.withPhone, list.places)} with a phone number, by country.`;
   const structured = {
@@ -107,7 +110,13 @@ export default function ListPage({slug}: {slug: string}): JSX.Element {
             <tbody>
               {list.top.map(([code, count]) => (
                 <tr key={code}>
-                  <td>{countryName(code)}</td>
+                  <td>
+                    {pageFor(code) ? (
+                      <Link to={`/lists/${list.slug}/${pageFor(code)!.slug}`}>{countryName(code)}</Link>
+                    ) : (
+                      countryName(code)
+                    )}
+                  </td>
                   <td>{number(count)}</td>
                   <td>
                     <Link href={exportLink(list.exportCategories, code)}>Get this list</Link>
@@ -116,6 +125,20 @@ export default function ListPage({slug}: {slug: string}): JSX.Element {
               ))}
             </tbody>
           </table>
+
+          {countryPages.length > list.top.length && (
+            <p>
+              More countries, each with its largest kinds of business and towns:{' '}
+              {countryPages
+                .filter((c) => !list.top.some(([code]) => code === c.country))
+                .map((c, i, rest) => (
+                  <span key={c.country}>
+                    <Link to={`/lists/${list.slug}/${c.slug}`}>{c.name}</Link>
+                    {i < rest.length - 1 ? ', ' : '.'}
+                  </span>
+                ))}
+            </p>
+          )}
 
           {list.parts && (
             <>
