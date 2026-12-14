@@ -32,6 +32,7 @@ const PLANS: Plan[] = [
       'Non-commercial use',
       '3 API keys',
       'Every endpoint, searched by lat/lng and radius (up to 25 km)',
+      'Up to 100 results per request',
       'Basic support',
     ],
     cta: { label: 'Get a free key', href: ACCOUNT_URL },
@@ -84,6 +85,19 @@ const PLANS: Plan[] = [
   },
 ];
 
+// One-off list files from the account app's exports, no plan needed. Keep in
+// step with the one-time prices on the list export product in Stripe.
+const LISTS = {
+  title: 'Buy a single list',
+  body: 'Need a file of businesses rather than an API? Choose a category and a country or area in the account app, check the count and a free sample, then pay once for the CSV or GeoJSON. No plan needed.',
+  prices: [
+    { price: '$9', size: 'up to 2,500 places' },
+    { price: '$15', size: 'up to 10,000 places' },
+    { price: '$19', size: 'up to 25,000 places' },
+  ],
+  cta: { label: 'Get a list', href: `${ACCOUNT_URL}/exports` },
+};
+
 // Shown as a wide banner under the four plans rather than a fifth card.
 const ENQUIRY_BODY = [
   'Company:',
@@ -127,6 +141,27 @@ const FAQ: { q: string; a: React.ReactNode }[] = [
         with a <code>429</code> until 00:00 UTC on the 1st of next month. That margin is room to upgrade, not a
         second allowance. You can upgrade at any time from your <Link href={UPGRADE_URL}>account</Link> and the
         limit lifts within a minute. Enterprise plans are not cut off: usage above the agreed volume is billed.
+      </>
+    ),
+  },
+  {
+    q: 'Can I buy one list without a plan?',
+    a: (
+      <>
+        Yes. Every export in the account app shows the count and a free sample first. You can then buy that file on its
+        own: $9 for up to 2,500 places, $15 for up to 10,000 and $19 for up to 25,000. On a paid plan the same
+        download comes out of your monthly allowance instead. See the <Link to="/business-listings-api">business
+        lists</Link> for what each row holds.
+      </>
+    ),
+  },
+  {
+    q: 'Why does Free return at most 100 results per request?',
+    a: (
+      <>
+        Free is for trying every endpoint and building against it. A request on Free returns up to 100 results, and
+        you can page through more with <code>page</code>, one request per page. The <code>X-Plan-Row-Limit</code>{' '}
+        header says when this applies. Paid plans take <code>limit</code> up to 25,000.
       </>
     ),
   },
@@ -233,6 +268,25 @@ export default function Pricing(): JSX.Element {
           {PLANS.map((plan) => (
             <PlanCard key={plan.name} plan={plan} />
           ))}
+        </div>
+
+        <div className={clsx('card', styles.custom)}>
+          <div>
+            <Heading as="h2" className={styles.customTitle}>
+              {LISTS.title}
+            </Heading>
+            <p className={styles.customBody}>{LISTS.body}</p>
+            <ul className={styles.customPoints}>
+              {LISTS.prices.map(({ price, size }) => (
+                <li key={size}>
+                  <strong>{price}</strong> {size}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <Link className="button button--primary button--lg" href={LISTS.cta.href}>
+            {LISTS.cta.label}
+          </Link>
         </div>
 
         <div className={clsx('card', styles.custom)}>
