@@ -8,12 +8,6 @@
   font-size: 1.15rem;
 }
 
-.offer {
-  max-width: 52rem;
-  margin: 0 auto 2rem;
-  text-align: center;
-}
-
 .grid {
   display: grid;
   gap: 1.25rem;

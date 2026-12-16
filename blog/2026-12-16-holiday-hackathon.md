@@ -12,6 +12,10 @@ For a lot of us, the days between Christmas and the new year are the quietest of
 
 <!--truncate-->
 
+:::note
+The HOLIDAYHACK code closed at the end of 12 January 2027. Discounts already applied run their full three months, and the ideas below still stand.
+:::
+
 ## The offer
 
 Until 12 January 2027, enter **HOLIDAYHACK** at checkout for 25% off Premium or Growth for your first three monthly payments:
