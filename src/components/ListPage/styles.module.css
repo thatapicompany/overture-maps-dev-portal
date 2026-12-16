@@ -143,3 +143,10 @@
   display: block;
   font-size: 1.1rem;
 }
+
+.pickerPrice {
+  max-width: 38rem;
+  margin: 0.25rem auto 0;
+  font-size: 0.95rem;
+  color: var(--ifm-color-emphasis-700);
+}
