@@ -1,14 +1,17 @@
 import {useState} from 'react';
 import Link from '@docusaurus/Link';
 
-import {CATEGORY_LISTS, exportLink} from '@site/src/data/category-lists';
+import {CATEGORY_LISTS, LIST_PRICES, MAX_FILE_ROWS, exportLink} from '@site/src/data/category-lists';
 import {countryName, inCountry} from '@site/src/components/ListPage';
 import styles from './styles.module.css';
 
 const number = (n: number) => new Intl.NumberFormat('en-GB').format(n);
 
-/** Choose a kind of business and a country, see how many Overture has, and go to the download. */
-export default function ListPicker(): JSX.Element {
+/**
+ * Choose a kind of business and a country, see how many Overture has, and go to the download.
+ * With showPrice, say how much one file holds and what it costs, for pages that don't already.
+ */
+export default function ListPicker({showPrice = false}: {showPrice?: boolean}): JSX.Element {
   const [slug, setSlug] = useState(CATEGORY_LISTS[0].slug);
   const list = CATEGORY_LISTS.find((l) => l.slug === slug) ?? CATEGORY_LISTS[0];
   const [country, setCountry] = useState(list.top[0][0]);
@@ -55,6 +58,12 @@ export default function ListPicker(): JSX.Element {
           </>
         )}
       </p>
+      {showPrice && (
+        <p className={styles.pickerPrice}>
+          One file holds up to {number(MAX_FILE_ROWS)}, so narrow larger lists by area. Pay once:{' '}
+          {LIST_PRICES.map(({rows, usd}) => `$${usd} for up to ${number(rows)}`).join(', ')}. No plan needed.
+        </p>
+      )}
     </div>
   );
 }

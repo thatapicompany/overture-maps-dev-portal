@@ -3,17 +3,21 @@ import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import Head from '@docusaurus/Head';
 import Layout from '@theme/Layout';
-import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import ListPicker from '@site/src/components/ListPage/Picker';
 import Heading from '@theme/Heading';
 
 import styles from './index.module.css';
 
+const APP_URL = 'https://app.overturemapsapi.com';
+
 // Keyword-rich homepage title that keeps "OpenSource" leading (the framing
 // that lets us use the Overture name on the domain), plus the terms people
-// actually search for ("overture maps", "places", "api").
+// search for ("overture maps", "places", "api").
 const HOMEPAGE_TITLE =
-  'OpenSource Overture Maps API — Places, Buildings & Address Data via REST';
+  'OpenSource Overture Maps API: Places, Buildings and Address Data via REST';
+
+const HOMEPAGE_DESCRIPTION =
+  'Query Overture Maps places, buildings, addresses and boundaries with one API key: search by category, brand or name, or get the building at a coordinate. Business lists as CSV from $9. Free key, no card.';
 
 // Structured data helps Google understand the site as a software product and
 // entity, and can enable richer search results.
@@ -38,47 +42,145 @@ const STRUCTURED_DATA = {
       operatingSystem: 'Any',
       url: 'https://www.overturemapsapi.com/',
       description:
-        'A hosted, open-source REST API for Overture Maps data — query billions of places, buildings, addresses and administrative divisions with a simple API key.',
-      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+        'A hosted, open-source REST API for Overture Maps data. Query places, buildings, addresses and administrative divisions with a simple API key.',
+      offers: {'@type': 'Offer', price: '0', priceCurrency: 'USD'},
     },
   ],
 };
+
+type GtagWindow = Window & {gtag?: (...args: unknown[]) => void};
+
+// Records which way in a visitor chose, so the API and list routes can be
+// compared. Does nothing where analytics isn't loaded.
+function track(choice: string) {
+  if (typeof window === 'undefined') return;
+  (window as GtagWindow).gtag?.('event', 'home_choice', {choice});
+}
 
 function HomepageHeader() {
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
         <Heading as="h1" className={clsx('hero__title', styles.heroTitle)}>
-          Overture Maps data, ready to query
+          Overture Maps data in your product, without the pipeline
         </Heading>
         <p className={clsx('hero__subtitle', styles.heroSubtitle)}>
-          Places, buildings, addresses and boundaries from the Overture Maps
-          Foundation&apos;s open data, searched by location, name or category
-          through one hosted API. Independent and open source, from
-          ThatAPICompany.
+          Search places by category, brand or name, get the building and address at any point,
+          and stay on the latest Overture release. One API key, JSON or GeoJSON back, nothing to
+          download or run. Independent and open source, from ThatAPICompany.
         </p>
         <div className={styles.buttons}>
           <Link
             className={clsx('button button--lg', styles.ctaPrimary)}
-            href="https://app.overturemapsapi.com">
+            href={APP_URL}
+            onClick={() => track('api_key')}>
             Get a free API key
           </Link>
-          <Link className={clsx('button button--lg', styles.ctaSecondary)} to="/explorer">
+          <Link
+            className={clsx('button button--lg', styles.ctaSecondary)}
+            to="/explorer"
+            onClick={() => track('explorer')}>
             Try the Explorer
           </Link>
-          <Link className={clsx('button button--lg', styles.ctaSecondary)} to="/docs/category/guides">
-            Browse the guides
-          </Link>
         </div>
+        <p className={styles.listDoor}>
+          Need a list of businesses rather than an API?{' '}
+          <Link to="/business-listings-api" onClick={() => track('list')}>
+            Download one from $9, no subscription
+          </Link>
+        </p>
         <p className={styles.licenceLine}>
-          Free for non-commercial projects. Commercial use of the API needs
-          a <Link to="/pricing">paid plan</Link>, from $25 a month. The data
-          stays open: whatever you retrieve is yours to keep
-          under <Link to="/terms#data-licences">Overture&apos;s licences</Link>,
-          on any plan.
+          Free for non-commercial use. Commercial use needs a{' '}
+          <Link to="/pricing">paid plan</Link>, from $25 a month. Whatever you retrieve is yours
+          to keep under <Link to="/terms#data-licences">Overture&apos;s licences</Link>.
         </p>
       </div>
     </header>
+  );
+}
+
+// The three jobs people pay for, each with the guides that show how.
+const BUILDS = [
+  {
+    title: 'Places in your app',
+    text: 'Find places around a point by category, brand or name, with brand logos, opening hours and contact details where Overture has them.',
+    image: '/img/guides/compare-competing-chains-in-an-area.png',
+    links: [
+      {label: 'Match a business by name', to: '/docs/guides/match-a-business-by-name'},
+      {label: 'Compare competing chains', to: '/docs/guides/compare-competing-chains-in-an-area'},
+    ],
+  },
+  {
+    title: 'Building and address at a point',
+    text: 'The footprint, height, floors and nearest address for any latitude and longitude. For roofing, solar, estimating and insurance quoting.',
+    image: '/img/guides/get-the-building-footprint-at-a-coordinate.png',
+    links: [
+      {label: 'Get the building at a coordinate', to: '/docs/guides/get-the-building-footprint-at-a-coordinate'},
+      {label: 'Building footprints API', to: '/building-footprints-api'},
+    ],
+  },
+  {
+    title: 'Business lists',
+    text: 'Every business of one kind in a country or area, as a CSV with phone, website and email where Overture has them. Check the count and a free sample first.',
+    image: '/img/guides/build-a-business-list-by-category.png',
+    links: [
+      {label: 'Check a count', to: '#lists'},
+      {label: 'How business lists work', to: '/business-listings-api'},
+    ],
+  },
+];
+
+function BuildSection() {
+  return (
+    <section className={styles.builds}>
+      <div className="container">
+        <Heading as="h2" className={styles.sectionTitle}>
+          What people build with it
+        </Heading>
+        <div className={styles.buildGrid}>
+          {BUILDS.map((build) => (
+            <div key={build.title} className={styles.buildCard}>
+              <img src={build.image} alt="" loading="lazy" className={styles.buildImage} />
+              <div className={styles.buildBody}>
+                <Heading as="h3">{build.title}</Heading>
+                <p>{build.text}</p>
+                <ul>
+                  {build.links.map((link) => (
+                    <li key={link.to}>
+                      <Link to={link.to}>{link.label}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          ))}
+        </div>
+        <p>
+          <Link to="/docs/category/guides">All guides, with code that runs on the demo key</Link>
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function AiBand() {
+  return (
+    <section className={styles.aiBand}>
+      <div className="container">
+        <img src="/img/ai-assistant.svg" alt="" className={styles.aiImage} />
+        <div>
+          <Heading as="h2" className={styles.aiTitle}>
+            Building with an AI assistant?
+          </Heading>
+          <p>
+            Connect the open-source MCP server to Claude, ChatGPT or Cursor so it can search
+            places, buildings and boundaries, or point your coding assistant
+            at <a href="/llms.txt">llms.txt</a> and the OpenAPI spec.{' '}
+            <Link to="/docs/use-with-ai-tools">Set it up in a few minutes</Link>.
+          </p>
+        </div>
+      </div>
+    </section>
   );
 }
 
@@ -134,10 +236,10 @@ function ExplorerPreview() {
   return (
     <section className={styles.explorer}>
       <div className="container">
-        <Heading as="h2" className={styles.explorerTitle}>
+        <Heading as="h2" className={styles.sectionTitle}>
           See the data before you sign up
         </Heading>
-        <p className={styles.explorerText}>
+        <p className={styles.sectionText}>
           The Explorer puts Overture places, brands, buildings and boundaries
           on a live map, and shows the API call behind every view.
         </p>
@@ -190,52 +292,77 @@ function ExplorerPreview() {
   );
 }
 
-// Three guides to show what people build with the API. The full list lives
-// on the Guides page, which updates itself from the docs sidebar.
-const FEATURED_GUIDES = [
+// What the API adds over querying Overture's own files. Only list what is
+// live for every caller.
+const ADDS = [
   {
-    to: '/docs/guides/build-a-whats-near-me-feature',
-    title: 'Build a "what\'s near me" feature',
-    text: 'A nearby places feed with category chips and walking distances, around Bondi Beach.',
-    image: '/img/guides/whats-near-me-bondi.png',
+    title: 'Query by place',
+    text: 'A point and radius, a category, a brand, a name or a country, in one request. No spatial SQL, no gigabyte downloads.',
   },
   {
-    to: '/docs/guides/export-overture-places-to-geojson-and-csv',
-    title: 'Export places to GeoJSON and CSV',
-    text: 'Get Overture places into QGIS, a spreadsheet or a web map without DuckDB.',
-    image: '/img/guides/export-overture-places-to-geojson-and-csv.png',
+    title: 'Brand details',
+    text: (
+      <>
+        Logo, official website and parent company for chains, matched through Wikidata.{' '}
+        <Link to="/docs/api-endpoints/places#brand-details-logos-websites-via-wikidata">How it works</Link>
+      </>
+    ),
   },
   {
-    to: '/docs/guides/profile-a-neighbourhood',
-    title: 'Profile a neighbourhood',
-    text: 'The category mix of any area in one request, compared across two London districts.',
-    image: '/img/guides/profile-a-neighbourhood.png',
+    title: 'Opening hours',
+    text: (
+      <>
+        Hours for about 1.8 million places, mostly chains, on every plan.{' '}
+        <Link to="/docs/opening-hours">Coverage</Link>
+      </>
+    ),
+  },
+  {
+    title: 'Filters for usable records',
+    text: (
+      <>
+        Keep only places with contact details (<code>has_contact</code>), drop closed ones
+        (<code>operating_status</code>) and set a confidence floor.
+      </>
+    ),
+  },
+  {
+    title: 'Name lookups that forgive',
+    text: 'Find "Pret" or "Pret A Manger Ltd" as Pret A Manger: legal suffixes, punctuation and spacing are ignored.',
+  },
+  {
+    title: 'Every release, loaded',
+    text: (
+      <>
+        Overture publishes roughly monthly. The API moves to each release and
+        the <Link to="/docs/changelog">changelog</Link> says what changed for callers.
+      </>
+    ),
   },
 ];
 
-function GuidesSection() {
+function FilesOrApiSection() {
   return (
-    <section className={styles.guides}>
+    <section className={styles.adds}>
       <div className="container">
-        <Heading as="h2" className={styles.explorerTitle}>
-          Guides with code you can run
+        <Heading as="h2" className={styles.sectionTitle}>
+          Why not download Overture&apos;s files?
         </Heading>
-        <p className={styles.explorerText}>
-          Step-by-step builds using the demo key, so every request works before you sign up.
+        <p className={styles.sectionText}>
+          Overture publishes everything free as GeoParquet, and for analysing a whole country
+          at once that is the right choice. The API is for querying by place, and adds what the
+          files don&apos;t have.
         </p>
-        <div className={styles.guideGrid}>
-          {FEATURED_GUIDES.map((guide) => (
-            <Link key={guide.to} to={guide.to} className={styles.guideCard}>
-              <img src={guide.image} alt="" loading="lazy" className={styles.guideImage} />
-              <span className={styles.guideBody}>
-                <strong>{guide.title}</strong>
-                <span>{guide.text}</span>
-              </span>
-            </Link>
+        <div className={styles.addGrid}>
+          {ADDS.map((add) => (
+            <div key={add.title} className={styles.addItem}>
+              <strong>{add.title}</strong>
+              <span>{add.text}</span>
+            </div>
           ))}
         </div>
         <p>
-          <Link to="/docs/category/guides">See all guides</Link>
+          <Link to="/overture-geoparquet-or-api">Files or API: how to choose</Link>
         </p>
       </div>
     </section>
@@ -247,16 +374,16 @@ function GuidesSection() {
 // app's export form.
 function ListSection() {
   return (
-    <section className={styles.lists}>
+    <section id="lists" className={styles.lists}>
       <div className="container">
-        <Heading as="h2" className={styles.explorerTitle}>
+        <Heading as="h2" className={styles.sectionTitle}>
           Need a list, not an API?
         </Heading>
-        <p className={styles.explorerText}>
-          Download every business of one kind in a country as a CSV, with addresses, phone numbers
-          and websites. Check the count and a sample before you download.
+        <p className={styles.sectionText}>
+          Download businesses of one kind as a CSV, with addresses, phone numbers and websites.
+          Check the count and a free sample before you pay.
         </p>
-        <ListPicker />
+        <ListPicker showPrice />
         <p>
           <Link to="/business-listings-api">How business lists work</Link>
         </p>
@@ -265,26 +392,78 @@ function ListSection() {
   );
 }
 
+const PRICES = [
+  {name: 'Free', price: '$0', text: 'Non-commercial use. 100 requests a month, up to 100 results a request.'},
+  {name: 'Premium', price: '$25 a month', text: 'Commercial licence, 1,000 requests a month, country-level queries.'},
+  {name: 'Growth and Scale', price: '$50 or $100', text: 'A month, for 4,000 or 10,000 requests. For products in daily use.'},
+  {name: 'A single list', price: 'From $9', text: 'One CSV or GeoJSON file of up to 25,000 businesses, paid once.'},
+];
+
+function PricingStrip() {
+  return (
+    <section className={styles.pricing}>
+      <div className="container">
+        <Heading as="h2" className={styles.sectionTitle}>
+          Pricing
+        </Heading>
+        <div className={styles.priceGrid}>
+          {PRICES.map((plan) => (
+            <div key={plan.name} className={styles.priceItem}>
+              <span className={styles.priceName}>{plan.name}</span>
+              <strong>{plan.price}</strong>
+              <span>{plan.text}</span>
+            </div>
+          ))}
+        </div>
+        <p>
+          <Link to="/pricing">Compare plans</Link>. Larger volumes, invoicing or annual
+          terms? <Link to="/contact">Talk to us</Link>.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function OvertureCredit() {
+  return (
+    <section className={styles.credit}>
+      <div className="container">
+        <img src="/img/overture-maps-logo.png" alt="Overture Maps Foundation" className={styles.creditLogo} />
+        <div>
+          <Heading as="h2" className={styles.aiTitle}>
+            Built on the Overture Maps Foundation&apos;s open data
+          </Heading>
+          <p>
+            Overture publishes addresses, buildings, base, divisions, places and transportation in
+            one common schema, drawn from OpenStreetMap, Meta, Microsoft, Esri, OpenAddresses
+            and <Link href="https://docs.overturemaps.org/attribution/">more</Link>. We serve it,
+            add to it and keep it current.{' '}
+            <Link href="https://overturemaps.org">About the Overture Maps Foundation</Link>. The
+            API&apos;s code is open source on{' '}
+            <Link href="https://github.com/thatapicompany/overture-maps-api">GitHub</Link>.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default function Home(): JSX.Element {
   return (
-    <Layout
-      title={HOMEPAGE_TITLE}
-      description="Query Overture Maps places, buildings, addresses and boundaries with one API key, or download business lists as CSV. Free key, no card. Open source, and the data is yours to keep.">
+    <Layout title={HOMEPAGE_TITLE} description={HOMEPAGE_DESCRIPTION}>
       <Head>
         <title>{HOMEPAGE_TITLE}</title>
         <script type="application/ld+json">{JSON.stringify(STRUCTURED_DATA)}</script>
       </Head>
       <HomepageHeader />
       <main>
+        <BuildSection />
+        <AiBand />
         <ExplorerPreview />
-        <GuidesSection />
+        <FilesOrApiSection />
         <ListSection />
-        <div className="container" style={{ textAlign: 'center', marginTop: '20px' }}>
-          <a href="https://overturemaps.org" target="_blank" rel="noopener noreferrer">
-            Find out more about the Overture Maps Foundation here...
-          </a>
-        </div>
-        <HomepageFeatures />
+        <PricingStrip />
+        <OvertureCredit />
       </main>
     </Layout>
   );
