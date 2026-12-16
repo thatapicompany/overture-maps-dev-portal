@@ -34,3 +34,7 @@ buildings:
   label: buildings
   permalink: /buildings
   description: Building footprints, heights and roof shapes from the Overture buildings theme
+hackathon:
+  label: hackathon
+  permalink: /hackathon
+  description: Offers and ideas for building on Overture Maps data in a weekend or a holiday
