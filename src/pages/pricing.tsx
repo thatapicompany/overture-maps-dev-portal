@@ -9,6 +9,8 @@ import styles from './pricing.module.css';
 // configuration the API enforces (see /docs/limits): when a plan's price,
 // allowance, refusal point or key count changes, change it here too.
 const ACCOUNT_URL = 'https://app.overturemapsapi.com';
+// Holiday hackathon code, redeemable until the end of 12 January 2027 (UTC).
+const HOLIDAY_HACK_ENDS = Date.UTC(2027, 0, 13);
 const UPGRADE_URL = `${ACCOUNT_URL}/plan`;
 
 type Plan = {
@@ -263,6 +265,14 @@ export default function Pricing(): JSX.Element {
             requests. Prices are in US dollars.
           </p>
         </header>
+
+        {Date.now() < HOLIDAY_HACK_ENDS && (
+          <div className={clsx('alert alert--info', styles.offer)} role="note">
+            <strong>Holiday hackathon:</strong> enter <code>HOLIDAYHACK</code> at checkout for 25% off Premium or
+            Growth for your first three months ($18.75 and $37.50 a month). Until 12 January 2027.{' '}
+            <Link to="/blog/2026/12/16/holiday-hackathon">Ideas to build over the break</Link>.
+          </div>
+        )}
 
         <div className={styles.grid}>
           {PLANS.map((plan) => (

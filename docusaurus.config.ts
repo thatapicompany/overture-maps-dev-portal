@@ -3,6 +3,11 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import type * as Redocusaurus from 'redocusaurus';
 
+// Holiday hackathon offer: the banner and the pricing note stop showing in
+// builds after the code expires (end of 12 January 2027, UTC).
+const HOLIDAY_HACK_ENDS = Date.UTC(2027, 0, 13);
+const holidayHackOn = Date.now() < HOLIDAY_HACK_ENDS;
+
 const config: Config = {
   title: 'OpenSource Overture Maps API',
   tagline: 'API for the phenomenal Overture Maps Foundation datasets',
@@ -104,6 +109,18 @@ const config: Config = {
   clientModules: ['./src/clientModules/firstTouch.ts'],
 
   themeConfig: {
+    ...(holidayHackOn
+      ? {
+          announcementBar: {
+            id: 'holiday-hack-2026',
+            content:
+              'Holiday hackathon: 25% off Premium or Growth for your first three months with code <strong>HOLIDAYHACK</strong>, until 12 January. <a href="/blog/2026/12/16/holiday-hackathon">Ideas to build</a>',
+            backgroundColor: '#1d4ed8',
+            textColor: '#ffffff',
+            isCloseable: true,
+          },
+        }
+      : {}),
     redoc: {
       tryItOutEnabled: true, // Enables the "Try it out" button
       hideDownloadButton: false, // Optional: show/hide the download button for the spec
