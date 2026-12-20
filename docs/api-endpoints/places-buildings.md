@@ -170,6 +170,8 @@ Example for Places with Buildings in New York
     }]
 ```
 
+`ext_building` also carries `ext_footprint_area_m2` and `ext_footprint_area_sqft`, the ground area of the matched building's outline in square metres and square feet. See [Footprint area](./buildings#footprint-area).
+
 ## Pagination
 
 Supports `limit` + `page` with `Pagination-Count` / `Pagination-Page` / `Pagination-Limit` response headers — see [Pagination](../pagination).

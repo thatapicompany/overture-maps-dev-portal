@@ -11,6 +11,14 @@ What's changed in the Overture Maps API and in the Overture data it serves, newe
 
 ---
 
+## 2026-12-21 · API — Footprint area on buildings
+
+- **Footprint area on every building.** [`/buildings`](./api-endpoints/buildings#footprint-area) now returns `ext_footprint_area_m2` and `ext_footprint_area_sqft`, the ground area each building's outline covers, and [`/places/buildings`](./api-endpoints/places-buildings) returns the same on `ext_building`. It's computed from the polygon on every plan, with no parameter needed. It's the footprint, not the floor area, and it's `null` when a building has no polygon.
+
+## 2026-12-19 · API — More forgiving `name_prefix`
+
+- **`name_prefix` matches more of what people type.** Around a point, names written with punctuation (`marios` finds Mario's) or with the words in a different order (`park ho` finds Hotel Park) now match, and the last word only has to start one. The closest matches still come first. See [Places](./api-endpoints/places).
+
 ## 2026-11-27 · API — Opening hours
 
 - **Opening hours on places.** `/places` and `/places/buildings` now return `ext_opening_hours` for about 1.8 million places, mostly branches of chains, in OpenStreetMap's opening hours syntax. It is on every plan with no parameter needed, and absent when the hours are not known. Hours are the ones each business publishes, from the open All The Places project (CC0), refreshed monthly. See [Opening hours](./opening-hours).
