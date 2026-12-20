@@ -1,12 +1,14 @@
 ---
 sidebar_position: 4
 title: "Overture Buildings API: Footprints, Heights and Floors by Location"
-description: "Query Overture Maps building footprints by lat/lng radius. Polygons with height, floors, class, roof and facade details, as JSON or GeoJSON, with pagination. No GeoParquet downloads."
+description: "Query Overture Maps building footprints by lat/lng radius. Polygons with footprint area in m² and sq ft, height, floors, class, roof and facade details, as JSON or GeoJSON, with pagination. No GeoParquet downloads."
 sidebar_label: "GET /buildings"
 keywords:
   - overture buildings api
   - building footprints api
   - building height api
+  - building footprint area api
+  - building square footage api
   - overture maps buildings
   - 3d buildings geojson
 ---
@@ -24,7 +26,7 @@ Returns Overture Maps **building footprints** around a point: the polygon for ea
 | Parameter | Description |
 | --- | --- |
 | `lat`, `lng` | Centre of the search. Required. |
-| `radius` | Search radius in metres. Default `1000`, maximum `25000`. |
+| `radius` | Search radius in metres. Default `1000`, maximum `25000`. Only buildings wholly inside the circle are returned. |
 | `limit` | Results per page. Default `100`, maximum `25000`. |
 | `page` | Page number, 0-indexed. See [Pagination](/docs/pagination). |
 | `format` | `json` (default) or `geojson`. |
@@ -63,6 +65,8 @@ Pagination-Limit: 3
     "num_floors": null,
     "roof_shape": null,
     "facade_material": null,
+    "ext_footprint_area_m2": 7889.2,
+    "ext_footprint_area_sqft": 84919,
     "sources": [{ "dataset": "OpenStreetMap", "license": "ODbL-1.0" }],
     "theme": "buildings",
     "type": "building"
@@ -87,6 +91,7 @@ How much each building carries depends on its sources. In the St Paul's example,
 | `has_parts` | `true` when Overture also models separate building parts, such as a tower or dome |
 | `is_underground` | `true` for underground structures |
 | `sources` | Which dataset each value came from, with its licence |
+| `ext_footprint_area_m2`, `ext_footprint_area_sqft` | Ground area the outline covers, in square metres and square feet. Added by this API, see [Footprint area](#footprint-area) |
 
 If you only need a few of these, use `includes`, so the response only carries those properties:
 
@@ -94,6 +99,22 @@ If you only need a few of these, use `includes`, so the response only carries th
 curl -H "x-api-key: DEMO-API-KEY" -X GET -G 'https://api.overturemapsapi.com/buildings' \
 -d 'lat=51.5138' -d 'lng=-0.0984' -d 'radius=200' -d 'includes=height,num_floors,class'
 ```
+
+## Footprint area
+
+Every building carries `ext_footprint_area_m2` and `ext_footprint_area_sqft`: the ground area its outline covers, computed from the polygon on the WGS84 spheroid, so it is accurate at any latitude. Courtyards and other holes in the outline are left out. Square metres are rounded to one decimal place and square feet to a whole number. Both are `null` when a building has no polygon.
+
+It is the **footprint, not the floor area**. St Paul's covers 7,889.2 m² of ground, whatever happens above it. For a rough gross floor area, multiply by `num_floors` where Overture has it; floors aren't always the same size, so treat the result as an estimate.
+
+The building at an address is usually the first result of a small search, because results come back nearest first:
+
+```bash
+curl -H "x-api-key: DEMO-API-KEY" -G 'https://api.overturemapsapi.com/buildings' \
+-d 'lat=40.74111' -d 'lng=-73.98966' -d 'radius=40' -d 'limit=25' \
+-d 'includes=names,num_floors,ext_footprint_area_m2,ext_footprint_area_sqft'
+```
+
+The first result is the Flatiron Building in New York: 1,006.5 m², 10,834 sq ft, 21 floors. Only buildings that sit wholly inside the circle are returned, so make the radius comfortably bigger than the building you want; if a small search comes back empty, widen it. Set `limit` and read `Pagination-Count`, so you know you have every building in the circle.
 
 ## Draw buildings in 3D
 
