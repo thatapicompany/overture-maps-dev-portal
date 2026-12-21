@@ -8,6 +8,8 @@ sidebar_label: "GET /places/categories"
 # GET ./places/categories
 
 
+Lists the categories used in a country or an area, with counts. For every category name the filters accept, see [Category names](../category-names).
+
 Example Request to GET the Categories of all Brands in the France:
 
 ```bash

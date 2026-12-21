@@ -151,7 +151,7 @@ Two different parameters mean **and**. `taxonomy=food_and_drink&categories=cafe`
 
 ## Step 6: A filter you can check
 
-Values are lower-case `snake_case`, and the API doesn't reject ones it doesn't know. `taxonomy=Food_And_Drink` and `taxonomy=not_a_real_thing` both return `200` with an empty list and a `Pagination-Count` of 0. A typo looks exactly like an empty neighbourhood, so count before you trust a filter:
+Values are lower-case `snake_case`. A request whose names are all unknown gets a `400` with suggestions: `taxonomy=Food_And_Drink` answers `"Food_And_Drink" is not a taxonomy category. Did you mean "food_and_drink", ...?`, with the closest match first. In a list that mixes known and unknown names, the known ones still run and the unknown ones come back in the `X-Unknown-Categories` header, so a typo can still quietly leave places out. Check for that header and count before you trust a filter:
 
 ```typescript
 type CategoryFilter =
@@ -177,7 +177,10 @@ export async function countPlaces(
   else params.set("categories", filter.categories.join(","));
 
   const res = await fetch(`${API}/places?${params}`, { headers: HEADERS });
+  if (res.status === 400) throw new Error((await res.json()).message); // says which name to use
   if (!res.ok) throw new Error(`Places request failed: ${res.status}`);
+  const unknown = res.headers.get("X-Unknown-Categories");
+  if (unknown) console.warn(`Ignored unknown categories: ${unknown}`);
   return Number(res.headers.get("Pagination-Count") ?? 0);
 }
 
@@ -187,7 +190,7 @@ const japanese = await countPlaces(40.7265, -73.9815, {
 console.log(japanese); // 117 around Tompkins Square Park
 ```
 
-To check a value exists before you use it, list the categories in the same area with [`/places/categories`](../api-endpoints/places-categories). Around the park it returns 652 categories with a place count for each, from `restaurant` (166) and `bar` (112) down. It lists each place's own category only, so values that exist only as a branch or a `basic_category`, such as `casual_eatery`, won't appear there. Its counts can also run a few places higher than the matching `/places` search.
+Every valid name is on the [Category names](../category-names) page. To see which are used in a particular area, list the categories there with [`/places/categories`](../api-endpoints/places-categories). Around the park it returns 652 categories with a place count for each, from `restaurant` (166) and `bar` (112) down. It lists each place's own category only, so values that exist only as a branch or a `basic_category`, such as `casual_eatery`, won't appear there. Its counts can also run a few places higher than the matching `/places` search.
 
 ## Going further
 

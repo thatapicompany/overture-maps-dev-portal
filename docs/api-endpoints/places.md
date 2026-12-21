@@ -37,8 +37,8 @@ curl -H "x-api-key: DEMO-API-KEY" -X GET -G 'https://api.overturemapsapi.com/pla
 -d 'lat=-33.8688' -d 'lng=151.2093' -d 'radius=25000' -d 'categories=water_park'
 ```
 
-:::info Overture is retiring `categories` in September 2026
-Overture replaces the places `categories` property with `basic_category` + `taxonomy` upstream in September 2026. **Nothing breaks in this API**: the `categories` response field and filter are staying (derived from the taxonomy once the upstream column is gone), and the `categories` filter already matches values from both vocabularies. Note the *values* inside `categories` will shift to the new taxonomy vocabulary at that point. If you match on specific category strings, we recommend the `taxonomy` filter below.
+:::tip Use the exact category names
+Category names are lower-case `snake_case`, such as `veterinarian`, `movie_theater` or `pizza_restaurant`. [Category names](../category-names) lists them all. A request whose names are all unknown gets a `400` suggesting the right ones. In a mixed list, unknown names are ignored and listed in the `X-Unknown-Categories` response header.
 :::
 
 ### Taxonomy (hierarchy-aware)

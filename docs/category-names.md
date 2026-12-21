@@ -1,0 +1,2437 @@
+---
+sidebar_position: 4.5
+title: "Overture place category names: the full list"
+sidebar_label: Category names
+description: "Every category name the Overture Maps API's categories and taxonomy filters accept, grouped by Overture's 13 top-level groups with place counts, plus OpenStreetMap and Google equivalents and what happens when a name isn't recognised."
+keywords:
+  - overture maps categories list
+  - overture places taxonomy
+  - overture category names
+  - points of interest categories api
+---
+
+# Category names
+
+Every name the `categories` and `taxonomy` filters on [`/places`](./api-endpoints/places), [`/places/buildings`](./api-endpoints/places-buildings) and [`/places/brands`](./api-endpoints/places-brands) accept. Names are lower-case `snake_case`, so a vet is `veterinarian` and a cinema is `movie_theater`.
+
+- **`categories`** matches a place whose primary category or `basic_category` is the name you send. `categories=veterinarian` returns vets.
+- **`taxonomy`** also matches every place under that name in Overture's hierarchy. `taxonomy=food_and_drink` returns every restaurant, café, bar and bakery.
+
+To see which names are used in a particular area, with counts, call [`GET /places/categories`](./api-endpoints/places-categories) with a `lat`, `lng` and `radius`. See [Filter Overture places by category](./guides/filter-overture-places-by-category) for when to use which filter.
+
+## If a name isn't recognised
+
+A request whose category names are all unknown gets a `400` that suggests the names you probably meant. Errors don't count towards your [usage](./limits).
+
+```bash
+curl -H "x-api-key: DEMO-API-KEY" -X GET -G 'https://api.overturemapsapi.com/places' \
+-d 'lat=40.7265' -d 'lng=-73.9815' -d 'radius=800' -d 'categories=bakeries'
+```
+
+```json
+{
+  "statusCode": 400,
+  "error": "unknown_category",
+  "message": "\"bakeries\" is not a category name. Did you mean \"bakery\"? GET /places/categories lists the category names used in an area.",
+  "unknown": ["bakeries"],
+  "suggestions": { "bakeries": ["bakery"] }
+}
+```
+
+If you send a mix of known and unknown names, the request still runs for the known ones, and the response's `X-Unknown-Categories` header lists the names that were ignored. Check for that header when you build a filter, so a misspelt name can't quietly leave places out.
+
+Some names are parent levels that only `taxonomy` matches, such as `animal_adoption_or_rescue`. Sent to `categories`, they get a `400` pointing you to `taxonomy`. They are marked "taxonomy only" in the list below.
+
+## Names from other providers
+
+If you're moving from OpenStreetMap tags or Google place types, these are the closest Overture names. The `400` suggests them too.
+
+### OpenStreetMap
+
+| OpenStreetMap tag value | Use |
+| --- | --- |
+| `amusement_arcade` | `arcade` |
+| `animal_boarding` | `pet_boarding` |
+| `arts_centre` | `performing_arts_venue` |
+| `bicycle_rental` | `bike_rental` |
+| `books` | `bookstore` |
+| `car` | `auto_dealer` |
+| `car_rental` | `car_rental_service` |
+| `car_repair` | `automotive_repair` |
+| `charging_station` | `ev_charging_station` |
+| `charity` | `charity_organization` |
+| `chemist` | `pharmacy`, `drugstore` |
+| `cinema` | `movie_theater` |
+| `clothes` | `clothing_store` |
+| `dentist` | `dental_clinic`, `general_dentistry` |
+| `doctors` | `doctors_office`, `primary_care_or_general_clinic` |
+| `doityourself` | `hardware_store` |
+| `fast_food` | `fast_food_restaurant` |
+| `fitness_centre` | `gym`, `fitness_studio` |
+| `fuel` | `gas_station` |
+| `hairdresser` | `hair_salon`, `barber` |
+| `ice_cream` | `ice_cream_shop` |
+| `mall` | `shopping_mall` |
+| `miniature_golf` | `miniature_golf_course` |
+| `nightclub` | `dance_club`, `nightlife_venue` |
+| `pet` | `pet_store` |
+| `supermarket` | `grocery_store` |
+| `theatre` | `theatre_venue` |
+| `toilets` | `public_restroom` |
+| `townhall` | `town_hall` |
+| `university` | `college_university` |
+| `veterinary` | `veterinarian`, `animal_hospital` |
+
+### Google place types
+
+| Google type | Use |
+| --- | --- |
+| `car_dealer` | `auto_dealer` |
+| `church` | `christian_place_of_worship` |
+| `doctor` | `doctors_office`, `primary_care_or_general_clinic` |
+| `hair_care` | `hair_salon`, `barber` |
+| `hindu_temple` | `hindu_place_of_worship` |
+| `meal_takeaway` | `fast_food_restaurant` |
+| `mosque` | `muslim_place_of_worship` |
+| `night_club` | `dance_club`, `nightlife_venue` |
+| `physiotherapist` | `physical_therapy` |
+| `primary_school` | `elementary_school` |
+| `real_estate_agency` | `real_estate_agent` |
+| `secondary_school` | `high_school` |
+| `stadium` | `stadium_arena` |
+| `synagogue` | `jewish_place_of_worship` |
+| `travel_agency` | `travel_agent` |
+
+## Every category name
+
+Grouped by Overture's 13 top-level groups and nested by the hierarchy, largest first. "Places" is how many places worldwide each name matches in `categories`. "With subcategories" is what the same name matches in `taxonomy`. Counts are from the data the API serves as of 21 December 2026, and change a little with each monthly Overture release.
+
+### Services and business
+
+`taxonomy=services_and_business` matches 24,235,418 places.
+
+<details>
+<summary>Show the 679 names under services_and_business</summary>
+
+- `services_and_business` · 10,982 places, 24,235,418 with subcategories
+  - `home_service` · 3,473,432 places, 3,473,433 with subcategories
+    - `contractor` · 546,253 places, 643,995 with subcategories
+      - `building_contractor` · 36,685 places
+      - `flooring_contractor` · 31,888 places
+      - `paving_contractor` · 16,593 places
+      - `altering_and_remodeling_contractor` · 12,577 places
+    - `landscaping` · 117,641 places, 253,632 with subcategories
+      - `gardener` · 60,602 places
+      - `tree_service` · 36,764 places
+      - `landscape_architect` · 28,646 places
+      - `lawn_service` · 9,979 places
+    - `electrician` · 215,647 places
+    - `interior_design` · 188,214 places
+    - `hvac_service` · 182,322 places
+    - `carpenter` · 165,668 places
+    - `plumbing` · 164,415 places, 164,538 with subcategories
+      - `backflow_service` · 123 places
+    - `ceiling_and_roofing_repair_and_service` · 227 places, 140,917 with subcategories
+      - `roofing` · 139,359 places
+      - `ceiling_service` · 1,331 places
+    - `home_cleaning` · 127,973 places
+    - `painting` · 123,924 places
+    - `key_and_locksmith` · 85,527 places
+    - `sewing_and_alterations` · 67,450 places, 80,874 with subcategories
+      - `tailor` · 13,424 places
+    - `appliance_repair_service` · 54,953 places
+    - `pest_control_service` · 54,576 places
+    - `glass_and_mirror_sales_service` · 43,379 places
+    - `recycling_center` · 40,866 places
+    - `windows_installation` · 40,158 places, 40,330 with subcategories
+      - `skylight_installation` · 172 places
+    - `mover` · 37,724 places
+    - `excavation_service` · 35,215 places
+    - `masonry_concrete` · 33,216 places
+    - `furniture_assembly` · 31,635 places
+    - `home_security` · 30,466 places
+    - `fire_protection_service` · 30,292 places
+    - `pool_cleaning` · 29,066 places
+    - `carpet_cleaning` · 25,634 places
+    - `countertop_installation` · 25,013 places
+    - `garage_door_service` · 24,619 places
+    - `solar_installation` · 23,915 places
+    - `handyman` · 23,736 places
+    - `security_systems` · 22,400 places
+    - `damage_restoration` · 14,115 places, 21,450 with subcategories
+      - `fire_and_water_damage_restoration` · 7,335 places
+    - `tiling` · 20,106 places
+    - `fence_and_gate_sales_service` · 17,171 places
+    - `home_inspector` · 15,919 places
+    - `chimney_service` · 712 places, 13,672 with subcategories
+      - `chimney_sweep` · 12,960 places
+    - `bathroom_remodeling` · 13,400 places
+    - `furniture_reupholstery` · 13,083 places
+    - `television_service_provider` · 12,994 places
+    - `cabinet_sales_service` · 12,156 places
+    - `structural_engineer` · 11,393 places
+    - `well_drilling` · 11,384 places
+    - `insulation_installation` · 10,446 places
+    - `drywall_service` · 9,998 places
+    - `window_washing` · 9,992 places
+    - `plasterer` · 9,954 places
+    - `pool_and_hot_tub_service` · 9,780 places
+    - `gutter_service` · 9,363 places
+    - `kitchen_remodeling` · 9,156 places
+    - `door_sales_service` · 8,900 places
+    - `fireplace_service` · 8,310 places
+    - `demolition_service` · 6,850 places
+    - `pressure_washing` · 6,214 places
+    - `patio_covers` · 5,401 places
+    - `firewood` · 5,371 places
+    - `stucco_service` · 4,618 places
+    - `junk_removal_and_hauling` · 4,595 places
+    - `shades_and_blinds` · 3,325 places
+    - `home_window_tinting` · 3,268 places
+    - `irrigation_service` · 2,849 places
+    - `home_automation` · 2,777 places
+    - `air_duct_cleaning_service` · 2,545 places
+    - `tv_mounting` · 2,542 places
+    - `water_heater_installation_repair` · 2,446 places
+    - `water_purification_service` · 2,352 places
+    - `furniture_repair` · 2,256 places
+    - `packing_service` · 2,158 places
+    - `refinishing_service` · 2,136 places
+    - `knife_sharpening` · 2,050 places
+    - `antenna_service` · 1,901 places
+    - `waterproofing` · 1,664 places
+    - `deck_and_railing_sales_service` · 1,611 places
+    - `foundation_repair` · 1,335 places
+    - `furniture_rental_service` · 1,329 places
+    - `personal_assistant` · 1,208 places
+    - `lighting_fixtures_and_equipment` · 1,203 places
+    - `snow_removal_service` · 1,188 places
+    - `clock_repair_service` · 984 places
+    - `siding` · 975 places
+    - `donation_center` · 929 places
+    - `carpet_installation` · 916 places
+    - `lawn_mower_repair_service` · 794 places
+    - `feng_shui` · 619 places
+    - `house_sitting` · 503 places
+    - `washer_and_dryer_repair_service` · 499 places
+    - `shutters` · 377 places
+    - `artificial_turf` · 340 places
+    - `grout_service` · 331 places
+    - `bathtub_and_sink_repair` · 288 places
+    - `home_energy_auditor` · 194 places
+    - `water_delivery` · 179 places
+    - `home_network_installation` · 168 places
+    - `community_book_box` · 168 places
+    - `indoor_landscaping` · 139 places
+    - `exterior_design` · 103 places
+    - `mobile_home_repair` · 98 places
+    - `wallpaper_installer` · 82 places
+    - `holiday_decorating_service` · 59 places
+    - `hydro_jetting` · 48 places
+    - `solar_panel_cleaning` · 43 places
+    - `closet_remodeling` · 34 places
+    - `childproofing` · 34 places
+    - `misting_system_service` · 5 places
+    - `carpet_dyeing` · 4 places
+  - `financial_service` · 2,155,042 places, 3,237,469 with subcategories
+    - `bank_or_credit_union` · 707,272 places
+      - `bank` · 266,351 places
+      - `credit_union` · 71,765 places
+    - `insurance_agency` · 507,884 places, 567,781 with subcategories
+      - `auto_insurance` · 38,356 places
+      - `life_insurance` · 14,687 places
+      - `home_and_rental_insurance` · 6,796 places
+      - `farm_insurance` · 33 places
+      - `fidelity_and_surety_bonds` · 28 places
+    - `atm` · 375,151 places
+    - `accountant` · 297,046 places
+    - `money_transfer_service` · 234,936 places
+    - `financial_advising` · 107,483 places
+    - `tax_service` · 94,624 places
+    - `installment_loans` · 40,634 places, 83,671 with subcategories
+      - `mortgage_lender` · 40,831 places
+      - `auto_loan_provider` · 2,206 places
+    - `mortgage_broker` · 72,564 places
+    - `trusts` · 67,194 places
+    - `appraisal_service` · 37,368 places
+    - `investing` · 32,073 places
+    - `broker` · 10,632 places, 26,350 with subcategories
+      - `stock_and_bond_broker` · 11,558 places
+      - `business_broker` · 4,160 places
+    - `investment_management_company` · 25,156 places
+    - `currency_exchange` · 18,867 places
+    - `real_estate_investment` · 15,869 places
+    - `check_cashing_payday_loans` · 12,520 places
+    - `holding_company` · 12,244 places
+    - `credit_and_debt_counseling` · 11,128 places
+    - `collection_agency` · 4,873 places
+    - `gold_buyer` · 3,513 places
+    - `debt_relief_service` · 1,718 places
+    - `customs_broker` · 1,556 places
+    - `private_equity_firm` · 1,490 places
+    - `coin_dealer` · 1,166 places
+    - `business_financing` · 863 places
+    - `business_banking_service` · 607 places
+    - `public_adjuster` · 483 places
+  - `b2b_service` · 619,097 places, 3,030,513 with subcategories
+    - `manufacturer` · 992,587 places
+      - `machinery_and_tool_manufacturer` · 14,191 places, 253,208 with subcategories
+        - `industrial_equipment_manufacturer` · 239,017 places
+      - `metal_fabricator` · 153,695 places, 167,803 with subcategories
+        - `steel_fabricator` · 7,187 places
+        - `sheet_metal_fabricator` · 3,868 places
+        - `iron_fabricator` · 3,053 places
+      - `jewelry_and_watches_manufacturer` · 40,998 places
+      - `textile_manufacturer` · 36,961 places
+      - `furniture_manufacturer` · 29,760 places
+      - `vehicle_manufacturer` · 545 places, 22,750 with subcategories
+        - `auto_manufacturer` · 14,081 places
+        - `aircraft_manufacturer` · 3,862 places
+        - `motorcycle_manufacturer` · 2,664 places
+        - `boat_and_ship_manufacturer` · 1,598 places
+      - `plastic_manufacturer` · 17,824 places
+      - `apparel_manufacturer` · 12,553 places, 14,073 with subcategories
+        - `shoe_factory_manufacturer` · 1,520 places
+      - `mill` · 1,680 places, 13,178 with subcategories
+        - `sawmill` · 4,940 places
+        - `textile_mill` · 3,397 places
+        - `paper_mill` · 1,748 places
+        - `flour_mill` · 846 places
+        - `cotton_mill` · 272 places
+        - `weaving_mill` · 197 places
+        - `rice_mill` · 98 places
+      - `appliance_manufacturer` · 12,037 places
+      - `glass_manufacturer` · 7,945 places
+      - `jewelry_manufacturer` · 7,014 places
+      - `cosmetic_products_manufacturer` · 4,753 places
+      - `rubber_and_plastics_manufacturer` · 3,300 places
+      - `mattress_manufacturing` · 3,185 places
+      - `lighting_fixture_manufacturer` · 2,659 places
+      - `vehicle_parts_manufacturer` · 1,418 places, 1,626 with subcategories
+        - `tires_manufacturer` · 208 places
+      - `leather_products_manufacturer` · 1,593 places
+      - `sporting_goods_manufacturer` · 340 places
+      - `hardware_and_fastener_manufacturer` · 152 places
+    - `supplier_or_distributor` · 440,714 places
+      - `food_beverage_distributor` · 60,520 places
+      - `metal_supplier` · 56,170 places
+      - `propane_supplier` · 48,509 places
+      - `electronic_equipment_supplier` · 35,645 places
+      - `beauty_product_supplier` · 33,230 places
+      - `window_supplier` · 21,377 places
+      - `import_export_service` · 3,691 places, 20,006 with subcategories
+        - `exporter` · 10,890 places, 12,143 with subcategories
+          - `food_and_beverage_exporter` · 1,253 places
+        - `importer` · 4,172 places
+      - `hvac_supplier` · 17,015 places
+      - `granite_supplier` · 15,818 places
+      - `restaurant_equipment_and_supply` · 15,793 places
+      - `business_office_supplies_and_stationery` · 13,419 places
+      - `vending_machine_supplier` · 9,782 places
+      - `beverage_supplier` · 9,267 places
+      - `electronic_parts_supplier` · 8,870 places
+      - `printing_equipment_supplier` · 8,430 places
+      - `cleaning_products_supplier` · 6,186 places
+      - `stone_supplier` · 4,952 places
+      - `hydraulic_equipment_supplier` · 4,757 places
+      - `awning_supplier` · 3,687 places
+      - `hotel_supply_service` · 3,270 places
+      - `laboratory_equipment_supplier` · 3,211 places
+      - `cement_supplier` · 2,940 places
+      - `water_softening_equipment_supplier` · 2,764 places
+      - `pipe_supplier` · 2,368 places
+      - `ice_supplier` · 2,348 places
+      - `fastener_supplier` · 1,970 places
+      - `sand_and_gravel_supplier` · 1,765 places
+      - `bearing_supplier` · 1,254 places
+      - `aluminum_supplier` · 1,227 places
+      - `scale_supplier` · 671 places
+      - `box_lunch_supplier` · 591 places
+      - `corporate_gift_supplier` · 538 places
+      - `playground_equipment_supplier` · 515 places
+      - `aggregate_supplier` · 498 places
+      - `abrasives_supplier` · 451 places
+      - `tableware_supplier` · 371 places
+      - `spring_supplier` · 325 places
+      - `retaining_wall_supplier` · 108 places
+      - `thread_supplier` · 56 places
+      - `tent_house_supplier` · 11 places
+      - `battery_inverter_supplier` · 1 places
+    - `b2b_transportation_and_storage_service` · 333,339 places
+      - `freight_and_cargo_service` · 198,507 places, 242,899 with subcategories
+        - `freight_forwarding_agency` · 23,144 places
+        - `distribution_service` · 21,248 places
+      - `motor_freight_trucking` · 42,555 places
+      - `b2b_storage` · 107 places, 36,367 with subcategories
+        - `warehouse` · 36,188 places
+        - `warehouse_rental_service_yard` · 72 places
+      - `railroad_freight` · 5,399 places
+      - `truck_and_industrial_vehicle_services` · 319 places, 4,466 with subcategories
+        - `tractor_dealer` · 2,406 places
+        - `truck_parts_and_accessories` · 1,741 places
+      - `pipeline_transportation` · 632 places
+    - `b2b_office_and_professional_service` · 269,961 places
+      - `b2b_advertising_and_marketing_service` · 64,990 places, 127,222 with subcategories
+        - `b2b_marketing_consultant` · 44,275 places
+        - `b2b_promotional_products_and_services` · 7,724 places
+        - `b2b_telemarketing_service` · 5,469 places
+        - `b2b_radio_and_television_commercials` · 1,134 places
+        - `b2b_signage_service` · 1,093 places
+        - `b2b_newspaper_advertising` · 952 places
+        - `b2b_direct_mail_advertising` · 709 places
+        - `b2b_publicity_service` · 699 places
+        - `b2b_outdoor_advertising` · 177 places
+      - `b2b_business_management_service` · 85,669 places, 91,696 with subcategories
+        - `b2b_executive_search_consultants` · 4,270 places
+        - `b2b_secretarial_service` · 1,757 places
+      - `b2b_human_resource_service` · 18,499 places
+      - `translating_and_interpreting_service` · 10,606 places
+      - `b2b_domestic_trade_service` · 10,500 places
+      - `b2b_international_trade_service` · 8,525 places
+      - `b2b_records_storage_service` · 2,011 places
+      - `transcription_service` · 854 places
+      - `b2b_background_check_service` · 34 places
+      - `restaurant_management` · 14 places
+    - `b2b_agriculture_service` · 88 places, 185,511 with subcategories
+      - `agriculture` · 70,478 places
+      - `agricultural_cooperative` · 31,098 places
+      - `livestock_breeder` · 29,619 places
+      - `b2b_farming` · 12 places, 24,781 with subcategories
+        - `farm_equipment_and_supply` · 14,944 places, 19,254 with subcategories
+          - `grain_elevator` · 1,719 places
+          - `fertilizer_store` · 1,686 places
+          - `greenhouse` · 905 places
+        - `farming_service` · 5,435 places
+        - `b2b_farm` · 80 places
+      - `crops_production` · 12,376 places, 13,463 with subcategories
+        - `grain_production` · 1,082 places
+        - `orchards_production` · 5 places
+      - `fish_farm_hatchery` · 149 places, 8,493 with subcategories
+        - `fish_farm` · 8,344 places
+      - `b2b_food_products` · 6,712 places
+      - `livestock_dealer` · 551 places
+      - `poultry_farming` · 109 places
+      - `b2b_dairy` · 80 places
+      - `apiary_beekeeper` · 39 places
+    - `wholesaler` · 150,875 places
+      - `meat_wholesaler` · 15,428 places
+      - `wholesale_grocer` · 12,288 places
+      - `greengrocer` · 9,635 places
+      - `computer_wholesaler` · 9,326 places
+      - `produce_wholesaler` · 9,048 places
+      - `pharmaceutical_products_wholesaler` · 7,016 places
+      - `fabric_wholesaler` · 6,570 places
+      - `electrical_wholesaler` · 5,609 places
+      - `wine_wholesaler` · 4,668 places
+      - `restaurant_wholesale` · 3,269 places
+      - `furniture_wholesaler` · 2,710 places
+      - `seafood_wholesaler` · 2,141 places
+      - `fitness_equipment_wholesaler` · 1,895 places
+      - `wholesale_florist` · 1,612 places
+      - `optical_wholesaler` · 1,398 places
+      - `tools_wholesaler` · 695 places
+      - `footwear_wholesaler` · 411 places
+      - `fmcg_wholesaler` · 382 places
+      - `tea_wholesaler` · 350 places
+      - `threads_and_yarns_wholesaler` · 345 places
+      - `industrial_spares_and_products_wholesaler` · 323 places
+      - `spices_wholesaler` · 213 places
+      - `lingerie_wholesaler` · 179 places
+      - `iron_and_steel_store` · 141 places
+    - `b2b_industrial_and_machine_service` · 123,073 places
+      - `chemical_plant` · 59,021 places
+      - `automation_service` · 29,199 places
+      - `occupational_safety` · 18,576 places
+      - `metal_plating_service` · 3,311 places
+      - `manufacturing_and_industrial_consultant` · 2,017 places
+      - `laser_cutting_service` · 1,712 places
+      - `turnery` · 1,692 places
+      - `plastic_injection_molding_service` · 1,536 places
+      - `b2b_equipment_maintenance_and_repair` · 1,268 places
+      - `inventory_control_service` · 990 places
+      - `casting_molding_service` · 136 places
+    - `commercial_industrial` · 117,321 places
+    - `b2b_energy_and_utility_service` · 74,652 places
+      - `b2b_oil_and_gas` · 9,199 places, 16,277 with subcategories
+        - `b2b_oil_and_gas_equipment` · 3,065 places
+        - `b2b_oil_refinery` · 1,794 places
+        - `b2b_oil_and_gas_extraction` · 1,363 places
+        - `b2b_oil_and_gas_exploration_and_development` · 856 places
+      - `b2b_mining` · 11,676 places, 14,673 with subcategories
+        - `b2b_quarry` · 2,399 places
+        - `b2b_coal_and_coke` · 598 places
+      - `b2b_power_plants_and_power_plant_service` · 782 places
+      - `energy_management_service` · 690 places
+    - `b2b_environmental_service` · 7,600 places, 68,584 with subcategories
+      - `b2b_water_treatment_service` · 32,031 places
+      - `logging_service` · 13,334 places
+      - `b2b_cleaning_and_waste_management` · 6,089 places
+      - `geological_service` · 5,250 places
+      - `logging_contractor` · 3,876 places
+      - `logging_equipment_and_supplies` · 404 places
+    - `b2b_medical_support_service` · 215 places, 57,603 with subcategories
+      - `b2b_surgical_appliances_and_supplies` · 23,741 places
+      - `b2b_dental_lab` · 20,129 places
+      - `b2b_hospital_equipment_and_supplies` · 7,643 places
+      - `b2b_clinical_lab` · 5,875 places
+    - `b2b_science_and_technology_service` · 26,215 places
+      - `b2b_scientific_lab` · 8,580 places
+      - `b2b_scientific_equipment` · 504 places
+    - `b2b_media_service` · taxonomy only, 2,679 places under it
+      - `b2b_audio_visual_production` · 2,679 places
+    - `b2b_telecommunications_service` · taxonomy only, 192 places under it
+      - `tower_communication_service` · 192 places
+  - `professional_service` · 2,638,470 places
+    - `advertising_agency` · 291,407 places
+    - `marketing_agency` · 198,053 places
+    - `business_consulting` · 197,438 places
+    - `employment_agency` · 152,569 places, 171,425 with subcategories
+      - `temp_agency` · 18,856 places
+    - `cleaning_service` · 90,496 places, 139,624 with subcategories
+      - `janitorial_service` · 42,280 places
+      - `office_cleaning` · 6,569 places
+      - `industrial_cleaning_service` · 279 places
+    - `internet_marketing_service` · 71,532 places
+    - `e_commerce_service` · 32,498 places
+    - `public_relations` · 21,293 places
+    - `translation_service` · 21,081 places
+    - `coworking_space` · 17,999 places
+    - `social_media_agency` · 14,761 places
+    - `bookkeeper` · 14,227 places
+    - `career_counseling` · 10,805 places
+    - `talent_agency` · 10,533 places
+    - `merchandising_service` · 7,803 places
+    - `shredding_service` · 3,103 places
+    - `payroll_service` · 3,101 places
+    - `writing_service` · 3,042 places
+    - `typing_service` · 1,674 places
+    - `food_and_beverage_consultant` · 1,555 places
+    - `certification_agency` · 1,489 places
+    - `copywriting_service` · 1,472 places
+    - `billing_service` · 1,406 places
+    - `bank_equipment_service` · 680 places
+    - `editorial_service` · 221 places
+    - `immigration_assistance_service` · 112 places
+  - `real_estate_service` · 2,326,482 places, 2,326,483 with subcategories
+    - `real_estate_agent` · 875,395 places, 883,260 with subcategories
+      - `apartment_agent` · 7,865 places
+    - `builder` · 16,164 places, 196,859 with subcategories
+      - `home_developer` · 180,695 places
+    - `property_management` · 177,285 places
+    - `land_surveying` · 52,015 places
+    - `commercial_real_estate` · 41,132 places
+    - `escrow_service` · 10,905 places
+    - `mobile_home_dealer` · 8,724 places
+    - `housing_cooperative` · 7,356 places
+    - `home_staging` · 5,117 places
+    - `homeowner_association` · 2,824 places
+    - `home_organization` · 1,986 places
+    - `shared_office_space` · 1,197 places
+    - `estate_liquidation` · 732 places
+    - `display_home_center` · 514 places
+    - `real_estate_photography` · 425 places
+    - `kitchen_incubator` · 38 places
+  - `event_or_party_service` · 1,145,661 places
+    - `party_and_event_planning` · 832,830 places
+    - `caterer` · 125,064 places
+    - `wedding_planning` · 49,863 places
+    - `event_technology_service` · 17,155 places
+    - `photo_booth_rental` · 17,097 places
+    - `dj_service` · 14,220 places
+    - `kids_recreation_and_party` · 14,129 places
+    - `party_equipment_rental` · 11,793 places
+    - `musician` · 10,462 places
+    - `audiovisual_equipment_rental` · 7,903 places
+    - `videographer` · 4,826 places
+    - `bartender` · 3,556 places
+    - `valet_service` · 3,538 places
+    - `magician` · 2,706 places
+    - `personal_chef` · 1,857 places
+    - `floral_designer` · 1,540 places
+    - `boat_charter` · 1,013 places
+    - `wedding_chapel` · 930 places
+    - `balloon_service` · 590 places
+    - `bounce_house_rental` · 513 places
+    - `party_bus_rental` · 364 places
+    - `officiating_service` · 249 places
+    - `team_building_activity` · 210 places
+    - `golf_cart_rental` · 106 places
+    - `karaoke_rental` · 82 places
+    - `henna_artist` · 80 places
+    - `face_painting` · 59 places
+    - `party_character` · 56 places
+    - `clown` · 45 places
+    - `game_truck_rental` · 24 places
+    - `caricature` · 22 places
+    - `mohel` · 11 places
+    - `party_bike_rental` · 11 places
+    - `trivia_host` · 10 places
+    - `sommelier_service` · 8 places
+    - `silent_disco` · 7 places
+  - `corporate_or_business_office` · 1,133,343 places
+    - `information_technology_company` · 270,278 places
+    - `industrial_company` · 94,604 places
+    - `telecommunications_company` · 83,540 places
+    - `auto_company` · 61,416 places
+    - `energy_company` · 46,048 places
+    - `travel_company` · 38,358 places
+    - `plastics_company` · 31,507 places
+    - `pharmaceutical_company` · 28,065 places
+    - `clothing_company` · 21,918 places
+    - `bottled_water_company` · 20,269 places
+    - `biotechnology_company` · 14,978 places
+    - `private_association` · 13,772 places
+    - `ferry_boat_company` · 8,618 places
+    - `bags_luggage_company` · 2,608 places
+    - `tobacco_company` · 616 places
+  - `legal_service` · 288,448 places, 956,557 with subcategories
+    - `attorney_or_law_firm` · 668,109 places
+      - `personal_injury_law` · 32,329 places
+      - `divorce_and_family_law` · 31,008 places
+      - `criminal_defense_law` · 26,232 places
+      - `immigration_law` · 16,835 places
+      - `bankruptcy_law` · 11,559 places
+      - `employment_law` · 11,004 places
+      - `wills_trusts_and_probate` · 6,687 places
+      - `real_estate_law` · 5,537 places
+      - `tax_law` · 4,243 places
+      - `estate_planning_law` · 3,731 places
+      - `business_law` · 3,475 places
+      - `appellate_practice_lawyer` · 2,891 places
+      - `general_litigation` · 2,653 places
+      - `ip_and_internet_law` · 2,334 places
+      - `disability_law` · 2,108 places
+      - `paralegal_service` · 1,732 places
+      - `medical_law` · 1,270 places
+      - `dui_law` · 751 places
+      - `social_security_law` · 674 places
+      - `contract_law` · 463 places
+      - `entertainment_law` · 289 places
+      - `workers_compensation_law` · 282 places
+      - `civil_rights_lawyer` · 209 places
+      - `traffic_ticketing_law` · 80 places
+    - `notary_public` · 46,082 places
+    - `private_investigation` · 13,268 places
+    - `bail_bonds_service` · 7,949 places
+    - `process_server` · 6,732 places
+    - `mediator` · 5,505 places
+    - `court_reporter` · 1,686 places
+    - `patent_law` · 986 places
+    - `tenant_and_eviction_law` · 128 places
+  - `building_or_construction_service` · 857,463 places, 857,464 with subcategories
+    - `engineering_service` · 265,856 places
+    - `masonry_contractor` · 24,643 places
+    - `civil_engineer` · 17,276 places
+    - `mechanical_engineer` · 10,633 places
+    - `welder` · 9,791 places
+    - `road_contractor` · 9,611 places
+    - `marble_and_granite_professional` · 5,127 places
+    - `crane_service` · 4,173 places
+    - `blacksmith` · 3,574 places
+    - `inspection_service` · 2,867 places
+    - `construction_management` · 1,112 places
+    - `stone_and_masonry` · 1,056 places
+    - `metal_material_expert` · 727 places
+    - `blueprinter` · 674 places
+    - `instrumentation_engineer` · 278 places
+    - `gravel_professional` · 55 places
+    - `lime_professional` · 52 places
+    - `ironworker` · 34 places
+  - `technical_service` · 803,838 places, 803,839 with subcategories
+    - `it_service_and_computer_repair` · 243,122 places, 301,803 with subcategories
+      - `it_consultant` · 39,346 places
+      - `mobile_phone_repair` · 19,335 places
+    - `software_development` · 217,263 places
+    - `machine_shop` · 81,418 places
+    - `internet_service_provider` · 57,762 places, 66,904 with subcategories
+      - `web_hosting_service` · 9,142 places
+    - `computer_hardware_company` · 37,223 places
+    - `laboratory` · 32,064 places
+    - `bike_repair_maintenance` · 19,478 places
+    - `elevator_service` · 12,839 places
+    - `commercial_refrigeration` · 9,397 places
+    - `electronics_repair_shop` · 6,475 places
+    - `taxidermist` · 6,108 places
+    - `telephone_service` · 6,064 places
+    - `hydraulic_repair_service` · 2,632 places
+    - `acoustical_consultant` · 1,545 places
+    - `watch_repair_service` · 1,020 places
+    - `jewelry_repair_service` · 453 places
+    - `generator_installation_repair` · 136 places
+    - `metal_detector_service` · 118 places
+  - `media_service` · 708,886 places, 745,579 with subcategories
+    - `media_news_company` · 47,298 places, 337,930 with subcategories
+      - `publisher` · 81,310 places
+      - `music_production` · 61,610 places
+      - `broadcasting_media_production` · 50,843 places
+      - `radio_station` · 34,106 places
+      - `media_agency` · 25,045 places
+      - `movie_television_studio` · 18,327 places
+      - `game_publisher` · 6,354 places
+      - `animation_studio` · 5,076 places
+      - `book_magazine_distribution` · 3,202 places
+      - `television_station` · 2,587 places
+      - `social_media_company` · 1,553 places
+      - `weather_forecast_service` · 619 places
+    - `photography_service` · 117,790 places, 232,385 with subcategories
+      - `event_photography_service` · 107,691 places
+      - `session_photography_service` · 6,745 places
+      - `boudoir_photography_service` · 159 places
+    - `video_film_production` · 48,183 places
+    - `print_media` · 36,944 places
+    - `theatrical_production` · 19,667 places
+    - `recording_and_rehearsal_studio` · 18,209 places
+    - `media_news_website` · 8,864 places
+    - `record_label` · 8,857 places
+    - `art_restoration_service` · 6,380 places
+    - `musical_instrument_service` · 642 places, 3,067 with subcategories
+      - `piano_service` · 1,302 places
+      - `vocal_coach` · 1,123 places
+    - `bookbinding` · 2,316 places
+    - `corporate_entertainment_service` · 1,702 places
+    - `media_restoration_service` · 763 places
+    - `engraving` · 742 places
+    - `music_production_service` · 693 places
+    - `commissioned_artist` · 653 places
+    - `digitizing_service` · 633 places
+    - `weather_station` · 279 places
+    - `calligraphy` · 177 places
+    - `media_critic` · 63 places, 116 with subcategories
+      - `video_game_critic` · 22 places
+      - `movie_critic` · 20 places
+      - `music_critic` · 11 places
+    - `studio_taping` · 108 places
+  - `design_service` · 620,395 places
+    - `web_designer` · 144,900 places
+    - `architectural_designer` · 141,161 places
+    - `architect` · 140,705 places
+    - `graphic_designer` · 120,153 places
+    - `sign_making` · 47,636 places
+    - `product_design` · 5,958 places
+  - `shipping_or_delivery_service` · 523,738 places
+    - `post_office` · 265,679 places
+    - `shipping_center` · 102,618 places
+    - `courier_and_delivery_service` · 69,954 places
+    - `packaging_contractors_and_service` · 7,856 places
+    - `vehicle_shipping` · 4,669 places
+    - `shipping_collection_service` · 1,011 places
+    - `mailbox_center` · 579 places
+  - `agricultural_service` · 112,510 places, 485,538 with subcategories
+    - `farm` · 373,028 places
+      - `dairy_farm` · 15,751 places
+      - `poultry_farm` · 8,119 places
+      - `urban_farm` · 7,608 places
+      - `ranch` · 2,192 places
+      - `orchard` · 1,279 places
+      - `pig_farm` · 809 places
+    - `farm_equipment_repair_service` · 1,739 places
+    - `agriculture_association` · 1,085 places
+  - `rental_service` · 472,467 places
+    - `vehicle_rental_service` · 3,291 places, 197,268 with subcategories
+      - `car_rental_service` · 130,038 places
+      - `truck_rental_service` · 49,124 places
+      - `trailer_rental_service` · 8,000 places
+      - `rv_rental_service` · 3,750 places
+      - `motorcycle_rental_service` · 3,065 places
+    - `rental_kiosk` · 168,560 places
+    - `machine_and_tool_rental` · 21,437 places
+    - `clothing_rental` · 4,938 places
+    - `dumpster_rental` · 3,081 places
+    - `bus_rental` · 1,372 places
+    - `art_space_rental` · 40 places
+  - `printing_service` · 400,897 places
+    - `screen_printing_service` · 6,556 places, 51,729 with subcategories
+      - `t_shirt_printing_service` · 45,173 places
+    - `commercial_printer` · 15,152 places
+    - `3d_printing_service` · 5,053 places
+    - `duplication_service` · 120 places
+  - `housing_or_property_service` · 45,774 places, 338,966 with subcategories
+    - `senior_living_facility` · 210,202 places
+      - `retirement_home` · 162,820 places
+      - `assisted_living_facility` · 47,329 places
+      - `memory_care_facility` · 53 places
+    - `apartment` · 57,360 places
+    - `condominium` · 25,630 places
+    - `mobile_home_park` · 12,122 places
+    - `halfway_house` · 2,547 places
+    - `university_housing` · 1,940 places
+    - `low_income_housing` · 479 places
+  - `storage_facility` · 330,433 places
+    - `package_locker` · 150,730 places
+    - `self_storage_facility` · 75,640 places
+    - `automotive_storage_facility` · 2,772 places
+    - `rv_storage_facility` · 1,582 places
+    - `boat_storage_facility` · 1,193 places
+  - `family_service` · 305,607 places
+    - `child_care_and_day_care` · 65,057 places, 160,111 with subcategories
+      - `day_care_preschool` · 95,054 places
+    - `funeral_service` · 129,022 places, 135,930 with subcategories
+      - `cremation_service` · 6,417 places
+      - `mortuary_service` · 491 places
+    - `mobility_equipment_service` · 4,159 places
+    - `adoption_service` · 1,620 places
+    - `genealogist` · 1,412 places
+    - `family_service_center` · 1,330 places
+    - `nanny_service` · 928 places
+    - `elder_care_planning` · 117 places
+  - `laundry_service` · 223,944 places
+    - `laundromat` · 121,150 places
+    - `dry_cleaning` · 66,784 places
+  - `environmental_or_ecological_service` · 74,061 places
+    - `environmental_conservation_organization` · 29,410 places
+    - `forestry_service` · 19,671 places
+    - `environmental_testing_service` · 3,242 places
+    - `environmental_abatement_service` · 507 places
+    - `wildlife_control` · 321 places
+  - `telecommunications_service` · 49,319 places
+  - `security_service` · 34,526 places
+    - `fingerprinting_service` · 987 places
+  - `industrial_facility_or_service` · 14,725 places
+    - `powder_coating_service` · 8,466 places
+    - `sandblasting_service` · 4,842 places
+    - `hazardous_waste_disposal` · 1,417 places
+  - `utility_energy_infrastructure` · 1,008 places
+    - `wind_energy` · 1,008 places
+
+</details>
+
+### Shopping
+
+`taxonomy=shopping` matches 15,583,243 places.
+
+<details>
+<summary>Show the 270 names under shopping</summary>
+
+- `shopping` · 1,513,673 places, 15,583,243 with subcategories
+  - `specialty_store` · 344,184 places, 6,631,376 with subcategories
+    - `hardware_home_and_garden_store` · 2,094,164 places
+      - `furniture_store` · 537,065 places
+      - `building_supply_store` · 345,354 places, 375,455 with subcategories
+        - `lumber_store` · 30,101 places
+      - `hardware_store` · 291,377 places, 295,721 with subcategories
+        - `welding_supply_store` · 4,344 places
+      - `home_goods_store` · 149,859 places
+      - `home_improvement_store` · 143,973 places
+      - `nursery_and_gardening_store` · 135,548 places, 136,452 with subcategories
+        - `hydroponic_gardening_store` · 904 places
+      - `appliance_store` · 76,677 places
+      - `carpet_store` · 67,544 places
+      - `mattress_store` · 48,032 places
+      - `lighting_store` · 47,240 places
+      - `linen_store` · 35,671 places
+      - `kitchen_and_bath_store` · 8,857 places, 25,835 with subcategories
+        - `kitchen_supply_store` · 16,623 places
+        - `bathroom_fixture_store` · 355 places
+      - `paint_store` · 25,366 places
+      - `electrical_supply_store` · 15,294 places
+      - `flooring_store` · 14,815 places
+      - `home_decor_store` · 11,997 places
+      - `tile_store` · 10,381 places
+      - `window_treatment_store` · 6,379 places
+      - `candle_store` · 6,166 places
+      - `woodworking_supply_store` · 5,235 places
+      - `hot_tub_and_pool_store` · 4,909 places
+      - `do_it_yourself_store` · 4,482 places
+      - `lawn_mower_store` · 4,253 places
+      - `furniture_accessory_store` · 3,089 places
+      - `bedding_and_bath_store` · 2,789 places
+      - `outdoor_furniture_store` · 2,755 places
+      - `christmas_tree_store` · 2,602 places
+      - `rug_store` · 2,271 places
+      - `grilling_equipment_store` · 1,054 places
+      - `wallpaper_store` · 947 places
+      - `holiday_decor_store` · 333 places
+    - `electronics_store` · 870,932 places
+      - `mobile_phone_store` · 367,982 places
+      - `computer_store` · 122,477 places
+      - `camera_and_photography_store` · 45,318 places
+      - `audio_visual_equipment_store` · 22,238 places
+      - `car_stereo_store` · 14,094 places
+      - `mobile_phone_accessory_store` · 7,601 places
+      - `battery_store` · 5,119 places
+      - `home_theater_systems_stores` · 2,468 places
+      - `drone_store` · 397 places
+    - `pharmacy_and_drug_store` · 620,721 places
+      - `pharmacy` · 587,054 places
+      - `drugstore` · 33,667 places
+    - `flowers_and_gifts_store` · 588,348 places
+      - `gift_shop` · 81,186 places
+      - `florist` · 68,354 places
+      - `flower_market` · 79 places
+    - `sporting_goods_store` · 398,512 places
+      - `bike_store` · 102,041 places
+      - `sportswear_store` · 38,343 places, 40,294 with subcategories
+        - `dancewear_store` · 1,951 places
+      - `hunting_and_fishing_store` · 33,421 places
+      - `outdoor_store` · 28,973 places
+      - `surf_store` · 7,494 places
+      - `swimwear_store` · 7,013 places
+      - `skate_store` · 5,591 places
+      - `ski_and_snowboard_store` · 5,263 places
+      - `golf_equipment_store` · 2,864 places
+      - `fitness_exercise_store` · 2,127 places
+      - `archery_store` · 1,705 places
+      - `dive_store` · 1,266 places
+      - `hockey_equipment_store` · 338 places
+      - `pool_and_billiards_store` · 326 places
+    - `vehicle_parts_store` · 389,897 places
+      - `auto_parts_store` · 366,012 places
+      - `motorsports_store` · 12,517 places
+      - `boat_parts_store` · 8,019 places
+      - `motorcycle_parts_store` · 2,793 places
+      - `rv_parts_store` · 442 places
+    - `arts_crafts_and_hobby_store` · 320,296 places
+      - `fabric_store` · 60,471 places
+      - `craft_store` · 28,893 places, 38,985 with subcategories
+        - `embroidery_and_crochet_store` · 7,261 places
+        - `knitting_supply_store` · 2,831 places
+      - `hobby_shop` · 30,748 places
+      - `costume_store` · 19,863 places
+      - `framing_store` · 10,445 places
+      - `art_supply_store` · 2,726 places
+      - `cooking_classes` · 1,719 places
+      - `atelier` · 46 places
+    - `personal_care_and_beauty_store` · 314,810 places
+      - `beauty_supply_store` · 207,266 places, 314,404 with subcategories
+        - `cosmetics_and_fragrance_store` · 51,105 places
+        - `hair_supply_store` · 49,576 places
+        - `wig_store` · 6,457 places
+    - `books_music_and_video_store` · 269,839 places
+      - `bookstore` · 156,342 places, 170,449 with subcategories
+        - `comic_books_store` · 10,782 places
+        - `academic_bookstore` · 1,799 places
+        - `used_bookstore` · 1,526 places
+      - `video_game_store` · 31,434 places
+      - `music_and_dvd_store` · 29,758 places
+      - `newspaper_and_magazines_store` · 19,625 places
+      - `video_and_video_game_rental` · 10,443 places
+      - `vinyl_record_store` · 2,770 places
+    - `animal_and_pet_store` · 208,874 places
+      - `pet_store` · 185,434 places, 202,504 with subcategories
+        - `aquatic_pet_store` · 13,978 places
+        - `reptile_store` · 2,652 places
+        - `bird_store` · 440 places
+      - `livestock_feed_and_supply_store` · 5,677 places
+      - `horse_equipment_shop` · 693 places
+    - `medical_supply_store` · 60,403 places, 92,605 with subcategories
+      - `hearing_aid_store` · 29,472 places
+      - `dental_supply_store` · 2,730 places
+    - `toys_and_games_store` · 81,464 places
+      - `toy_store` · 81,155 places
+      - `tabletop_games_store` · 222 places
+    - `office_supply_store` · 78,827 places
+      - `packing_supply_store` · 16,007 places
+      - `pen_store` · 237 places
+    - `smoke_and_vape_store` · 44,070 places, 55,035 with subcategories
+      - `cannabis_dispensary` · 10,965 places
+    - `party_supply_store` · 53,403 places
+    - `musical_instrument_and_pro_audio_store` · 50,508 places
+      - `musical_instrument_store` · 48,119 places, 50,333 with subcategories
+        - `guitar_store` · 1,340 places
+        - `piano_store` · 874 places
+      - `dj_equipment_store` · 175 places
+    - `auction_house` · 20,136 places, 20,978 with subcategories
+      - `car_auction` · 842 places
+    - `gun_and_ammo_store` · 20,175 places, 20,233 with subcategories
+      - `gunsmith` · 58 places
+    - `outlet_store` · 16,328 places
+    - `souvenir_store` · 15,867 places
+    - `fireworks_store` · 13,666 places
+    - `safety_equipment_store` · 13,541 places
+    - `trophy_store` · 9,126 places
+    - `pop_up_store` · 8,034 places
+    - `educational_supply_store` · 7,935 places
+    - `cards_and_stationery_store` · 4,561 places
+    - `farming_equipment_and_supply_store` · taxonomy only, 2,803 places under it
+      - `agricultural_seed_store` · 1,568 places
+      - `farming_equipment_store` · 1,235 places
+    - `customized_merchandise_store` · 2,640 places
+    - `adult_store` · 2,474 places
+    - `religious_and_spiritual_goods_store` · 1,494 places, 1,651 with subcategories
+      - `christian_goods_store` · taxonomy only, 138 places under it
+        - `church_supply_store` · 138 places
+      - `buddhist_goods_store` · 19 places
+    - `duty_free_store` · 1,280 places
+    - `tactical_supply_store` · taxonomy only, 1,049 places under it
+      - `military_surplus_store` · 1,032 places
+      - `army_and_navy_store` · 17 places
+    - `safe_store` · 480 places
+    - `gemstone_and_mineral_store` · 442 places
+  - `fashion_and_apparel_store` · 3,070,935 places
+    - `clothing_store` · 1,050,800 places, 1,845,377 with subcategories
+      - `womens_clothing_store` · 371,314 places
+      - `childrens_clothing_store` · 138,078 places
+      - `mens_clothing_store` · 112,246 places
+      - `bridal_shop` · 63,926 places
+      - `lingerie_store` · 53,510 places
+      - `uniform_store` · 24,518 places
+      - `designer_clothing` · 11,247 places
+      - `t_shirt_store` · 5,797 places, 10,195 with subcategories
+        - `custom_t_shirt_store` · 4,398 places
+      - `maternity_wear` · 2,622 places
+      - `traditional_clothing` · 1,851 places, 1,924 with subcategories
+        - `saree_shop` · 73 places
+      - `formal_wear_store` · 1,882 places
+      - `custom_clothing_store` · 1,312 places
+      - `plus_size_clothing_store` · 814 places
+      - `fur_clothing` · 573 places
+      - `denim_wear_store` · 414 places
+      - `sleepwear` · 2 places
+    - `jewelry_store` · 329,126 places, 342,085 with subcategories
+      - `watch_store` · 8,316 places
+      - `goldsmith` · 3,683 places
+      - `diamond_dealer` · 960 places
+    - `shoe_store` · 277,410 places, 280,497 with subcategories
+      - `orthopedic_shoe_store` · 3,087 places
+    - `eyewear_store` · 206,487 places, 212,282 with subcategories
+      - `sunglasses_store` · 5,795 places
+    - `fashion_accessories_store` · 113,794 places, 125,071 with subcategories
+      - `hat_store` · 7,520 places
+      - `handbag_store` · 3,757 places
+    - `fashion_boutique` · 103,326 places
+    - `luggage_store` · 25,954 places
+    - `baby_gear_and_nursery_store` · 10,115 places
+    - `leather_goods_store` · 9,654 places
+  - `food_and_beverage_store` · 1,920,509 places
+    - `grocery_store` · 1,026,664 places, 1,076,469 with subcategories
+      - `organic_grocery_store` · 26,445 places
+      - `korean_grocery_store` · 9,208 places
+      - `indian_grocery_store` · 6,308 places
+      - `asian_grocery_store` · 2,464 places
+      - `ethical_grocery_store` · 2,419 places
+      - `international_grocery_store` · 2,127 places
+      - `mexican_grocery_store` · 518 places
+      - `kosher_grocery_store` · 117 places
+      - `russian_grocery_store` · 104 places
+      - `japanese_grocery_store` · 95 places
+    - `liquor_store` · 160,030 places
+    - `butcher_shop` · 152,330 places
+    - `specialty_foods_store` · 35,624 places, 130,148 with subcategories
+      - `produce_store` · 86,261 places
+      - `dairy_store` · 3,448 places
+      - `frozen_foods_store` · 2,905 places
+      - `pasta_store` · 1,804 places
+      - `rice_store` · 106 places
+    - `health_food_store` · 87,042 places
+    - `tobacco_shop` · 68,490 places
+    - `vitamin_and_supplement_store` · 53,219 places
+    - `fishmonger` · 37,619 places
+    - `beer_wine_spirits_store` · 27,017 places
+    - `cheese_shop` · 19,270 places
+    - `patisserie_cake_shop` · 3,883 places, 12,968 with subcategories
+      - `custom_cakes_shop` · 9,085 places
+    - `herb_and_spice_store` · 8,381 places
+    - `honey_farm_shop` · 7,804 places
+    - `seafood_market` · 3,175 places
+    - `coffee_and_tea_supplies` · 2,284 places
+    - `olive_oil_store` · 2,016 places
+    - `brewing_supply_store` · 804 places
+    - `imported_food_store` · 681 places
+    - `water_store` · 305 places
+    - `smokehouse` · 121 places
+    - `pick_your_own_farm` · 116 places
+    - `csa_farm` · 18 places
+  - `vehicle_dealer` · 234,497 places, 963,659 with subcategories
+    - `auto_dealer` · 729,162 places
+      - `used_auto_dealer` · 96,483 places
+      - `auto_broker` · 6,499 places
+      - `auto_leasing` · 5,856 places
+    - `motorcycle_dealer` · 129,814 places
+    - `truck_dealer` · 27,329 places
+    - `boat_dealer` · 17,145 places
+    - `recreational_vehicle_dealer` · 15,939 places
+    - `trailer_dealer` · 11,580 places
+    - `commercial_vehicle_dealer` · 6,839 places
+    - `motorsport_vehicle_dealer` · 5,060 places
+    - `golf_cart_dealer` · 3,910 places
+    - `forklift_dealer` · 2,623 places
+    - `scooter_dealer` · 1,458 places
+    - `aircraft_dealer` · 1,120 places
+  - `convenience_store` · 542,979 places
+  - `second_hand_store` · 262,888 places
+    - `antique_store` · 74,099 places
+    - `pawn_shop` · 32,306 places
+    - `flea_market` · 29,566 places
+    - `second_hand_clothing_store` · 24,339 places
+    - `junkyard` · 9,856 places
+  - `shopping_mall` · 202,507 places
+  - `discount_store` · 146,483 places
+  - `warehouse_club_store` · 134,531 places
+  - `department_store` · 93,407 places
+  - `market` · 10,608 places, 72,451 with subcategories
+    - `farmers_market` · 61,843 places
+    - `night_market` · 4,935 places
+    - `health_market` · 2,495 places
+    - `public_market` · 690 places
+    - `street_vendor` · 257 places
+    - `holiday_market` · 26 places
+    - `bazaar` · 11 places
+    - `shopping_passage` · 2 places
+    - `market_stall` · 2 places
+  - `superstore` · 15,171 places
+  - `kiosk` · 12,377 places
+  - `shopping_service` · 297 places
+    - `personal_shopper` · 297 places
+
+</details>
+
+### Food and drink
+
+`taxonomy=food_and_drink` matches 11,273,357 places.
+
+<details>
+<summary>Show the 297 names under food_and_drink</summary>
+
+- `food_and_drink` · 115,730 places, 11,273,357 with subcategories
+  - `restaurant` · 6,047,984 places, 6,047,985 with subcategories
+    - `asian_restaurant` · 80,355 places, 1,279,151 with subcategories
+      - `east_asian_restaurant` · taxonomy only, 776,771 places under it
+        - `japanese_restaurant` · 357,587 places, 472,865 with subcategories
+          - `sushi_restaurant` · 115,278 places
+        - `chinese_restaurant` · 199,499 places, 206,555 with subcategories
+          - `dim_sum_restaurant` · 5,592 places
+          - `indo_chinese_restaurant` · 574 places
+          - `cantonese_restaurant` · 425 places
+          - `sichuan_restaurant` · 255 places
+          - `shanghainese_restaurant` · 111 places
+          - `hunan_restaurant` · 41 places
+          - `beijing_restaurant` · 27 places
+          - `fujian_restaurant` · 11 places
+          - `xinjiang_restaurant` · 11 places
+          - `jiangsu_restaurant` · 4 places
+          - `dongbei_restaurant` · 3 places
+          - `shandong_restaurant` · 2 places
+        - `korean_restaurant` · 86,538 places
+        - `taiwanese_restaurant` · 10,046 places
+        - `mongolian_restaurant` · 767 places
+      - `southeast_asian_restaurant` · 39 places, 245,446 with subcategories
+        - `thai_restaurant` · 113,922 places
+        - `indonesian_restaurant` · 60,054 places, 60,074 with subcategories
+          - `sundanese_restaurant` · 20 places
+        - `vietnamese_restaurant` · 41,633 places
+        - `malaysian_restaurant` · 14,192 places
+        - `filipino_restaurant` · 12,967 places
+        - `cambodian_restaurant` · 986 places
+        - `singaporean_restaurant` · 878 places
+        - `burmese_restaurant` · 719 places
+        - `laotian_restaurant` · 34 places
+        - `nasi_restaurant` · 2 places
+      - `south_asian_restaurant` · 27 places, 125,593 with subcategories
+        - `indian_restaurant` · 114,372 places, 114,958 with subcategories
+          - `south_indian_restaurant` · 384 places
+          - `north_indian_restaurant` · 141 places
+          - `punjabi_restaurant` · 27 places
+          - `hyderabadi_restaurant` · 16 places
+          - `bengali_restaurant` · 8 places
+          - `gujarati_restaurant` · 6 places
+          - `rajasthani_restaurant` · 3 places
+          - `chettinad_restaurant` · 1 places
+        - `pakistani_restaurant` · 3,850 places
+        - `himalayan_restaurant` · 46 places, 3,048 with subcategories
+          - `nepalese_restaurant` · 3,002 places
+        - `bangladeshi_restaurant` · 2,197 places
+        - `sri_lankan_restaurant` · 1,419 places
+        - `tibetan_restaurant` · 94 places
+      - `ramen_restaurant` · 48,014 places
+      - `central_asian_restaurant` · taxonomy only, 2,635 places under it
+        - `afghani_restaurant` · 2,386 places
+        - `uzbek_restaurant` · 249 places
+      - `wok_restaurant` · 337 places
+    - `european_restaurant` · 14,635 places, 954,343 with subcategories
+      - `mediterranean_restaurant` · 30,915 places, 763,905 with subcategories
+        - `italian_restaurant` · 229,699 places, 702,210 with subcategories
+          - `pizza_restaurant` · 472,204 places
+          - `piadina_restaurant` · 307 places
+        - `greek_restaurant` · 30,778 places
+        - `maltese_restaurant` · 2 places
+      - `western_european_restaurant` · taxonomy only, 82,704 places under it
+        - `french_restaurant` · 69,907 places, 72,636 with subcategories
+          - `brasserie` · 2,729 places
+        - `british_restaurant` · 5,328 places
+        - `belgian_restaurant` · 3,653 places
+        - `irish_restaurant` · 602 places
+        - `scottish_restaurant` · 388 places
+        - `dutch_restaurant` · 93 places
+        - `welsh_restaurant` · 4 places
+      - `iberian_restaurant` · 45 places, 41,830 with subcategories
+        - `spanish_restaurant` · 29,035 places, 31,152 with subcategories
+          - `catalan_restaurant` · 1,096 places
+          - `basque_restaurant` · 1,021 places
+        - `portuguese_restaurant` · 10,633 places
+      - `central_european_restaurant` · 7 places, 40,060 with subcategories
+        - `german_restaurant` · 27,789 places
+        - `austrian_restaurant` · 3,849 places
+        - `polish_restaurant` · 3,241 places
+        - `swiss_restaurant` · 2,200 places
+        - `czech_restaurant` · 1,497 places
+        - `hungarian_restaurant` · 1,373 places
+        - `slovakian_restaurant` · 88 places
+        - `schnitzel_restaurant` · 16 places
+      - `eastern_european_restaurant` · 3,859 places, 8,295 with subcategories
+        - `russian_restaurant` · 1,525 places, 1,614 with subcategories
+          - `tatar_restaurant` · 89 places
+        - `ukrainian_restaurant` · 1,063 places
+        - `romanian_restaurant` · 844 places
+        - `bulgarian_restaurant` · 765 places
+        - `serbo_croatian_restaurant` · 104 places
+        - `belarusian_restaurant` · 39 places
+        - `lithuanian_restaurant` · 7 places
+      - `scandinavian_restaurant` · 2,812 places, 2,914 with subcategories
+        - `swedish_restaurant` · 34 places
+        - `danish_restaurant` · 31 places
+        - `finnish_restaurant` · 22 places
+        - `norwegian_restaurant` · 15 places
+    - `meat_restaurant` · 293 places, 494,808 with subcategories
+      - `burger_restaurant` · 177,732 places
+      - `barbecue_restaurant` · 124,421 places
+      - `chicken_restaurant` · 98,537 places
+      - `steakhouse` · 71,394 places
+      - `hot_dog_restaurant` · 14,730 places
+      - `chicken_wings_restaurant` · 7,138 places
+      - `cheesesteak_restaurant` · 556 places
+      - `rotisserie_chicken_restaurant` · 5 places
+      - `wild_game_meats_restaurant` · 1 places
+      - `curry_sausage_restaurant` · 1 places
+    - `latin_american_restaurant` · 19,644 places, 410,789 with subcategories
+      - `mexican_restaurant` · 240,895 places
+      - `south_american_restaurant` · 324 places, 71,468 with subcategories
+        - `brazilian_restaurant` · 46,713 places
+        - `peruvian_restaurant` · 11,004 places
+        - `argentine_restaurant` · 5,187 places
+        - `colombian_restaurant` · 3,883 places
+        - `venezuelan_restaurant` · 1,996 places
+        - `ecuadorian_restaurant` · 1,290 places
+        - `chilean_restaurant` · 484 places
+        - `uruguayan_restaurant` · 230 places
+        - `surinamese_restaurant` · 143 places
+        - `bolivian_restaurant` · 131 places
+        - `paraguayan_restaurant` · 83 places
+      - `taco_restaurant` · 45,459 places
+      - `caribbean_restaurant` · 8,992 places, 18,695 with subcategories
+        - `cuban_restaurant` · 3,438 places
+        - `jamaican_restaurant` · 3,020 places
+        - `puerto_rican_restaurant` · 1,308 places
+        - `dominican_restaurant` · 1,259 places
+        - `haitian_restaurant` · 615 places
+        - `trinidadian_restaurant` · 63 places
+      - `texmex_restaurant` · 9,122 places
+      - `central_american_restaurant` · 17 places, 5,245 with subcategories
+        - `salvadoran_restaurant` · 2,857 places
+        - `honduran_restaurant` · 951 places
+        - `guatemalan_restaurant` · 542 places
+        - `nicaraguan_restaurant` · 361 places
+        - `panamanian_restaurant` · 302 places
+        - `costa_rican_restaurant` · 205 places
+        - `belizean_restaurant` · 10 places
+      - `empanada_restaurant` · 261 places
+    - `seafood_restaurant` · 163,301 places, 184,254 with subcategories
+      - `fish_and_chips_restaurant` · 20,662 places
+      - `fish_restaurant` · 291 places
+    - `middle_eastern_restaurant` · 18,824 places, 111,034 with subcategories
+      - `turkish_restaurant` · 40,644 places, 72,666 with subcategories
+        - `doner_kebab_restaurant` · 32,022 places
+      - `lebanese_restaurant` · 7,990 places
+      - `arabian_restaurant` · 3,528 places
+      - `persian_restaurant` · 2,877 places
+      - `georgian_restaurant` · 1,558 places
+      - `syrian_restaurant` · 1,493 places
+      - `falafel_restaurant` · 1,036 places
+      - `armenian_restaurant` · 473 places
+      - `israeli_restaurant` · 309 places
+      - `azerbaijani_restaurant` · 107 places
+      - `kurdish_restaurant` · 105 places
+      - `kofta_restaurant` · 30 places
+      - `turkmen_restaurant` · 25 places
+      - `palestinian_restaurant` · 8 places
+      - `yemenite_restaurant` · 5 places
+    - `bar_and_grill_restaurant` · 100,567 places
+    - `breakfast_and_brunch_restaurant` · 81,005 places, 96,651 with subcategories
+      - `pancake_house` · 15,367 places
+      - `waffle_restaurant` · 279 places
+    - `north_american_restaurant` · taxonomy only, 86,825 places under it
+      - `american_restaurant` · 74,243 places, 85,455 with subcategories
+        - `southern_american_restaurant` · 5,736 places
+        - `cajun_and_creole_restaurant` · 5,476 places
+      - `canadian_restaurant` · 1,330 places, 1,370 with subcategories
+        - `poutinerie_restaurant` · 40 places
+    - `special_diet_restaurant` · taxonomy only, 60,861 places under it
+      - `vegetarian_restaurant` · 30,220 places
+      - `health_food_restaurant` · 11,121 places
+      - `halal_restaurant` · 10,365 places
+      - `vegan_restaurant` · 4,495 places
+      - `kosher_restaurant` · 1,587 places
+      - `gluten_free_restaurant` · 1,397 places
+      - `live_and_raw_food_restaurant` · 889 places
+      - `molecular_gastronomy_restaurant` · 370 places
+      - `acai_bowls` · 347 places
+      - `jewish_restaurant` · 70 places
+    - `buffet_restaurant` · 38,732 places
+    - `theme_restaurant` · 23,957 places
+    - `international_fusion_restaurant` · 632 places, 18,666 with subcategories
+      - `asian_fusion_restaurant` · 15,200 places
+      - `pan_asian_restaurant` · 2,834 places
+    - `african_restaurant` · 8,803 places, 16,376 with subcategories
+      - `north_african_restaurant` · 13 places, 4,655 with subcategories
+        - `moroccan_restaurant` · 3,444 places
+        - `egyptian_restaurant` · 1,144 places
+        - `algerian_restaurant` · 54 places
+      - `east_african_restaurant` · 83 places, 1,936 with subcategories
+        - `ethiopian_restaurant` · 1,798 places
+        - `eritrean_restaurant` · 55 places
+      - `west_african_restaurant` · 220 places, 636 with subcategories
+        - `nigerian_restaurant` · 320 places
+        - `senegalese_restaurant` · 96 places
+      - `southern_african_restaurant` · taxonomy only, 346 places under it
+        - `south_african_restaurant` · 346 places
+    - `soup_restaurant` · 14,977 places
+    - `salad_bar` · 13,662 places
+    - `comfort_food_restaurant` · 12,726 places
+    - `pacific_rim_restaurant` · 5 places, 10,710 with subcategories
+      - `polynesian_restaurant` · 181 places, 8,302 with subcategories
+        - `hawaiian_restaurant` · 3,281 places, 8,121 with subcategories
+          - `poke_restaurant` · 4,840 places
+      - `australian_restaurant` · 2,401 places
+      - `new_zealand_restaurant` · 1 places
+      - `micronesian_restaurant` · taxonomy only, 1 places under it
+        - `guamanian_restaurant` · 1 places
+    - `cafeteria` · 7,385 places
+    - `soul_food` · 3,890 places
+    - `dumpling_restaurant` · 1,102 places
+    - `haute_cuisine_restaurant` · 146 places
+    - `pop_up_restaurant` · 99 places
+    - `diy_foods_restaurant` · 54 places
+    - `supper_club` · 6 places
+    - `wrap_restaurant` · 3 places
+  - `casual_eatery` · 1,499,027 places, 2,880,529 with subcategories
+    - `cafe` · 798,536 places
+      - `internet_cafe` · 26,132 places
+      - `hong_kong_style_cafe` · 1,279 places
+      - `animal_cafe` · 193 places, 399 with subcategories
+        - `dog_cafe` · 158 places
+        - `cat_cafe` · 48 places
+    - `bakery` · 552,445 places, 553,310 with subcategories
+      - `pretzel_shop` · 796 places
+      - `macaron_shop` · 57 places
+      - `flatbread_shop` · 12 places
+    - `fast_food_restaurant` · 486,288 places
+    - `dessert_shop` · 138,601 places, 433,416 with subcategories
+      - `ice_cream_shop` · 209,544 places
+      - `cupcake_shop` · 30,423 places
+      - `donut_shop` · 25,416 places
+      - `gelato_shop` · 11,977 places
+      - `frozen_yogurt_shop` · 11,041 places
+      - `shaved_ice_shop` · 5,339 places
+      - `pie_shop` · 1,075 places
+    - `diner` · 109,588 places
+    - `candy_store` · 71,559 places, 108,192 with subcategories
+      - `chocolatier` · 36,117 places
+      - `japanese_confectionery_shop` · 339 places
+      - `indian_sweets_shop` · 177 places
+    - `sandwich_shop` · 101,978 places
+    - `food_truck_stand` · 93,972 places
+    - `delicatessen` · 86,123 places
+    - `tapas_bar` · 47,840 places
+    - `gastropub` · 34,876 places
+    - `bagel_shop` · 11,286 places
+    - `bistro` · 8,738 places
+    - `fondue_restaurant` · 2,732 places
+    - `food_court` · 2,706 places
+    - `popcorn_shop` · 565 places
+    - `friterie` · 328 places
+    - `canteen` · 45 places
+    - `sugar_shack` · 10 places
+  - `alcoholic_beverage_venue` · 17,173 places, 1,320,398 with subcategories
+    - `bar` · 1,076,852 places
+      - `pub` · 157,550 places, 166,302 with subcategories
+        - `irish_pub` · 8,752 places
+      - `cocktail_bar` · 57,978 places
+      - `wine_bar` · 41,519 places
+      - `sports_bar` · 32,316 places
+      - `beer_bar` · 29,171 places
+      - `hookah_bar` · 19,872 places
+      - `sake_bar` · 13,902 places
+      - `dive_bar` · 7,993 places
+      - `gay_bar` · 4,632 places
+      - `bar_tabac` · 4,230 places
+      - `hotel_bar` · 3,259 places
+      - `speakeasy` · 2,465 places
+      - `whiskey_bar` · 1,875 places
+      - `tiki_bar` · 981 places
+      - `cigar_bar` · 848 places
+      - `piano_bar` · 457 places
+      - `beach_bar` · 417 places
+      - `champagne_bar` · 250 places
+      - `drive_thru_bar` · 64 places
+      - `vermouth_bar` · 1 places
+    - `winery` · 98,808 places
+      - `wine_tasting_room` · 221 places
+    - `lounge` · 61,570 places
+      - `airport_lounge` · 4,406 places
+    - `brewery` · 55,176 places
+    - `beer_garden` · 17,026 places
+    - `distillery` · 10,819 places
+    - `cidery` · 147 places
+  - `non_alcoholic_beverage_venue` · 110,086 places, 908,715 with subcategories
+    - `coffee_shop` · 727,579 places
+      - `coffee_roastery` · 2,743 places
+    - `smoothie_juice_bar` · 71,050 places
+    - `tea_room` · 65,508 places
+    - `bubble_tea_shop` · 44,452 places
+    - `kombucha_bar` · 39 places
+    - `milk_bar` · 8 places
+
+</details>
+
+### Health care
+
+`taxonomy=health_care` matches 6,058,626 places.
+
+<details>
+<summary>Show the 182 names under health_care</summary>
+
+- `health_care` · 598,180 places, 6,058,626 with subcategories
+  - `outpatient_care_facility` · 222,211 places, 4,461,311 with subcategories
+    - `dental_clinic` · 866,210 places
+      - `general_dentistry` · 127,409 places
+      - `orthodontics` · 42,526 places
+      - `cosmetic_dentistry` · 31,525 places
+      - `pediatric_dentistry` · 18,529 places
+      - `endodontics` · 7,291 places
+      - `periodontics` · 5,812 places
+      - `prosthodontics` · 3,378 places
+      - `dental_hygiene` · 810 places
+    - `diagnostics_imaging_or_lab_service` · 724,761 places
+      - `doctors_office` · 586,784 places
+      - `laboratory_testing` · 88,433 places, 88,684 with subcategories
+        - `paternity_testing` · 251 places
+      - `diagnostic_imaging` · 27,722 places, 27,833 with subcategories
+        - `ultrasound_imaging` · 111 places
+      - `radiology` · 15,973 places
+      - `pathology` · 5,348 places
+    - `behavioral_or_mental_health_clinic` · 630,320 places
+      - `psychiatry_or_psychology_service` · taxonomy only, 371,278 places under it
+        - `psychology` · 194,376 places, 194,687 with subcategories
+          - `sports_psychology` · 311 places
+        - `psychotherapy` · 118,139 places, 139,657 with subcategories
+          - `hypnotherapy` · 21,518 places
+        - `psychiatry` · 28,931 places, 33,280 with subcategories
+          - `child_psychiatry` · 4,301 places
+          - `geriatric_psychiatry` · 48 places
+        - `psychoanalysis` · 3,654 places
+      - `counseling` · 195,243 places, 217,135 with subcategories
+        - `family_counseling` · 10,204 places
+        - `marriage_or_relationship_counseling` · 8,929 places
+        - `sex_therapy` · 2,759 places
+      - `behavioral_or_crisis_service` · taxonomy only, 1,459 places under it
+        - `crisis_intervention_service` · 992 places
+        - `behavior_analysis` · 439 places
+        - `stress_management_service` · 26 places
+        - `suicide_prevention_service` · 2 places
+    - `specialized_health_care` · 611,606 places
+      - `musculoskeletal_medicine` · taxonomy only, 107,376 places under it
+        - `podiatry` · 62,653 places
+        - `orthopedics` · 44,723 places
+      - `nursing` · 95,833 places
+      - `internal_medicine` · 48,220 places, 84,300 with subcategories
+        - `oncology` · 15,054 places, 18,930 with subcategories
+          - `hematology` · 3,876 places
+        - `allergy_and_immunology` · 7,484 places
+        - `rheumatology` · 6,513 places
+        - `infectious_disease` · 3,153 places
+      - `osteopathic_medicine` · 60,670 places
+      - `medical_skin_care` · taxonomy only, 54,246 places under it
+        - `dermatology` · 52,522 places, 52,555 with subcategories
+          - `immunodermatology` · 33 places
+        - `tattoo_removal` · 934 places
+        - `body_contouring` · 461 places
+        - `aesthetic_medicine` · 296 places
+      - `ear_nose_and_throat` · 19,555 places, 45,091 with subcategories
+        - `audiology` · 17,537 places
+        - `otolaryngology` · 7,724 places, 7,999 with subcategories
+          - `otology` · 263 places
+          - `neurotology` · 12 places
+      - `cardiovascular_and_vascular_medicine` · taxonomy only, 37,426 places under it
+        - `cardiology` · 37,064 places
+        - `vascular_medicine` · 321 places
+        - `phlebology` · 41 places
+      - `neurology` · 22,527 places, 24,850 with subcategories
+        - `neuropathology` · 2,323 places
+      - `gastroenterology` · 18,771 places, 21,109 with subcategories
+        - `proctology` · 2,159 places
+        - `hepatology` · 120 places
+        - `endoscopy` · 59 places
+      - `urology` · 20,972 places
+      - `pain_management` · 7,863 places, 13,600 with subcategories
+        - `anesthesiology` · 5,737 places
+      - `pulmonology` · 7,765 places, 10,271 with subcategories
+        - `sleep_medicine` · 2,506 places
+      - `endocrinology` · 8,969 places
+      - `sports_medicine` · 7,328 places
+      - `nephrology` · 5,846 places
+      - `preventive_medicine` · 84 places, 5,594 with subcategories
+        - `occupational_medicine` · 5,285 places
+        - `hyperbaric_medicine` · 186 places
+        - `toxicology` · 34 places
+        - `environmental_medicine` · 5 places
+      - `geriatric_medicine` · 1,180 places
+      - `genetics` · 102 places, 1,028 with subcategories
+        - `gerontology` · 926 places
+    - `complementary_and_alternative_medicine` · 460,397 places
+      - `naturopathic_medicine` · 175,072 places
+      - `chiropractic` · 120,692 places
+      - `acupuncture` · 53,027 places
+      - `reflexology` · 14,409 places
+      - `reiki` · 8,498 places
+      - `aromatherapy` · 6,052 places
+      - `homeopathy` · 4,878 places
+      - `ayurveda` · 515 places
+      - `traditional_chinese_medicine` · 164 places, 210 with subcategories
+        - `tui_na` · 46 places
+    - `physical_medicine_and_rehabilitation` · 409,589 places
+      - `physical_therapy` · 317,501 places
+      - `speech_therapy` · 44,244 places
+      - `occupational_therapy` · 20,937 places
+      - `rehabilitation_center` · 9,389 places, 15,771 with subcategories
+        - `addiction_rehabilitation_center` · 6,382 places
+      - `prosthetics` · 6,952 places
+      - `psychomotor_therapy` · 2,972 places
+      - `orthotics` · 1,200 places
+      - `animal_assisted_therapy` · 12 places
+    - `primary_care_or_general_clinic` · 193,554 places
+      - `family_practice` · 128,168 places
+      - `public_health_clinic` · 54,283 places
+      - `community_health_center` · 2,346 places
+      - `storefront_clinic` · 88 places
+      - `concierge_medicine` · 81 places
+      - `mobile_clinic` · 3 places
+    - `vision_or_eye_care_clinic` · 142,045 places
+      - `optometry` · 81,341 places
+      - `ophthalmology` · 21,511 places, 23,620 with subcategories
+        - `refractive_surgery_or_lasik` · 1,886 places
+        - `retina_services` · 223 places
+    - `reproductive_perinatal_and_womens_care` · 130,538 places
+      - `obstetrics_and_gynecology` · 77,165 places
+      - `midwifery` · 18,811 places
+      - `prenatal_and_perinatal_care` · 9,926 places
+      - `maternity_center` · 9,078 places
+      - `doula_service` · 1,260 places
+      - `lactation_service` · 366 places
+    - `pediatric_clinic` · 70,080 places
+      - `pediatric_cardiology` · 1,723 places
+      - `pediatric_pulmonology` · 544 places
+      - `pediatric_gastroenterology` · 455 places
+      - `pediatric_endocrinology` · 437 places
+      - `pediatric_neurology` · 424 places
+      - `pediatric_oncology` · 335 places
+      - `pediatric_nephrology` · 138 places
+      - `pediatric_anesthesiology` · 122 places
+      - `pediatric_radiology` · 79 places
+      - `pediatric_infectious_disease` · 23 places
+  - `hospital` · 552,474 places, 555,355 with subcategories
+    - `specialty_hospital` · 2,493 places
+      - `childrens_hospital` · 1,270 places
+      - `psychiatric_hospital` · 814 places
+      - `veterans_hospital` · 65 places
+    - `general_hospital` · 388 places
+  - `medical_service` · 213,744 places
+    - `home_health_care` · 98,091 places
+    - `medical_service_organization` · 66,223 places
+    - `hospice` · 11,508 places
+    - `medical_cannabis` · taxonomy only, 10,760 places under it
+      - `cannabis_clinic` · 10,583 places
+      - `medical_cannabis_referral` · 161 places
+      - `cannabis_collective` · 16 places
+    - `health_insurance_office` · 9,894 places
+    - `blood_and_plasma_donation_center` · 8,756 places
+    - `medical_transportation` · 2,957 places
+    - `medical_billing` · 2,829 places
+    - `ems_training` · 1,366 places
+    - `sperm_clinic` · 56 places
+  - `specialized_medical_facility` · 49,761 places, 174,221 with subcategories
+    - `surgery` · 124,460 places
+      - `plastic_and_reconstructive_surgery` · 39,386 places, 42,391 with subcategories
+        - `cosmetic_surgery` · 3,005 places
+      - `orthopedic_surgery` · 15,606 places, 16,228 with subcategories
+        - `pediatric_orthopedic_surgery` · 467 places
+        - `spine_surgery` · 155 places
+      - `oral_and_maxillofacial_surgery` · 15,061 places
+      - `surgery_center` · 10,640 places
+      - `cardiothoracic_surgery` · 2,352 places
+      - `pediatric_surgery` · 378 places
+    - `abuse_and_addiction_treatment_center` · 19,371 places, 25,031 with subcategories
+      - `alcohol_and_drug_treatment_center` · 5,660 places
+    - `dialysis_clinic` · 13,520 places
+    - `fertility_clinic` · 6,944 places
+    - `cancer_treatment_center` · 2,129 places
+    - `abortion_clinic` · 498 places
+    - `eating_disorder_treatment_center` · 292 places
+    - `organ_and_tissue_donor_service` · 47 places
+  - `emergency_or_urgent_care_facility` · 32,265 places, 55,815 with subcategories
+    - `ambulance_or_ems_service` · 31,268 places
+    - `emergency_department` · 15,146 places
+    - `urgent_care_clinic` · 6,307 places
+    - `walk_in_clinic` · 2,097 places
+
+</details>
+
+### Lifestyle services
+
+`taxonomy=lifestyle_services` matches 5,633,614 places.
+
+<details>
+<summary>Show the 96 names under lifestyle_services</summary>
+
+- `lifestyle_services` · taxonomy only, 5,633,614 places under it
+  - `personal_or_beauty_service` · 3,669,696 places
+    - `beauty_salon` · 1,514,670 places
+    - `hair_salon` · 794,062 places, 809,918 with subcategories
+      - `hair_stylist` · 13,393 places
+      - `kids_hair_salon` · 2,068 places
+      - `blow_dry_blow_out_service` · 395 places
+    - `barber` · 432,464 places, 432,726 with subcategories
+      - `mens_grooming_salon` · 262 places
+    - `nail_salon` · 275,064 places
+    - `body_modification` · taxonomy only, 227,003 places under it
+      - `tattoo_and_piercing` · 199,644 places, 226,998 with subcategories
+        - `tattoo` · 24,662 places
+        - `piercing` · 2,692 places
+      - `body_art` · 5 places
+    - `skin_care_and_makeup` · 92,943 places, 153,828 with subcategories
+      - `makeup_artist` · 40,828 places
+      - `esthetician` · 13,499 places
+      - `permanent_makeup` · 6,558 places
+    - `hair_removal` · 14,844 places, 56,538 with subcategories
+      - `laser_hair_removal` · 21,944 places
+      - `waxing` · 15,752 places
+      - `threading_service` · 2,970 places
+      - `sugaring` · 1,028 places
+    - `life_coach` · 54,594 places
+    - `tanning_salon` · 39,667 places, 40,689 with subcategories
+      - `spray_tanning` · 870 places
+      - `tanning_bed` · 152 places
+    - `shoe_repair` · 23,144 places
+    - `hair_replacement` · 7,602 places, 16,571 with subcategories
+      - `hair_extensions` · 8,021 places
+      - `hair_loss_center` · 948 places
+    - `foot_care` · 13,222 places
+    - `eyelash_service` · 7,041 places
+    - `image_consultant` · 4,714 places
+    - `teeth_whitening` · 3,317 places
+    - `eyebrow_service` · 779 places
+    - `matchmaker` · 395 places
+    - `shoe_shining_service` · 174 places
+    - `acne_treatment` · 79 places
+  - `wellness_service` · 1,237,674 places
+    - `spa` · 704,796 places, 804,750 with subcategories
+      - `medical_spa` · 49,453 places
+      - `day_spa` · 28,980 places
+      - `health_spa` · 21,464 places
+      - `float_spa` · 57 places
+    - `massage_therapy` · 241,300 places
+    - `nutrition_service` · 92,879 places
+    - `weight_loss_center` · 25,525 places
+    - `health_coaching` · 21,463 places
+    - `meditation_center` · 13,733 places
+    - `public_bath_house` · 1,074 places, 5,622 with subcategories
+      - `onsen` · 4,548 places
+    - `sauna` · 2,468 places
+    - `health_and_wellness_club` · 920 places
+    - `iv_hydration` · 329 places
+    - `cryotherapy` · 245 places
+    - `colonic_hydrotherapy` · 74 places
+    - `halotherapy` · 35 places
+    - `hydrotherapy` · 23 places
+    - `oxygen_bar` · 15 places
+    - `snuggle_service` · 4 places
+  - `animal_or_pet_service` · 644,056 places
+    - `veterinary_care` · 2,326 places, 228,878 with subcategories
+      - `veterinarian` · 221,653 places
+      - `animal_hospital` · 2,958 places
+      - `pet_hospice` · 1,125 places
+      - `emergency_pet_hospital` · 721 places
+      - `holistic_animal_care` · 79 places
+      - `animal_physical_therapy` · 16 places
+    - `pet_care_service` · 1,780 places, 209,016 with subcategories
+      - `pet_groomer` · 118,590 places
+      - `pet_training` · 2,283 places, 40,402 with subcategories
+        - `dog_trainer` · 38,119 places
+      - `pet_boarding` · 20,572 places
+      - `pet_sitting` · 15,819 places
+      - `dog_walker` · 11,577 places
+      - `aquarium_service` · 159 places
+      - `pet_transportation` · 62 places
+      - `pet_waste_removal` · 55 places
+    - `pet_breeder` · 44,489 places
+    - `animal_adoption_or_rescue` · taxonomy only, 38,161 places under it
+      - `animal_shelter` · 29,748 places
+      - `animal_rescue_service` · 6,525 places
+      - `pet_adoption` · 1,888 places
+    - `equine_service` · taxonomy only, 28,012 places under it
+      - `horse_boarding` · 19,491 places
+      - `horse_trainer` · 8,368 places
+      - `farrier_service` · 153 places
+    - `pet_cemetery_and_crematorium_service` · 500 places
+    - `pet_photography` · 73 places
+    - `pet_insurance` · 22 places
+  - `food_service` · 82,188 places
+    - `food_delivery_service` · 62,715 places, 74,145 with subcategories
+      - `pizza_delivery_service` · 11,430 places
+    - `food_consultant` · 3,278 places
+
+</details>
+
+### Travel and transportation
+
+`taxonomy=travel_and_transportation` matches 4,677,788 places.
+
+<details>
+<summary>Show the 126 names under travel_and_transportation</summary>
+
+- `travel_and_transportation` · 254,599 places, 4,677,788 with subcategories
+  - `vehicle_service` · 136,909 places, 2,274,581 with subcategories
+    - `automotive_service` · 2,137,672 places
+      - `automotive_repair` · 1,096,032 places, 1,262,603 with subcategories
+        - `tire_dealer_and_repair` · 130,218 places
+        - `auto_electrical_repair` · 11,501 places
+        - `engine_repair_service` · 8,054 places
+        - `brake_service_and_repair` · 7,172 places
+        - `transmission_repair` · 4,561 places
+        - `wheel_and_rim_repair` · 3,449 places
+        - `trailer_repair` · 1,026 places
+        - `exhaust_and_muffler_repair` · 412 places
+        - `hybrid_car_repair` · 103 places
+        - `motorsport_vehicle_repair` · 52 places
+        - `diy_auto_shop` · 23 places
+      - `auto_detailing` · 149,955 places
+      - `car_wash` · 148,840 places
+      - `auto_body_shop` · 107,023 places
+      - `auto_glass_service` · 35,964 places, 58,144 with subcategories
+        - `car_window_tinting` · 17,987 places
+        - `windshield_installation_and_repair` · 4,193 places
+      - `tire_shop` · 45,923 places
+      - `towing_service` · 44,125 places
+      - `auto_customization` · 31,259 places
+      - `truck_repair` · 25,434 places
+      - `oil_change_station` · 19,267 places
+      - `auto_restoration_service` · 16,148 places
+      - `automotive_consultant` · 10,665 places
+      - `car_inspection` · 9,805 places
+      - `emissions_inspection` · 7,151 places
+      - `automobile_registration_service` · 3,946 places
+      - `auto_upholstery` · 3,717 places
+      - `emergency_roadside_service` · 2,515 places
+      - `auto_security` · 1,133 places
+      - `car_buyer` · 744 places
+      - `automotive_wheel_polishing_service` · 689 places
+      - `car_stereo_installation` · 633 places
+      - `vehicle_wrap` · 597 places
+    - `motorcycle_service` · taxonomy only, 107,442 places under it
+      - `motorcycle_repair` · 107,442 places
+    - `boat_service` · 17,119 places
+    - `recreation_vehicle_service` · taxonomy only, 6,134 places under it
+      - `recreation_vehicle_repair` · 6,134 places
+    - `roadside_assistance` · 1,398 places, 3,108 with subcategories
+      - `mobile_dent_repair` · 1,710 places
+    - `aircraft_service` · 3,001 places
+  - `travel_service` · 763,050 places
+    - `tour_operator` · 146,872 places, 189,561 with subcategories
+      - `sightseeing_tour_agency` · 20,497 places
+      - `boat_tour` · 13,277 places
+      - `bus_tour` · 4,515 places
+      - `food_tour` · 1,227 places
+      - `hot_air_balloons_tour` · 1,189 places
+      - `historical_tour` · 1,052 places
+      - `wine_tour` · 189 places
+      - `architectural_tour` · 161 places
+      - `walking_tour` · 145 places
+      - `whale_watching_tour` · 121 places
+      - `aerial_tour` · 117 places
+      - `bike_tour` · 102 places
+      - `beer_tour` · 43 places
+      - `art_tour` · 36 places
+      - `cannabis_tour` · 11 places
+      - `scooter_tour` · 7 places
+    - `travel_agent` · 81,423 places
+    - `passport_and_visa_service` · 19,041 places, 19,202 with subcategories
+      - `visa_agent` · 161 places
+    - `luggage_storage` · 16,625 places
+    - `vacation_rental_agent` · 11,558 places
+    - `visitor_center` · 7,164 places
+    - `agritourism` · 6,744 places
+  - `fueling_station` · 48,271 places, 757,939 with subcategories
+    - `gas_station` · 636,901 places
+      - `truck_gas_station` · 6,230 places
+      - `fuel_dock` · 24 places
+    - `ev_charging_station` · 72,767 places
+  - `ground_transport_facility_or_service` · 895 places, 347,802 with subcategories
+    - `taxi_or_ride_share_service` · 124,084 places
+      - `taxi_service` · 100,396 places, 102,469 with subcategories
+        - `taxi_stand` · 2,073 places
+      - `limo_service` · 16,663 places
+      - `car_sharing` · 4,006 places
+      - `ride_share_service` · 607 places
+      - `town_car_service` · 336 places
+      - `pedicab_service` · 3 places
+    - `public_transit_facility_or_service` · 111,196 places
+      - `bus_station` · 73,526 places
+      - `metro_station` · 2,730 places
+      - `light_rail_and_subway_station` · 1,410 places
+      - `cable_car_service` · 1,164 places
+      - `bus_ticket_agency` · 513 places
+      - `coach_bus` · 447 places
+    - `rail_facility_or_service` · 2,587 places, 110,497 with subcategories
+      - `train_station` · 107,910 places
+      - `train` · 1,382 places
+      - `railway_ticket_agent` · 73 places
+    - `road_structures_and_service` · 106 places, 1,977 with subcategories
+      - `rest_stop` · 758 places
+      - `truck_stop` · 741 places
+      - `toll_station` · 372 places
+    - `bikes_and_bike_service` · taxonomy only, 48 places under it
+      - `bike_sharing_location` · 48 places
+  - `parking` · 160,849 places, 182,687 with subcategories
+    - `parking_lot` · 12,598 places
+    - `parking_garage` · 9,023 places
+    - `bike_parking` · 1,867 places
+    - `motorcycle_parking` · 752 places
+    - `park_and_ride` · 217 places
+  - `air_transport_facility_or_service` · 23,190 places, 95,810 with subcategories
+    - `airport` · 72,620 places
+      - `airport_terminal` · 7,078 places
+      - `heliport` · 2,068 places
+      - `seaplane_base` · 368 places
+      - `balloon_port` · 118 places
+      - `glider_port` · 8 places
+      - `ultralight_airport` · 1 places
+    - `airline` · 13,975 places
+    - `airport_shuttle` · 6,526 places
+    - `aircraft_parts_and_supplies` · 1,574 places, 2,117 with subcategories
+      - `avionics_shop` · 543 places
+    - `airline_ticket_agency` · 314 places
+    - `private_jet_charter` · 258 places
+  - `water_transport_facility_or_service` · taxonomy only, 1,320 places under it
+    - `ferry_service` · 1,318 places
+    - `water_taxi_service` · 2 places
+  - `transport_interchange` · 59 places
+
+</details>
+
+### Education
+
+`taxonomy=education` matches 3,904,322 places.
+
+<details>
+<summary>Show the 77 names under education</summary>
+
+- `education` · 493,103 places, 3,904,322 with subcategories
+  - `place_of_learning` · 875,009 places, 2,842,575 with subcategories
+    - `school` · 708,123 places, 1,858,031 with subcategories
+      - `elementary_school` · 443,804 places
+      - `preschool` · 296,927 places
+      - `high_school` · 179,498 places
+      - `middle_school` · 71,244 places
+      - `private_school` · 70,441 places
+      - `public_school` · 57,701 places
+      - `religious_school` · 28,271 places
+      - `montessori_school` · 1,101 places
+      - `charter_school` · 548 places
+      - `kindergarten` · 356 places
+      - `waldorf_school` · 17 places
+    - `specialty_school` · 561,466 places
+      - `driving_school` · 108,524 places
+      - `language_school` · 94,998 places
+      - `vocational_and_technical_school` · 81,746 places
+      - `music_school` · 80,172 places
+      - `art_school` · 38,706 places
+      - `computer_coaching` · 33,048 places
+      - `cosmetology_school` · 13,198 places
+      - `medical_school` · 10,798 places
+      - `flight_school` · 10,500 places
+      - `cooking_school` · 10,440 places
+      - `nursing_school` · 6,983 places
+      - `first_aid_class` · 3,669 places
+      - `massage_school` · 2,306 places
+      - `traffic_school` · 1,759 places
+      - `firearm_training` · 1,199 places
+      - `sports_school` · 1,106 places
+      - `bartending_school` · 1,027 places
+      - `cpr_class` · 998 places
+      - `food_safety_training` · 733 places
+      - `childbirth_education` · 695 places
+      - `drama_school` · 646 places
+      - `photography_class` · 305 places
+      - `speech_training` · 178 places
+      - `parenting_class` · 167 places
+      - `cheerleading` · 105 places
+      - `dui_school` · 48 places
+      - `circus_school` · 38 places
+    - `college_university` · 414,169 places
+      - `business_school` · 1,023 places
+      - `medical_sciences_school` · 297 places, 644 with subcategories
+        - `dentistry_school` · 315 places
+        - `pharmacy_school` · 31 places
+        - `veterinary_school` · 1 places
+      - `engineering_school` · 516 places
+      - `law_school` · 412 places
+      - `architecture_school` · 83 places
+      - `science_school` · 67 places
+    - `adult_education_center` · 8,807 places
+    - `academy` · 63 places
+      - `civil_examinations_academy` · 63 places
+    - `class_venue` · 39 places
+      - `tasting_class` · 8 places, 39 with subcategories
+        - `wine_tasting_class` · 21 places
+        - `cheese_tasting_class` · 10 places
+  - `educational_service` · 108,343 places, 223,342 with subcategories
+    - `tutoring_service` · 114,999 places
+      - `private_tutor` · 5,516 places
+    - `test_preparation` · 18,159 places
+    - `after_school_program` · 2,173 places
+    - `archaeological_service` · 1,490 places
+    - `college_counseling` · 269 places
+  - `library` · 177,757 places
+  - `educational_facility` · 23,454 places, 116,143 with subcategories
+    - `campus_building` · 92,689 places
+      - `student_union` · 3,590 places
+    - `educational_camp` · 8,047 places
+  - `research_institute` · 49,242 places
+    - `medical_research_institute` · 20,541 places
+    - `educational_research_institute` · 19,989 places
+  - `education_office` · 289 places, 2,160 with subcategories
+    - `school_district_office` · 1,871 places
+    - `board_of_education_office` · 280 places
+
+</details>
+
+### Cultural and historic
+
+`taxonomy=cultural_and_historic` matches 3,337,477 places.
+
+<details>
+<summary>Show the 45 names under cultural_and_historic</summary>
+
+- `cultural_and_historic` · taxonomy only, 3,337,477 places under it
+  - `place_of_worship` · 7,751 places, 1,688,701 with subcategories
+    - `christian_place_of_worship` · 1,290,050 places
+      - `protestant_place_of_worship` · 46,642 places, 221,353 with subcategories
+        - `baptist_place_of_worship` · 105,927 places
+        - `pentecostal_place_of_worship` · 42,634 places
+        - `anglican_or_episcopal_place_of_worship` · 24,608 places
+        - `methodist_place_of_worship` · 1,038 places
+        - `lutheran_place_of_worship` · 504 places
+      - `roman_catholic_place_of_worship` · 141,324 places
+      - `restorationist_place_of_worship` · taxonomy only, 2,288 places under it
+        - `jehovahs_witness_place_of_worship` · 2,288 places
+      - `eastern_orthodox_place_of_worship` · 105 places, 130 with subcategories
+        - `greek_orthodox_place_of_worship` · 16 places
+        - `russian_orthodox_place_of_worship` · 9 places
+      - `oriental_orthodox_place_of_worship` · taxonomy only, 9 places under it
+        - `armenian_apostolic_place_of_worship` · 9 places
+    - `hindu_place_of_worship` · 135,458 places
+    - `muslim_place_of_worship` · 128,353 places
+    - `buddhist_place_of_worship` · 118,548 places
+    - `jewish_place_of_worship` · 8,541 places
+    - `sikh_place_of_worship` · 5,597 places
+  - `historic_site` · 1,081,894 places, 1,103,725 with subcategories
+    - `castle` · 15,554 places
+    - `palace` · 5,543 places
+    - `lighthouse` · 4,021 places
+    - `historic_mission` · 2,268 places
+    - `fort` · 2,256 places
+    - `ruin` · 29 places
+    - `historic_tower` · 8 places
+  - `religious_organization` · 428,588 places
+    - `monastery` · 207 places
+    - `seminary` · 102 places
+    - `convent` · 31 places
+  - `cultural_center` · 62,374 places
+  - `memorial_site` · 286 places, 53,417 with subcategories
+    - `monument` · 50,219 places
+    - `cemetery` · 2,912 places
+    - `memorial_park` · 113 places
+  - `religious_landmark` · 669 places
+    - `shrine` · 331 places, 338 with subcategories
+      - `shinto_shrine` · 7 places
+    - `pilgrimage_site` · 331 places
+  - `religious_retreat_or_center` · 3 places
+    - `hindu_ashram` · 3 places
+
+</details>
+
+### Sports and recreation
+
+`taxonomy=sports_and_recreation` matches 3,320,042 places.
+
+<details>
+<summary>Show the 194 names under sports_and_recreation</summary>
+
+- `sports_and_recreation` · 234,794 places, 3,320,042 with subcategories
+  - `sport_or_fitness_facility` · 702,166 places, 1,790,689 with subcategories
+    - `gym` · 598,745 places
+      - `cycle_studio` · 261 places
+    - `fitness_studio` · 184,905 places
+      - `yoga_studio` · 110,611 places
+      - `pilates_studio` · 63,568 places
+      - `boot_camp` · 9,043 places
+      - `tai_chi_studio` · 1,174 places
+      - `barre_class` · 429 places
+      - `aerial_fitness_center` · 41 places
+      - `qi_gong_studio` · 37 places
+    - `dance_studio` · 139,496 places
+    - `fitness_trainer` · 100,837 places
+    - `swimming_pool` · 87,328 places
+      - `swimming_instructor` · 12,597 places
+    - `sport_field` · 72,732 places
+      - `soccer_field` · 46,601 places
+      - `baseball_field` · 18,394 places
+      - `disc_golf_course` · 3,558 places
+      - `hockey_field` · 1,243 places, 1,248 with subcategories
+        - `field_hockey_pitch` · 5 places
+      - `rugby_pitch` · 1,247 places
+      - `futsal_field` · 860 places
+      - `american_football_field` · 269 places
+      - `airsoft_field` · 77 places
+      - `softball_field` · 54 places
+    - `horse_riding` · 10,968 places, 51,832 with subcategories
+      - `equestrian_facility` · 40,864 places
+    - `sport_court` · 51,262 places
+      - `tennis_court` · 30,597 places
+      - `basketball_court` · 8,912 places
+      - `badminton_court` · 5,988 places
+      - `volleyball_court` · 2,780 places
+      - `squash_court` · 1,263 places
+      - `handball_court` · 1,061 places
+      - `racquetball_court` · 306 places
+      - `bocce_ball_court` · 292 places
+      - `pickleball_court` · 35 places
+      - `beach_volleyball_court` · 28 places
+    - `golf_course` · 46,938 places
+      - `driving_range` · 6,749 places
+    - `shooting_range` · 20,389 places, 24,901 with subcategories
+      - `archery_range` · 4,512 places
+    - `race_track` · 21,351 places, 23,700 with subcategories
+      - `go_kart_track` · 758 places
+      - `motor_race_track` · 720 places
+      - `track_and_field_track` · 488 places
+      - `horse_racing_track` · 380 places
+      - `velodrome` · 3 places
+    - `skate_park` · 23,160 places
+    - `gymnastics_center` · 22,785 places
+    - `water_sport` · 948 places, 21,190 with subcategories
+      - `fishing` · 333 places, 12,257 with subcategories
+        - `fishing_charter` · 11,552 places
+        - `fishing_area` · 372 places
+      - `surfing` · 5,694 places, 5,739 with subcategories
+        - `windsurfing_center` · 45 places
+      - `boating_place` · 826 places
+      - `rafting_kayaking_area` · 728 places
+      - `snorkeling` · 361 places
+      - `sailing_area` · 331 places
+    - `pool_billiards` · 19,105 places, 20,615 with subcategories
+      - `pool_hall` · 1,510 places
+    - `bowling_alley` · 18,577 places
+    - `diving_center` · 2,759 places, 15,604 with subcategories
+      - `scuba_diving_center` · 12,811 places
+      - `free_diving_center` · 34 places
+    - `boxing_class` · 15,335 places
+    - `sports_complex` · 13,219 places
+    - `horseback_riding_service` · 10,892 places
+    - `skating_rink` · 10,234 places
+      - `ice_skating_rink` · 6,884 places
+      - `roller_skating_rink` · 2,696 places
+    - `adventure_sport` · 301 places, 9,349 with subcategories
+      - `rock_climbing_spot` · 8,720 places
+      - `axe_throwing` · 108 places
+      - `climbing_service` · 98 places
+      - `challenge_courses_center` · 72 places
+      - `ziplining_center` · 26 places
+      - `bungee_jumping_center` · 16 places
+      - `high_gliding_center` · 8 places
+    - `paintball` · 8,139 places
+    - `miniature_golf_course` · 6,052 places
+    - `golf_instructor` · 4,998 places
+    - `boxing_gym` · 3,431 places
+    - `batting_cage` · 3,218 places
+    - `cycling_class` · 2,986 places
+    - `laser_tag` · 2,859 places
+    - `adventure_sports_center` · 2,767 places
+    - `ski_and_snowboard_school` · 2,638 places
+    - `diving_instruction` · taxonomy only, 2,349 places under it
+      - `scuba_diving_instruction` · 2,349 places
+    - `sky_diving` · 1,824 places, 2,168 with subcategories
+      - `skydiving_center` · 337 places
+      - `sky_diving_drop_zone` · 7 places
+    - `indoor_playcenter` · 1,312 places
+    - `atv_recreation_park` · 1,186 places
+    - `kiteboarding` · 1,072 places
+    - `snow_sport` · 193 places, 1,008 with subcategories
+      - `ski_resort_area` · 625 places
+      - `ski_chalet` · 155 places
+      - `ski_area` · 18 places
+      - `ski_chairlift` · 16 places
+      - `snowboarding_center` · 1 places
+    - `paddleboarding_center` · 980 places
+    - `surfing_school` · 917 places
+    - `rock_climbing_gym` · 834 places
+    - `self_defense_class` · 577 places
+    - `wildlife_hunting_range` · 575 places
+    - `hang_gliding_center` · 353 places
+    - `hockey_rink` · 94 places, 208 with subcategories
+      - `ice_hockey_rink` · 114 places
+    - `rock_climbing_instructor` · 193 places
+    - `cardio_class` · 139 places
+    - `flyboarding_center` · 96 places
+    - `parasailing_ride_service` · 86 places
+    - `trampoline_park` · 65 places
+    - `racing_experience` · 58 places
+    - `curling_ice` · 31 places
+    - `tubing_provider` · 14 places
+    - `curling_center` · 11 places
+    - `running_and_track` · 8 places
+    - `climbing_class` · 4 places
+    - `flyboarding_rental` · 4 places
+    - `kiteboarding_instruction` · 3 places
+    - `paddleboarding_lessons` · 1 places
+  - `park` · 555,724 places, 641,180 with subcategories
+    - `playground` · 40,582 places
+    - `national_park` · 30,916 places
+    - `water_park` · 15,700 places
+    - `dog_park` · 13,958 places
+    - `state_park` · 1,245 places
+    - `mountain_bike_park` · 52 places
+  - `sport_league` · 240,544 places
+    - `amateur_sport_league` · 4,585 places
+    - `professional_sport_league` · 1,546 places
+    - `esports_league` · 862 places
+    - `school_sport_league` · 412 places
+  - `sport_or_recreation_club` · 238,569 places
+    - `martial_arts_club` · 143,825 places, 147,882 with subcategories
+      - `karate_club` · 1,791 places
+      - `kickboxing_club` · 952 places
+      - `taekwondo_club` · 723 places
+      - `brazilian_jiu_jitsu_club` · 287 places
+      - `chinese_martial_arts_club` · 187 places
+      - `muay_thai_club` · 117 places
+    - `fishing_club` · 15,766 places
+    - `soccer_club` · 7,882 places
+    - `go_kart_club` · 4,275 places
+    - `golf_club` · 2,836 places, 3,296 with subcategories
+      - `indoor_golf_center` · 460 places
+    - `football_club` · 2,786 places
+    - `sailing_club` · 2,273 places
+    - `fencing_club` · 1,995 places
+    - `volleyball_club` · 1,411 places
+    - `table_tennis_club` · 1,311 places
+    - `hockey_club` · 639 places, 1,126 with subcategories
+      - `ice_hockey_club` · 487 places
+    - `gymnastics_club` · 879 places
+    - `lawn_bowling_club` · 709 places
+    - `rowing_club` · 445 places
+    - `beach_volleyball_club` · 166 places
+    - `running_and_track_club` · taxonomy only, 105 places under it
+      - `running_club` · 105 places
+    - `surf_lifesaving_club` · 68 places
+    - `curling_club` · 40 places
+    - `naturist_club` · 25 places
+    - `paddle_tennis_club` · 21 places
+    - `pickleball_club` · 6 places
+  - `recreational_trail_or_path` · 77,639 places
+    - `hiking_trail` · 72,991 places
+    - `mountain_bike_trail` · 4,609 places
+    - `bike_path` · 13 places
+    - `backpacking_area` · 2 places
+  - `recreational_equipment_rental` · 56,097 places
+    - `bike_rental` · 18,752 places
+    - `boat_rental_and_training` · 16,793 places
+    - `canoe_and_kayak_hire_service` · 8,904 places
+    - `boat_hire_service` · 3,942 places
+    - `atv_rental_tour` · 2,420 places
+    - `jet_skis_rental` · 2,174 places
+    - `sport_equipment_rental` · 1,189 places
+    - `beach_equipment_rental` · 961 places
+    - `scooter_rental` · 716 places
+    - `paddleboard_rental` · 105 places
+    - `sledding_rental` · 72 places
+    - `surfboard_rental` · 66 places
+    - `snorkeling_equipment_rental` · 3 places
+  - `sport_team` · 40,530 places
+    - `amateur_sport_team` · 31,909 places
+    - `professional_sport_team` · 6,414 places
+    - `school_sport_team` · 1,563 places
+    - `esports_team` · 644 places
+
+</details>
+
+### Lodging
+
+`taxonomy=lodging` matches 3,138,533 places.
+
+<details>
+<summary>Show the 25 names under lodging</summary>
+
+- `lodging` · 791,435 places, 3,138,533 with subcategories
+  - `hotel` · 1,349,450 places
+    - `motel` · 36,789 places
+  - `private_lodging` · 490,607 places
+    - `holiday_rental_home` · 477,755 places
+    - `guest_house` · 12,852 places
+  - `bed_and_breakfast` · 205,334 places
+  - `resort` · 132,965 places
+    - `ski_resort` · 17,312 places
+    - `beach_resort` · 9,726 places
+  - `campground` · 120,417 places
+  - `lodge` · 79,614 places
+  - `hostel` · 66,141 places
+  - `cottage` · 56,075 places
+  - `cabin` · 39,877 places
+  - `rv_park` · 26,162 places
+  - `service_apartment` · 22,563 places
+  - `inn` · 22,162 places
+  - `self_catering_accommodation` · 5,216 places
+  - `country_house` · 3,993 places
+  - `retreat` · 583 places, 701 with subcategories
+    - `health_retreat` · 118 places
+  - `mountain_hut` · 140 places
+  - `holiday_park` · 82 places
+  - `houseboat` · 27 places
+
+</details>
+
+### Community and government
+
+`taxonomy=community_and_government` matches 3,022,233 places.
+
+<details>
+<summary>Show the 59 names under community_and_government</summary>
+
+- `community_and_government` · 246,455 places, 3,022,233 with subcategories
+  - `social_or_community_service` · 1,006,312 places, 1,225,666 with subcategories
+    - `community_center` · 143,453 places
+    - `youth_organization` · 66,145 places
+    - `disability_services_and_support_organization` · 26,958 places
+    - `senior_citizen_service` · 20,320 places
+    - `social_and_human_service` · 17,179 places
+    - `scout_hall` · 10,204 places
+    - `food_bank` · 9,756 places
+    - `housing_authority` · 9,637 places
+    - `homeless_shelter` · 8,669 places
+    - `foster_care_service` · 3,678 places
+    - `social_welfare_center` · 2,264 places
+    - `child_protection_service` · 1,372 places
+    - `volunteer_association` · 1,032 places
+    - `gay_and_lesbian_services_organization` · 164 places
+  - `government_office` · 673,373 places, 751,890 with subcategories
+    - `town_hall` · 92,627 places
+    - `courthouse` · 37,538 places
+    - `government_department` · 22,856 places
+      - `department_of_motor_vehicles` · 11,286 places
+      - `health_department` · 6,011 places
+      - `department_of_social_service` · 150 places
+    - `embassy` · 18,123 places
+    - `chambers_of_commerce` · 1,974 places
+    - `tax_office` · 1,252 places
+    - `immigration_and_naturalization_office` · 1,076 places
+    - `social_security_service` · 1,040 places
+    - `pension_office` · 321 places
+    - `registry_office` · 215 places
+    - `unemployment_office` · 155 places
+    - `office_of_vital_records` · 11 places
+    - `national_security_service` · 7 places
+  - `civic_organization` · 231,949 places, 320,628 with subcategories
+    - `charity_organization` · 117,871 places
+    - `non_governmental_association` · 61,199 places
+    - `political_organization` · 57,688 places
+      - `political_party_office` · 28,109 places
+    - `labor_union` · 29,388 places
+    - `civic_center` · 1,603 places
+  - `public_safety_service` · 921 places, 200,163 with subcategories
+    - `police_station` · 101,640 places
+    - `fire_station` · 88,067 places
+    - `jail_or_prison` · 9,535 places
+      - `juvenile_detention_center` · 106 places
+  - `public_utility` · 89,957 places, 152,355 with subcategories
+    - `garbage_collection_service` · 64,279 places
+    - `electric_utility_provider` · 27,786 places
+    - `water_utility_provider` · 21,349 places
+    - `natural_gas_utility_provider` · 13,263 places
+    - `septic_service` · 9,038 places
+  - `public_facility` · 2 places, 85,575 with subcategories
+    - `public_plaza` · 65,994 places
+    - `public_fountain` · 14,474 places
+      - `drinking_fountain` · 106 places
+    - `public_restroom` · 5,105 places
+    - `public_phone` · 2 places
+  - `military_site` · 38,337 places, 39,501 with subcategories
+    - `military_base` · 1,164 places
+
+</details>
+
+### Arts and entertainment
+
+`taxonomy=arts_and_entertainment` matches 1,883,533 places.
+
+<details>
+<summary>Show the 114 names under arts_and_entertainment</summary>
+
+- `arts_and_entertainment` · 343,351 places, 1,883,533 with subcategories
+  - `performing_arts_venue` · 29,993 places, 377,433 with subcategories
+    - `music_venue` · 277,600 places
+      - `karaoke_venue` · 32,473 places
+      - `band_orchestra_symphony` · 16,984 places
+      - `choir` · 10,584 places
+      - `jazz_and_blues_venue` · 3,510 places
+      - `opera_and_ballet` · 1,347 places
+    - `theatre_venue` · 60,448 places
+      - `dinner_theater` · 466 places
+    - `comedy_club` · 9,392 places
+    - `amphitheater` · 236 places
+    - `cabaret` · 105 places
+  - `arts_and_crafts_space` · 65,096 places, 242,102 with subcategories
+    - `art_gallery` · 160,527 places
+    - `artist_studio` · 62,171 places
+    - `sculpture_statue` · 15,291 places
+    - `glass_blowing_venue` · 2,250 places
+    - `street_art` · 1,188 places
+    - `paint_and_sip_venue` · 307 places
+    - `paint_your_own_pottery_venue` · 183 places
+    - `sculpture_park` · 170 places
+  - `museum` · 153,854 places
+    - `history_museum` · 42,250 places, 44,607 with subcategories
+      - `community_museum` · 1,821 places
+      - `civilization_museum` · 536 places
+    - `art_museum` · 13,386 places, 17,009 with subcategories
+      - `modern_art_museum` · 1,014 places
+      - `contemporary_art_museum` · 982 places
+      - `textile_museum` · 442 places
+      - `design_museum` · 388 places
+      - `decorative_arts_museum` · 235 places
+      - `photography_museum` · 195 places
+      - `costume_museum` · 153 places
+      - `asian_art_museum` · 138 places
+      - `cartooning_museum` · 76 places
+    - `science_museum` · 3,042 places, 3,612 with subcategories
+      - `computer_museum` · 570 places
+    - `childrens_museum` · 1,534 places
+    - `aviation_museum` · 660 places
+    - `sports_museum` · 564 places
+    - `state_museum` · 198 places
+    - `military_museum` · 30 places
+    - `national_museum` · 9 places
+  - `stadium_arena` · 133,951 places
+    - `stadium` · 1,028 places, 31,483 with subcategories
+      - `football_stadium` · 9,134 places
+      - `soccer_stadium` · 8,378 places
+      - `cricket_ground` · 4,903 places
+      - `track_stadium` · 2,335 places
+      - `baseball_stadium` · 2,047 places
+      - `hockey_arena` · 1,166 places
+      - `basketball_stadium` · 929 places
+      - `tennis_stadium` · 923 places
+      - `rugby_stadium` · 640 places
+    - `arena` · 78 places
+  - `nightlife_venue` · 9,963 places, 131,986 with subcategories
+    - `dance_club` · 107,311 places
+      - `salsa_club` · 1,505 places
+    - `adult_entertainment_venue` · 14,712 places
+      - `strip_club` · 956 places
+      - `erotic_massage_venue` · 947 places
+    - `bar_crawl` · 15 places
+    - `club_crawl` · 8 places
+  - `gaming_venue` · 55,917 places, 121,592 with subcategories
+    - `casino` · 34,503 places
+    - `arcade` · 31,172 places
+    - `lottery_vendor` · 22,249 places
+    - `betting_center` · 18,729 places
+    - `escape_room` · 11,463 places
+    - `bingo_hall` · 3,459 places
+    - `scavenger_hunt` · 17 places
+  - `social_club` · 78,053 places, 79,211 with subcategories
+    - `veterans_organization` · 2,826 places
+    - `fraternal_organization` · 2,190 places
+    - `country_club` · 1,158 places
+  - `movie_theater` · 77,110 places
+    - `drive_in_theater` · 3,415 places
+    - `outdoor_movie_space` · 165 places
+  - `event_venue` · 60,915 places
+    - `auditorium` · 21,682 places
+    - `exhibition_and_trade_fair_venue` · 3,383 places
+  - `amusement_attraction` · 8,406 places, 60,260 with subcategories
+    - `amusement_park` · 51,854 places
+    - `circus_venue` · 4,982 places
+    - `haunted_house` · 3,342 places
+    - `carnival_venue` · 77 places
+    - `carousel` · 5 places
+  - `spiritual_advising` · 1,973 places, 34,985 with subcategories
+    - `psychic_advising` · 21,684 places
+    - `astrological_advising` · 11,328 places
+    - `fortune_telling` · 1,745 places
+  - `animal_attraction` · 11,809 places, 33,537 with subcategories
+    - `zoo` · 14,602 places
+      - `petting_zoo` · 3,157 places
+      - `zoo_exhibit` · 25 places
+    - `wildlife_sanctuary` · 11,809 places
+    - `aquarium` · 7,126 places
+  - `festival_venue` · 10,495 places, 22,596 with subcategories
+    - `fairgrounds` · 12,101 places
+    - `music_festival_venue` · 231 places
+    - `film_festival_venue` · 76 places
+  - `science_attraction` · 3,668 places, 5,705 with subcategories
+    - `observatory` · 3,540 places
+    - `planetarium` · 1,475 places
+    - `makerspace` · 562 places
+    - `virtual_reality_center` · 99 places, 128 with subcategories
+      - `vr_cafe` · 29 places
+  - `rural_attraction` · 433 places, 2,808 with subcategories
+    - `rodeo` · 2,375 places
+    - `pumpkin_patch` · 190 places
+    - `attraction_farm` · 127 places
+    - `country_dance_hall` · 116 places
+  - `ticket_office_or_booth` · 2,137 places
+
+</details>
+
+### Geographic entities
+
+`taxonomy=geographic_entities` matches 1,045,956 places.
+
+<details>
+<summary>Show the 35 names under geographic_entities</summary>
+
+- `geographic_entities` · 182,540 places, 1,045,956 with subcategories
+  - `water_feature` · taxonomy only, 390,258 places under it
+    - `lake` · 232,858 places
+    - `river` · 140,554 places
+    - `waterfall` · 8,477 places
+    - `hot_springs` · 5,632 places
+    - `canal` · 2,737 places
+  - `land_feature` · 4,506 places, 385,753 with subcategories
+    - `beach` · 201,477 places
+    - `mountain` · 139,062 places
+    - `nature_reserve` · 29,710 places
+    - `forest` · 8,502 places
+    - `cave` · 4,446 places
+    - `island` · 2,479 places
+    - `desert` · 49 places
+    - `canyon` · 12 places
+    - `sand_dune` · 10 places
+    - `valley` · 4 places
+    - `hill` · 1 places
+    - `geologic_formation` · 1 places
+  - `built_feature` · 591 places, 87,403 with subcategories
+    - `bridge` · 47,105 places
+    - `marina` · 22,719 places
+    - `garden` · 11,406 places
+      - `botanical_garden` · 10,919 places
+      - `community_garden` · 199 places
+    - `pier` · 5,208 places
+    - `quay` · 561 places
+    - `building` · 370 places
+      - `skyscraper` · 3 places
+    - `lookout` · 30 places
+    - `dam` · 4 places
+      - `weir` · 2 places
+  - `scenic_viewpoint` · 2 places
+    - `skyline` · 2 places
+
+</details>
+
