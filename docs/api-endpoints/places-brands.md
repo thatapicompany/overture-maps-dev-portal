@@ -52,7 +52,7 @@ Generated from the [OpenAPI spec](https://api.overturemapsapi.com/api-docs.json)
 | `format` | `json`, `csv`, `geojson` | `json` | Response format, defaulting to JSON. Options are "json", "geojson" (a FeatureCollection) or "csv" (text/csv, one row per result: id, name, category, latitude, longitude, address fields, website, phone and brand where present, then every other property; shapes other than points in a final geometry column as GeoJSON). |
 | `includes` | string |  | Array of fields to include in the properties field of the response, provided as a comma-separated string. Any fields not in the list will be excluded from the properties object. This is used to make the response lighter so your application is faster. |
 | `country` | string |  | ISO 3166 country code consisting of 2 characters. Required if lat/lng are not provided. |
-| `categories` | string |  | Array of category names, provided as a comma-separated string. |
+| `categories` | string |  | Category names, comma-separated, as for GET /places. A request whose names are all unknown gets a 400 that suggests the right names. |
 
 ## Python example
 
