@@ -11,6 +11,13 @@ What's changed in the Overture Maps API and in the Overture data it serves, newe
 
 ---
 
+## 2026-12-21 · API — Category names are checked, with suggestions
+
+- **An unknown category name now gets a `400` that suggests the right one.** Before, `categories=bakeries` answered `200` with an empty list, which looks just like an area with no bakeries. Now it says `"bakeries" is not a category name. Did you mean "bakery"?`. The same applies to `taxonomy`, on [`/places`](./api-endpoints/places), [`/places/buildings`](./api-endpoints/places-buildings) and [`/places/brands`](./api-endpoints/places-brands). Errors don't count towards your usage.
+- **A list with some unknown names still runs** for the names that exist, and the new `X-Unknown-Categories` header lists the ones that were ignored.
+- **Spaces after commas now work.** `categories=bakery, cafe` used to match only bakeries. It now matches both.
+- **New page:** [Category names](./category-names) lists every name the filters accept, grouped and with place counts, plus the Overture names for common OpenStreetMap tags and Google place types.
+
 ## 2026-12-21 · API — Footprint area on buildings
 
 - **Footprint area on every building.** [`/buildings`](./api-endpoints/buildings#footprint-area) now returns `ext_footprint_area_m2` and `ext_footprint_area_sqft`, the ground area each building's outline covers, and [`/places/buildings`](./api-endpoints/places-buildings) returns the same on `ext_building`. It's computed from the polygon on every plan, with no parameter needed. It's the footprint, not the floor area, and it's `null` when a building has no polygon.
