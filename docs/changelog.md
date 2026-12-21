@@ -11,6 +11,12 @@ What's changed in the Overture Maps API and in the Overture data it serves, newe
 
 ---
 
+## 2026-12-21 · API — Fewer requests for big areas
+
+- **Every paged response now links the next page** in a standard `Link: <...>; rel="next"` header, absent on the last page.
+- **A hint when bigger pages would save requests.** If fetching everything at your page size would take more than 10 requests, the `X-Pagination-Hint` header says how many it would take at `limit=25000`, e.g. `1036 pages at limit=100; 5 at limit=25000`. Every page counts as a request, so on paid plans a large `limit` is the cheapest way to get a whole area. See [Pagination](./pagination).
+- **New: [Retrying a 429](./limits#retrying-a-429)**, with Python and TypeScript examples that wait out the per-minute limit and stop at the monthly one.
+
 ## 2026-12-21 · API — Category names are checked, with suggestions
 
 - **An unknown category name now gets a `400` that suggests the right one.** Before, `categories=bakeries` answered `200` with an empty list, which looks just like an area with no bakeries. Now it says `"bakeries" is not a category name. Did you mean "bakery"?`. The same applies to `taxonomy`, on [`/places`](./api-endpoints/places), [`/places/buildings`](./api-endpoints/places-buildings) and [`/places/brands`](./api-endpoints/places-brands). Errors don't count towards your usage.

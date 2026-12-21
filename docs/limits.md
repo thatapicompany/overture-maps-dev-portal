@@ -10,7 +10,7 @@ These limits apply to the hosted API at `api.overturemapsapi.com`. If you self-h
 
 ## Monthly requests
 
-Every plan includes a monthly allowance of requests. Past the allowance your requests keep working, with an `X-Quota-Warning` header, until you reach the plan's refusal point: 200 on Free, and 20% over the allowance on paid plans, which is 1,200 on Premium, 4,800 on Growth and 12,000 on Scale. That margin is room to upgrade, not a second allowance. The paid-plan figures apply from 1 December 2026; until then they are 2,000, 6,000 and 20,000. At the limit the API returns `429` with `"error": "monthly_quota_exceeded"` and a `Retry-After` header, until 00:00 UTC on the 1st of next month. Each plan's allowance is on the [pricing page](/pricing), and your own numbers are in the headers below.
+Every plan includes a monthly allowance of requests. Past the allowance your requests keep working, with an `X-Quota-Warning` header, until you reach the plan's refusal point: 200 on Free, and 20% over the allowance on paid plans, which is 1,200 on Premium, 4,800 on Growth and 12,000 on Scale. That margin is room to upgrade, not a second allowance. At the limit the API returns `429` with `"error": "monthly_quota_exceeded"` and a `Retry-After` header, until 00:00 UTC on the 1st of next month. Each plan's allowance is on the [pricing page](/pricing), and your own numbers are in the headers below.
 
 Every response to a key with a monthly limit carries (the demo key has none):
 
@@ -26,7 +26,7 @@ Every response to a key with a monthly limit carries (the demo key has none):
 
 The headers are exposed via CORS, so browser code can read them.
 
-Only successful requests count. Errors (`4xx`/`5xx`), including validation errors, `403`s and `429`s, do not use up your allowance.
+Only successful requests count. Errors (`4xx`/`5xx`), including validation errors, `403`s and `429`s, do not use up your allowance. Every page of a paged result is a request, so to fetch a whole area ask for large pages: see [Pagination](./pagination).
 
 ## Results per request
 
@@ -37,6 +37,69 @@ On the Free plan a request returns at most 100 results, whatever `limit` you sen
 There is also a per-minute limit on each endpoint: 60 requests a minute on the Free plan and 120 on paid plans, counted per account. Every response carries `X-RateLimit-Limit`, `X-RateLimit-Remaining` and `X-RateLimit-Reset` (seconds until the window resets). Going over returns `429` with `"error": "rate_limited"` and a `Retry-After` header; wait that many seconds and retry. Like other errors, these `429`s do not use up your monthly allowance.
 
 If you need a higher per-minute rate, [get in touch](/contact).
+
+## Retrying a 429
+
+A `429` comes with an `error` field saying which limit you hit, and a `Retry-After` header in seconds. Handle the two common ones differently:
+
+- **`rate_limited`**: you went over the per-minute limit. Wait `Retry-After` seconds (under a minute) and retry the same request.
+- **`monthly_quota_exceeded`**: you've used this month's requests. `Retry-After` runs to 00:00 UTC on the 1st, so stop the job instead of retrying. Retrying won't get through, and a script that keeps trying just fills its logs.
+- **`country_level_daily_limit`**: an unusually large volume of country-level queries in a day. Wait `Retry-After` seconds, or search by `lat`, `lng` and `radius`, which this limit doesn't affect.
+
+Three habits keep you clear of all of them: send requests a few at a time rather than all at once, ask for large pages ([Pagination](./pagination)), and keep results for an area instead of fetching them again, because Overture's data changes once a month.
+
+Python:
+
+```python
+import time
+import requests
+
+API = "https://api.overturemapsapi.com"
+HEADERS = {"x-api-key": "YOUR_API_KEY"}
+
+
+class MonthlyLimitReached(Exception):
+    pass
+
+
+def get(path: str, params: dict, attempts: int = 5) -> requests.Response:
+    for _ in range(attempts):
+        resp = requests.get(f"{API}{path}", headers=HEADERS, params=params, timeout=120)
+        if resp.status_code != 429:
+            resp.raise_for_status()
+            return resp
+        error = resp.json().get("error")
+        if error == "monthly_quota_exceeded":
+            raise MonthlyLimitReached(resp.json()["message"])  # stop; it resets on the 1st
+        time.sleep(int(resp.headers.get("Retry-After", "30")))
+    raise RuntimeError(f"Still rate limited after {attempts} attempts")
+```
+
+TypeScript:
+
+```typescript
+const API = "https://api.overturemapsapi.com";
+const HEADERS = { "x-api-key": "YOUR_API_KEY" };
+
+export class MonthlyLimitReached extends Error {}
+
+export async function get(path: string, params: Record<string, string>, attempts = 5): Promise<Response> {
+  for (let i = 0; i < attempts; i++) {
+    const res = await fetch(`${API}${path}?${new URLSearchParams(params)}`, { headers: HEADERS });
+    if (res.status !== 429) {
+      if (!res.ok) throw new Error(`Request failed: ${res.status} ${await res.text()}`);
+      return res;
+    }
+    const body = await res.json();
+    if (body.error === "monthly_quota_exceeded") throw new MonthlyLimitReached(body.message); // stop; it resets on the 1st
+    const wait = Number(res.headers.get("Retry-After") ?? "30");
+    await new Promise((resolve) => setTimeout(resolve, wait * 1000));
+  }
+  throw new Error(`Still rate limited after ${attempts} attempts`);
+}
+```
+
+To slow down before you reach a limit, watch `X-RateLimit-Remaining` within the minute and `X-Quota-Remaining` across the month.
 
 ## Country-level place queries
 
