@@ -1,7 +1,9 @@
 ---
 sidebar_position: 1.5
+image: /img/cards/build-a-business-list-by-category.jpg
 sidebar_custom_props:
-  image: /img/guides/build-a-business-list-by-category.png
+  image: /img/cards/build-a-business-list-by-category.jpg
+  image_alt: "A clipboard holding a list of rows, each with a spanner and a green tick, beside a spanner and a brass tap"
 title: Build a business list by category and area
 description: Use the Overture Maps API to list every business of one kind in a city or a country, with phone numbers and websites, and save it as a CSV. Worked example with plumbers in London.
 keywords:
@@ -17,6 +19,10 @@ keywords:
 A common job for the API is a list: every plumber in a city, every car dealer in a state, every vet in a country, each with an address and a way to get in touch. This guide builds one from Overture places, sizes it before pulling it, and saves it as a CSV.
 
 If you would rather not write code, the [account app](https://app.overturemapsapi.com/exports) does the same from a form: choose a country and categories, check the count and a sample, and download the file. Ready-made starting points are on the [business lists page](/business-listings-api).
+
+![Map of central London with 69 plumbing businesses inside a dashed 2 km circle, above a preview of the CSV with name, postcode, phone and website](/img/guides/build-a-business-list-by-category.png)
+
+<sub>Plumbing businesses within 2 km of Charing Cross, from live `/places` responses, with a preview of the CSV. Map: OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors.</sub>
 
 ## What you get
 

@@ -4,15 +4,16 @@ description: "Add a thin layer over the Overture Maps API that matches each plac
 authors: [adenforshaw]
 tags: [places, gcp]
 image: /img/blog/gers-google-join.jpg
+image_alt: "Two stacked map layers with lines joining each place to its match on the layer above"
 ---
 
 Every place in the Overture Maps API has a **GERS ID**, Overture's stable identifier. It's the right key for your own database, and it's openly licensed. But your users, partners and other tools often speak Google: an "open in Google Maps" button, a booking link, a CRM record that already holds a Google place ID.
 
 This post builds a small layer over the API that adds a `google_place_id` to each Overture place. We tested it on 120 places across Sydney, and it matched 114. It's the first in a series on joining Overture places to third-party services. Tripadvisor and Yelp come next.
 
-![Two stacked map layers over Sydney Harbour, with lines joining each place on the lower Overture layer to its match on the layer above](/img/blog/gers-google-join.jpg)
+<!-- truncate -->
 
-<!--truncate-->
+![Two stacked map layers over Sydney Harbour, with lines joining each place on the lower Overture layer to its match on the layer above](/img/blog/gers-google-join.jpg)
 
 ## What you're allowed to keep
 

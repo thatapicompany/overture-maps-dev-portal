@@ -8,14 +8,19 @@ import styles from './styles.module.css';
 // added. Give a guide a card image with this in its front matter:
 //
 //   sidebar_custom_props:
-//     image: /img/guides/<slug>.png
+//     image: /img/cards/<slug>.jpg
+//     image_alt: What the picture shows
+//
+// Card images are bold, 16:9 and free of small text, so they read at 300px.
+// Keep detailed data maps for the guide itself. Use the same card as the
+// guide's `image:` so it is the social card too.
 
 type Item = {
   type: string;
   href?: string;
   label: string;
   docId?: string;
-  customProps?: {image?: string};
+  customProps?: {image?: string; image_alt?: string};
 };
 
 function GuideCard({item}: {item: Item}) {
@@ -25,7 +30,7 @@ function GuideCard({item}: {item: Item}) {
   return (
     <Link to={item.href} className={styles.card}>
       {image ? (
-        <img className={styles.image} src={src} alt="" loading="lazy" />
+        <img className={styles.image} src={src} alt={item.customProps?.image_alt ?? ''} loading="lazy" />
       ) : (
         <div className={styles.accent} aria-hidden="true" />
       )}

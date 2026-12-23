@@ -104,7 +104,8 @@ const BUILDS = [
   {
     title: 'Places in your app',
     text: 'Find places around a point by category, brand or name, with brand logos, opening hours and contact details where Overture has them.',
-    image: '/img/guides/compare-competing-chains-in-an-area.png',
+    image: '/img/cards/build-a-whats-near-me-feature.jpg',
+    alt: 'A giant phone showing a map pin, standing in beach sand among a cafe, an ice cream cart and a surf shack',
     links: [
       {label: 'Match a business by name', to: '/docs/guides/match-a-business-by-name'},
       {label: 'Compare competing chains', to: '/docs/guides/compare-competing-chains-in-an-area'},
@@ -113,7 +114,8 @@ const BUILDS = [
   {
     title: 'Building and address at a point',
     text: 'The footprint, height, floors and nearest address for any latitude and longitude. For roofing, solar, estimating and insurance quoting.',
-    image: '/img/guides/get-the-building-footprint-at-a-coordinate.png',
+    image: '/img/cards/get-the-building-footprint-at-a-coordinate.jpg',
+    alt: 'The Empire State Building drawn as a tall red block on a pale map of Midtown Manhattan',
     links: [
       {label: 'Get the building at a coordinate', to: '/docs/guides/get-the-building-footprint-at-a-coordinate'},
       {label: 'Building footprints API', to: '/building-footprints-api'},
@@ -122,7 +124,8 @@ const BUILDS = [
   {
     title: 'Business lists',
     text: 'Every business of one kind in a country or area, as a CSV with phone, website and email where Overture has them. Check the count and a free sample first.',
-    image: '/img/guides/build-a-business-list-by-category.png',
+    image: '/img/cards/build-a-business-list-by-category.jpg',
+    alt: 'A clipboard holding a list of rows, each with a spanner and a green tick, beside a spanner and a brass tap',
     links: [
       {label: 'Check a count', to: '#lists'},
       {label: 'How business lists work', to: '/business-listings-api'},
@@ -140,7 +143,7 @@ function BuildSection() {
         <div className={styles.buildGrid}>
           {BUILDS.map((build) => (
             <div key={build.title} className={styles.buildCard}>
-              <img src={build.image} alt="" loading="lazy" className={styles.buildImage} />
+              <img src={build.image} alt={build.alt} loading="lazy" className={styles.buildImage} />
               <div className={styles.buildBody}>
                 <Heading as="h3">{build.title}</Heading>
                 <p>{build.text}</p>

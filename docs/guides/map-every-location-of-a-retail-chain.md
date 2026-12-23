@@ -1,7 +1,9 @@
 ---
 sidebar_position: 2
+image: /img/cards/map-every-location-of-a-retail-chain.jpg
 sidebar_custom_props:
-  image: /img/guides/map-every-location-of-a-retail-chain.png
+  image: /img/cards/map-every-location-of-a-retail-chain.jpg
+  image_alt: "Dozens of identical shops with blue and white awnings spread across orange hills"
 title: Map every location of a retail chain
 description: Use the OpenSource Overture Maps API to pull every location of a brand across a country as GeoJSON and drop it on a map — worked example maps all 2,334 Greggs in the UK.
 keywords:
@@ -21,6 +23,10 @@ The running example maps **every Greggs in the UK** — all **2,334** of them at
 <img src="/img/greggs-logo.svg" alt="Greggs logo" width="200" />
 
 <sub>Greggs wordmark via [Wikimedia](https://en.wikipedia.org/wiki/File:Greggs2014.svg) (public domain).</sub>
+
+![Map of central London with 15 Greggs shops inside a dashed 2 km circle around Charing Cross](/img/guides/map-every-location-of-a-retail-chain.png)
+
+<sub>One city's worth, which works on the demo key: the 15 Greggs within 2 km of Charing Cross. Map: OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors.</sub>
 
 ## What you'll build
 

@@ -3,19 +3,20 @@ title: "Building Footprint Area in Square Metres and Square Feet"
 description: "/buildings and /places/buildings now return the ground area each building covers, in m² and sq ft, on every plan. What the number is and isn't, and how to use it to check square footage and find the other structures at an address."
 authors: [adenforshaw]
 tags: [buildings, endpoints]
-image: /img/blog/footprint-area.jpg
 keywords:
   - building footprint area api
   - building square footage api
   - square footage by address
   - overture buildings api
+image: /img/cards/footprint-area.jpg
+image_alt: "The wedge-shaped footprint of the Flatiron Building in New York, filled with blue squares on a yellow plan of the blocks around it"
 ---
 
 Every building from `/buildings` now comes with its footprint area: **`ext_footprint_area_m2`** and **`ext_footprint_area_sqft`**, the ground its outline covers. `/places/buildings` returns the same on `ext_building`, for the building each place sits in. It's on every plan, with no extra parameter.
 
-![Building outlines around the Flatiron Building in New York. The Flatiron is highlighted and labelled 1,006.5 m², 10,834 sq ft, inside a dashed 40 m circle, and the larger neighbouring buildings are labelled with their areas in square feet](/img/blog/footprint-area.jpg)
+<!-- truncate -->
 
-<!--truncate-->
+![Building outlines around the Flatiron Building in New York. The Flatiron is highlighted and labelled 1,006.5 m², 10,834 sq ft, inside a dashed 40 m circle, and the larger neighbouring buildings are labelled with their areas in square feet](/img/blog/footprint-area.jpg)
 
 ## What it looks like
 

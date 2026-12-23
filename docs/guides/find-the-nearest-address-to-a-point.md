@@ -1,5 +1,9 @@
 ---
 sidebar_position: 1.62
+image: /img/cards/find-the-nearest-address-to-a-point.jpg
+sidebar_custom_props:
+  image: /img/cards/find-the-nearest-address-to-a-point.jpg
+  image_alt: "A large red map pin on the pavement beside a red front door, lit by a porch lamp at dusk"
 title: Find the nearest address to a point (reverse geocoding)
 sidebar_label: Find the nearest address to a point
 description: Turn a latitude and longitude into the nearest street address with one request to the Overture Maps API, and use the distance to decide whether to trust it. With code, coverage by country and limits.

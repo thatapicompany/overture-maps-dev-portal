@@ -4,13 +4,14 @@ description: "Until 12 January 2027, the code HOLIDAYHACK takes 25% off Premium 
 authors: [adenforshaw]
 tags: [hackathon, places, endpoints]
 image: /img/blog/holiday-hackathon/hero.jpg
+image_alt: "A laptop by a window showing a dark city map, with fairy lights, a mug and a wrapped present"
 ---
 
 For a lot of us, the days between Christmas and the new year are the quietest of the year, and the best time to build the side project you keep putting off. So we're running a holiday hackathon. There's no entry form and no judging panel. Pick an idea, build it on the Overture Maps API, and if you'd like a commercial licence or more requests while you do, take 25% off for your first three months.
 
-![A laptop on a desk by a window showing a dark city map with glowing blue points and building footprints beside a code editor, with fairy lights, a mug, pine sprigs, a wrapped present and a paper sketch of an app](/img/blog/holiday-hackathon/hero.jpg)
+<!-- truncate -->
 
-<!--truncate-->
+![A laptop on a desk by a window showing a dark city map with glowing blue points and building footprints beside a code editor, with fairy lights, a mug, pine sprigs, a wrapped present and a paper sketch of an app](/img/blog/holiday-hackathon/hero.jpg)
 
 ## The offer
 

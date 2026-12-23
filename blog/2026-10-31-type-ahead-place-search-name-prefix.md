@@ -3,14 +3,15 @@ title: "Type-Ahead Place Search with name_prefix"
 description: "The Overture Maps API now finds places as people type. name_prefix matches the start of a place name or any word in it, nearest first. How it works, a worked example in New York, and how to build a debounced search box."
 authors: [adenforshaw]
 tags: [places, endpoints]
-image: /img/blog/type-ahead-blue-bottle.jpg
+image: /img/cards/type-ahead-place-search.jpg
+image_alt: "A small coffee shop springing up from a giant keyboard key"
 ---
 
 You can now search Overture places by **the first few letters of their name**. Type "blue bo" near Lower Manhattan and the API returns the Blue Bottle Coffee shops around you, nearest first. That's the building block for the location field every app needs: a box that suggests places as someone types.
 
-![A search box with "blue bo" typed, suggesting five Blue Bottle Coffee shops in New York with their distances, next to a map of all six](/img/blog/type-ahead-blue-bottle.jpg)
+<!-- truncate -->
 
-<!--truncate-->
+![A search box with "blue bo" typed, suggesting five Blue Bottle Coffee shops in New York with their distances, next to a map of all six](/img/blog/type-ahead-blue-bottle.jpg)
 
 ## How it works
 

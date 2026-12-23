@@ -1,5 +1,9 @@
 ---
 sidebar_position: 1.55
+image: /img/cards/match-a-business-by-name.jpg
+sidebar_custom_props:
+  image: /img/cards/match-a-business-by-name.jpg
+  image_alt: "Two jigsaw pieces about to join, one carrying a small shop and the other a map pin"
 title: Match a business name to an Overture place
 description: Look up a business you already know by its name and rough location, and get Overture's record for it with address, phone, website and category. Handles legal suffixes, punctuation and short names.
 keywords:

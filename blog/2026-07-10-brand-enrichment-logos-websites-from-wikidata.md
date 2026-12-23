@@ -2,6 +2,8 @@
 title: "Brand Logos, Websites and Corporate Parents — Wikidata Enrichment Is Live"
 authors: [adenforshaw]
 tags: [endpoints, places]
+image: /img/cards/brand-enrichment.jpg
+image_alt: "A shopfront half plain grey and half painted in bright colours, with a round sign above it"
 ---
 
 Every branded place in the API now comes with the option of a **brand logo**, the brand's **official website**, its **industry**, and its **parent organisation** — joined live from Wikidata, the free CC0 knowledge base. Brand pickers, store locators and map popups just got a visual upgrade, with zero changes required to your existing integration.

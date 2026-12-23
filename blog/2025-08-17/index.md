@@ -3,11 +3,15 @@ slug: demo-app
 title: Demo.Overturemapsapi.com is Live!
 authors: [adenforshaw]
 tags: [thatapicompany, api-key, endpoints, demo]
+image: /img/cards/demo-app.jpg
+image_alt: "A lookout telescope pointing at a colourful miniature city"
 ---
 
 ## Building an Interactive Places Explorer with Overture Maps API
 
 We're excited to share a new open-source demo that showcases the power and simplicity of the Overture Maps API: the World Places Demo. This interactive map application demonstrates how developers can quickly build location-aware applications using our comprehensive places dataset.
+
+<!-- truncate -->
 
 ## [https://Demo.Overturemapsapi.com](https://Demo.Overturemapsapi.com)
 

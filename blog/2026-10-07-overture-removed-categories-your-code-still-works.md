@@ -3,14 +3,15 @@ title: "Overture Removed categories. Your Code Still Works."
 description: Overture's schema v2.0.0 removed the places categories property in favour of taxonomy and basic_category. The Overture Maps API keeps categories working. Here's what changed, what to watch for, and how to move to taxonomy.
 authors: [adenforshaw]
 tags: [places, endpoints]
-image: /img/blog/overture-removed-categories.png
+image: /img/cards/removed-categories.jpg
+image_alt: "An orange plug fitting a different wall socket through a yellow adapter"
 ---
 
 Overture's September 2026 release (`2026-09-23.0`, schema v2.0.0) removed the `categories` property from places entirely. If you query the raw GeoParquet, every query that touched `categories` needed rewriting. If you use the Overture Maps API, nothing broke: the `categories` field and filter still work, now derived from Overture's new `taxonomy`.
 
-![Overture's schema v2.0.0 record without categories, next to the API response for the same place with categories still present](/img/blog/overture-removed-categories.png)
+<!-- truncate -->
 
-<!--truncate-->
+![Overture's schema v2.0.0 record without categories, next to the API response for the same place with categories still present](/img/blog/overture-removed-categories.png)
 
 ## What changed upstream
 

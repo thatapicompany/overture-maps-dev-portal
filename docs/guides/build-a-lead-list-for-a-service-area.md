@@ -1,7 +1,9 @@
 ---
 sidebar_position: 10
+image: /img/cards/build-a-lead-list-for-a-service-area.jpg
 sidebar_custom_props:
-  image: /img/guides/build-a-lead-list-for-a-service-area.png
+  image: /img/cards/build-a-lead-list-for-a-service-area.jpg
+  image_alt: "A yellow electric cable looped round a group of lit houses, with a few dark houses left outside"
 title: Build a lead list for a whole service area
 description: List every business of one kind inside a borough, county or sales territory with the Overture Maps API. Cover the area with several radius searches, remove duplicates and keep only what falls inside the boundary. Worked example with electricians in Islington, London.
 keywords:
