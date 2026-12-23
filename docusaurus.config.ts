@@ -103,7 +103,7 @@ const config: Config = {
   ],
 
   // Markdown copies of the docs, llms-full.txt and openapi.json for AI tools.
-  plugins: ['./plugins/llms-txt.js', './plugins/country-list-pages.js'],
+  plugins: ['./plugins/llms-txt.js', './plugins/country-list-pages.js', './plugins/chain-list-pages.js'],
 
   // Remembers the visitor's first source for sign-up attribution.
   clientModules: ['./src/clientModules/firstTouch.ts'],
@@ -156,6 +156,7 @@ const config: Config = {
           position: 'left',
           items: [
             {to: '/business-listings-api', label: 'Business lists'},
+            {to: '/lists/chains', label: 'US chain store lists'},
             {to: '/building-footprints-api', label: 'Building footprints'},
             {to: '/poi-data-api', label: 'POI data API'},
             {to: '/google-places-api-alternative', label: 'Google Places alternative'},
@@ -211,6 +212,7 @@ const config: Config = {
           title: 'Use cases',
           items: [
             {label: 'Business lists', to: '/business-listings-api'},
+            {label: 'US chain store lists', to: '/lists/chains'},
             {label: 'Building footprints', to: '/building-footprints-api'},
             {label: 'POI data API', to: '/poi-data-api'},
             {label: 'Google Places alternative', to: '/google-places-api-alternative'},

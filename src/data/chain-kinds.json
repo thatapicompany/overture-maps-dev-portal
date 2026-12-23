@@ -1,0 +1,275 @@
+{
+  "ace-hardware": {
+    "group": "Shops",
+    "what": "hardware stores"
+  },
+  "advance-auto-parts": {
+    "group": "Shops",
+    "what": "auto parts stores"
+  },
+  "aldi": {
+    "group": "Groceries",
+    "what": "discount supermarkets"
+  },
+  "arbys": {
+    "group": "Restaurants",
+    "what": "sandwich and roast beef restaurants"
+  },
+  "autozone": {
+    "group": "Shops",
+    "what": "auto parts stores"
+  },
+  "baskin-robbins": {
+    "group": "Restaurants",
+    "what": "ice cream shops"
+  },
+  "best-buy": {
+    "group": "Shops",
+    "what": "electronics stores"
+  },
+  "bojangles": {
+    "group": "Restaurants",
+    "what": "chicken and biscuit restaurants"
+  },
+  "burger-king": {
+    "group": "Restaurants",
+    "what": "burger restaurants"
+  },
+  "carls-jr": {
+    "group": "Restaurants",
+    "what": "burger restaurants"
+  },
+  "chick-fil-a": {
+    "group": "Restaurants",
+    "what": "chicken restaurants"
+  },
+  "chipotle": {
+    "group": "Restaurants",
+    "what": "Mexican-style restaurants"
+  },
+  "costco": {
+    "group": "Groceries",
+    "what": "membership warehouses, including its Business Centers, without the separate gas station and pharmacy entries"
+  },
+  "crumbl": {
+    "group": "Restaurants",
+    "what": "cookie shops"
+  },
+  "culvers": {
+    "group": "Restaurants",
+    "what": "burger and frozen custard restaurants"
+  },
+  "cvs": {
+    "group": "Shops",
+    "what": "pharmacies"
+  },
+  "dairy-queen": {
+    "group": "Restaurants",
+    "what": "ice cream and fast food restaurants, including DQ Grill & Chill"
+  },
+  "dollar-general": {
+    "group": "Shops",
+    "what": "discount stores"
+  },
+  "dollar-tree": {
+    "group": "Shops",
+    "what": "discount variety stores"
+  },
+  "dominos": {
+    "group": "Restaurants",
+    "what": "pizza delivery and carry-out stores"
+  },
+  "dunkin": {
+    "group": "Restaurants",
+    "what": "coffee and doughnut shops"
+  },
+  "dutch-bros": {
+    "group": "Restaurants",
+    "what": "drive-through coffee shops"
+  },
+  "family-dollar": {
+    "group": "Shops",
+    "what": "discount variety stores"
+  },
+  "firehouse-subs": {
+    "group": "Restaurants",
+    "what": "sandwich shops"
+  },
+  "five-guys": {
+    "group": "Restaurants",
+    "what": "burger restaurants"
+  },
+  "gamestop": {
+    "group": "Shops",
+    "what": "video game stores"
+  },
+  "hardees": {
+    "group": "Restaurants",
+    "what": "burger restaurants"
+  },
+  "home-depot": {
+    "group": "Shops",
+    "what": "home improvement stores"
+  },
+  "homegoods": {
+    "group": "Shops",
+    "what": "homeware stores"
+  },
+  "in-n-out-burger": {
+    "group": "Restaurants",
+    "what": "burger restaurants"
+  },
+  "jack-in-the-box": {
+    "group": "Restaurants",
+    "what": "burger restaurants"
+  },
+  "jimmy-johns": {
+    "group": "Restaurants",
+    "what": "sandwich shops"
+  },
+  "kfc": {
+    "group": "Restaurants",
+    "what": "fried chicken restaurants"
+  },
+  "kohls": {
+    "group": "Shops",
+    "what": "department stores"
+  },
+  "little-caesars": {
+    "group": "Restaurants",
+    "what": "pizza restaurants"
+  },
+  "marcos-pizza": {
+    "group": "Restaurants",
+    "what": "pizza restaurants"
+  },
+  "marshalls": {
+    "group": "Shops",
+    "what": "off-price department stores"
+  },
+  "mcdonalds": {
+    "group": "Restaurants",
+    "what": "burger restaurants"
+  },
+  "old-navy": {
+    "group": "Shops",
+    "what": "clothing stores"
+  },
+  "olive-garden": {
+    "group": "Restaurants",
+    "what": "Italian-style restaurants"
+  },
+  "oreilly-auto-parts": {
+    "group": "Shops",
+    "what": "auto parts stores"
+  },
+  "panda-express": {
+    "group": "Restaurants",
+    "what": "Chinese-style restaurants"
+  },
+  "panera-bread": {
+    "group": "Restaurants",
+    "what": "bakery cafés"
+  },
+  "papa-johns": {
+    "group": "Restaurants",
+    "what": "pizza delivery and carry-out stores"
+  },
+  "petco": {
+    "group": "Shops",
+    "what": "pet supply stores"
+  },
+  "petsmart": {
+    "group": "Shops",
+    "what": "pet supply stores"
+  },
+  "pizza-hut": {
+    "group": "Restaurants",
+    "what": "pizza restaurants"
+  },
+  "popeyes": {
+    "group": "Restaurants",
+    "what": "fried chicken restaurants"
+  },
+  "publix": {
+    "group": "Groceries",
+    "what": "supermarkets in the south-east, without the separate pharmacy and liquor store entries"
+  },
+  "raising-canes": {
+    "group": "Restaurants",
+    "what": "chicken finger restaurants"
+  },
+  "ross": {
+    "group": "Shops",
+    "what": "off-price clothing and homeware stores"
+  },
+  "sams-club": {
+    "group": "Groceries",
+    "what": "membership warehouses, without the separate fuel station entries"
+  },
+  "scooters-coffee": {
+    "group": "Restaurants",
+    "what": "coffee shops, mostly drive-through"
+  },
+  "smoothie-king": {
+    "group": "Restaurants",
+    "what": "smoothie shops"
+  },
+  "sonic": {
+    "group": "Restaurants",
+    "what": "drive-in restaurants"
+  },
+  "starbucks": {
+    "group": "Restaurants",
+    "what": "coffee shops, including those inside supermarkets and other stores"
+  },
+  "subway": {
+    "group": "Restaurants",
+    "what": "sandwich shops"
+  },
+  "taco-bell": {
+    "group": "Restaurants",
+    "what": "Mexican-style fast food restaurants"
+  },
+  "target": {
+    "group": "Shops",
+    "what": "general merchandise and grocery stores"
+  },
+  "tj-maxx": {
+    "group": "Shops",
+    "what": "off-price department stores"
+  },
+  "tropical-smoothie-cafe": {
+    "group": "Restaurants",
+    "what": "smoothie and sandwich cafés"
+  },
+  "ulta-beauty": {
+    "group": "Shops",
+    "what": "beauty stores and salons"
+  },
+  "walgreens": {
+    "group": "Shops",
+    "what": "pharmacies"
+  },
+  "walmart": {
+    "group": "Groceries",
+    "what": "Supercenters, discount stores and Neighborhood Market grocery stores",
+    "added": "Walmart's store finder data has no discount stores, so we add stores from Overture that link to their own Walmart store page."
+  },
+  "wendys": {
+    "group": "Restaurants",
+    "what": "burger restaurants"
+  },
+  "whataburger": {
+    "group": "Restaurants",
+    "what": "burger restaurants"
+  },
+  "wingstop": {
+    "group": "Restaurants",
+    "what": "chicken wing restaurants"
+  },
+  "zaxbys": {
+    "group": "Restaurants",
+    "what": "chicken restaurants"
+  }
+}

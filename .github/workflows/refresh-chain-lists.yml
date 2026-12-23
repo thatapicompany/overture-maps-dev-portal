@@ -1,0 +1,36 @@
+# Keeps the chain list pages in step with the files on sale. The lists are
+# rebuilt on the 25th of each month; this runs two days later, takes the new
+# catalogue from the account app and commits it, which redeploys the site.
+name: Refresh chain lists
+
+on:
+  schedule:
+    - cron: '23 6 27 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: node scripts/refresh-chain-lists.mjs
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet; then
+            echo "The pages already match."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/chain-lists.json
+          git commit -m "Refresh the chain lists"
+          git pull --rebase origin main
+          git push origin HEAD:main
