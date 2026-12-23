@@ -60,7 +60,7 @@ Supports `limit` + `page` with `Pagination-Count` / `Pagination-Page` / `Paginat
 
 ## Parameter reference
 
-Generated from the [OpenAPI spec](https://api.overturemapsapi.com/api-docs.json) (operation `searchAddresses`). Find address points within `radius` metres of a `lat`/`lng`. A location is required. Use it for address lookup, validation or reverse geocoding.
+Generated from the [OpenAPI spec](https://api.overturemapsapi.com/api-docs.json) (operation `searchAddresses`). Find address points within `radius` metres of a `lat`/`lng`. A location is required. Results come nearest first, with the distance in metres in `ext_distance`, so `limit=1` gives the nearest address to a point (reverse geocoding). It does not turn an address into coordinates.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
