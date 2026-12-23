@@ -1,7 +1,8 @@
 ---
-sidebar_position: 6
+sidebar_position: 7
 image: /img/cards/filter-overture-places-by-category.jpg
 sidebar_custom_props:
+  job: product
   image: /img/cards/filter-overture-places-by-category.jpg
   image_alt: "A white pigeonhole shelf of grey objects, with one compartment painted red around a coffee cup"
 title: Filter Overture places by category

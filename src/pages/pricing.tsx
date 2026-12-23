@@ -125,6 +125,19 @@ const CUSTOM = {
 
 const FAQ: { q: string; a: React.ReactNode }[] = [
   {
+    q: 'Which plan do I need?',
+    a: (
+      <>
+        <strong>Looking up properties:</strong> a building and its nearest address take two requests, so Premium covers
+        500 properties a month and Growth 2,000. See <Link to="/building-footprints-api">property lookups</Link>.{' '}
+        <strong>Places in your product:</strong> each search your users make is one request. You can store the results,
+        so a repeat search needn&apos;t be a new one. <strong>One list of businesses:</strong> you don&apos;t need a
+        plan. <Link to="/business-listings-api">Buy the file once</Link>. <strong>Many countries, bulk files or an
+        invoice:</strong> <Link to="/contact">talk to us</Link>.
+      </>
+    ),
+  },
+  {
     q: 'What counts as a request?',
     a: (
       <>

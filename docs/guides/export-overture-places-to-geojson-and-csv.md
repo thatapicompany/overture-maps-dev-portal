@@ -1,7 +1,8 @@
 ---
-sidebar_position: 5
+sidebar_position: 13
 image: /img/cards/export-overture-places-to-geojson-and-csv.jpg
 sidebar_custom_props:
+  job: list
   image: /img/cards/export-overture-places-to-geojson-and-csv.jpg
   image_alt: "A card file folder packed with croissants and baguettes, with two red pins in a croissant"
 title: Export Overture places to GeoJSON and CSV

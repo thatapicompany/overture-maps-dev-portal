@@ -1,7 +1,8 @@
 ---
-sidebar_position: 1.6
+sidebar_position: 1
 image: /img/cards/get-the-building-footprint-at-a-coordinate.jpg
 sidebar_custom_props:
+  job: property
   image: /img/cards/get-the-building-footprint-at-a-coordinate.jpg
   image_alt: "The Empire State Building drawn as a tall red block on a pale map of Midtown Manhattan"
 title: Get the building footprint and address at a coordinate

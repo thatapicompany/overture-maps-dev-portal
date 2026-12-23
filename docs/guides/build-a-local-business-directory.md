@@ -1,7 +1,8 @@
 ---
-sidebar_position: 1
+sidebar_position: 6
 image: /img/cards/build-a-local-business-directory.jpg
 sidebar_custom_props:
+  job: product
   image: /img/cards/build-a-local-business-directory.jpg
   image_alt: "An open pop-up book with a bakery, a florist and a cafe standing up from its pages"
 ---

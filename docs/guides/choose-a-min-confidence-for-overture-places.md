@@ -1,7 +1,8 @@
 ---
-sidebar_position: 7
+sidebar_position: 8
 image: /img/cards/choose-a-min-confidence-for-overture-places.jpg
 sidebar_custom_props:
+  job: product
   image: /img/cards/choose-a-min-confidence-for-overture-places.jpg
   image_alt: "A gold panner's pan of grey pebbles with five golden map pins among them"
 title: Choose a min_confidence for Overture places

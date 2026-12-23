@@ -1,7 +1,8 @@
 ---
-sidebar_position: 10
+sidebar_position: 11
 image: /img/cards/build-a-lead-list-for-a-service-area.jpg
 sidebar_custom_props:
+  job: list
   image: /img/cards/build-a-lead-list-for-a-service-area.jpg
   image_alt: "A yellow electric cable looped round a group of lit houses, with a few dark houses left outside"
 title: Build a lead list for a whole service area

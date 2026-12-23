@@ -8,6 +8,7 @@ import styles from './styles.module.css';
 // added. Give a guide a card image with this in its front matter:
 //
 //   sidebar_custom_props:
+//     job: property   (property, product, list or study: the heading it sits under)
 //     image: /img/cards/<slug>.jpg
 //     image_alt: What the picture shows
 //
@@ -20,8 +21,16 @@ type Item = {
   href?: string;
   label: string;
   docId?: string;
-  customProps?: {image?: string; image_alt?: string};
+  customProps?: {job?: string; image?: string; image_alt?: string};
 };
+
+// The same jobs, in the same order, as the home page.
+const JOBS = [
+  {key: 'property', title: 'Look up a property'},
+  {key: 'product', title: 'Put places in your product'},
+  {key: 'list', title: 'Get a business list'},
+  {key: 'study', title: 'Study an area or a chain'},
+];
 
 function GuideCard({item}: {item: Item}) {
   const doc = useDocById(item.docId ?? undefined);
@@ -45,16 +54,23 @@ function GuideCard({item}: {item: Item}) {
 export default function GuideGallery() {
   const category = useCurrentSidebarCategory();
   const items = (category.items as Item[]).filter((item) => item.type === 'link' && item.href);
-  // Guides with a picture lead; the rest keep their sidebar order after them.
-  const sorted = [
-    ...items.filter((item) => item.customProps?.image),
-    ...items.filter((item) => !item.customProps?.image),
-  ];
+  const known = new Set(JOBS.map((job) => job.key));
+  const groups = [
+    ...JOBS.map((job) => ({...job, items: items.filter((item) => item.customProps?.job === job.key)})),
+    {key: 'more', title: 'More guides', items: items.filter((item) => !known.has(item.customProps?.job ?? ''))},
+  ].filter((group) => group.items.length > 0);
   return (
-    <div className={styles.grid}>
-      {sorted.map((item) => (
-        <GuideCard key={item.href} item={item} />
+    <>
+      {groups.map((group) => (
+        <section key={group.key}>
+          <h2>{group.title}</h2>
+          <div className={styles.grid}>
+            {group.items.map((item) => (
+              <GuideCard key={item.href} item={item} />
+            ))}
+          </div>
+        </section>
       ))}
-    </div>
+    </>
   );
 }

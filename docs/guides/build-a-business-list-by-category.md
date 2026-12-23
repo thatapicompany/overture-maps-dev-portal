@@ -1,7 +1,8 @@
 ---
-sidebar_position: 1.5
+sidebar_position: 10
 image: /img/cards/build-a-business-list-by-category.jpg
 sidebar_custom_props:
+  job: list
   image: /img/cards/build-a-business-list-by-category.jpg
   image_alt: "A clipboard holding a list of rows, each with a spanner and a green tick, beside a spanner and a brass tap"
 title: Build a business list by category and area
@@ -62,6 +63,8 @@ curl -i -H "x-api-key: DEMO-API-KEY" -G 'https://api.overturemapsapi.com/places'
 Pagination-Count: 69
 ```
 
+The demo key searches 2 km at most, whatever `radius` you send, so 69 is the count for 2 km. With your own key the same request covers the full 10 km and finds more.
+
 Add `has_contact=phone` to count only the places you can ring. It takes `phone`, `website`, `email` and `social`, comma-separated, and matches a place that has any of them.
 
 ## Step 3: page through it and save a CSV
@@ -121,7 +124,7 @@ with open("plumbers-london.csv", "w", newline="", encoding="utf-8") as f:
 print(f"{len(rows)} of {total} places saved")
 ```
 
-Run against the demo key on 24 November 2026, this saved 67 places with these columns:
+Run against the demo key on 24 November 2026, this saved 67 places (the demo key stops at 2 km) with these columns:
 
 ```
 id,name,category,address,locality,postcode,country,phone,website,confidence,latitude,longitude

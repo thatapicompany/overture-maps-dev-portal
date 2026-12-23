@@ -1,7 +1,8 @@
 ---
-sidebar_position: 1.7
+sidebar_position: 12
 image: /img/cards/send-overture-places-to-google-sheets-with-n8n.jpg
 sidebar_custom_props:
+  job: list
   image: /img/cards/send-overture-places-to-google-sheets-with-n8n.jpg
   image_alt: "A wooden conveyor belt dropping red map pins into the squares of a white grid tray"
 title: Send Overture places to Google Sheets with n8n
@@ -17,7 +18,7 @@ keywords:
 
 This workflow fills a Google Sheet with every business of one kind in an area: every plumber within 10 km of a city centre, say, with phone number and website. It uses four n8n nodes and no code. The same HTTP Request settings work in Make, Zapier and other automation tools.
 
-You need an [API key](https://app.overturemapsapi.com) and an n8n instance. The demo key (`DEMO-API-KEY`) works for a first run near New York, London, Paris or Bondi Beach.
+You need an [API key](https://app.overturemapsapi.com) and an n8n instance. The demo key (`DEMO-API-KEY`) works for a first run near New York, London, Paris or Bondi Beach, though it searches 2 km at most, whatever `radius` you set.
 
 ![The four workflow steps above a sheet of London plumbers with name, postcode, phone, website and coordinates in columns](/img/guides/send-overture-places-to-google-sheets-with-n8n.png)
 
