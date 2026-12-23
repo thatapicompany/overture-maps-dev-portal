@@ -97,7 +97,7 @@ Overture's addresses come from open national and local datasets. On 23 December 
 | Australia | 15,764,215 | 100% |
 | Spain | 15,627,615 | 100% |
 
-There are none for the United Kingdom, India or South Africa, among others. There, the nearest place with an address is often a good stand-in: call [`/places`](../api-endpoints/places) with the same `lat`, `lng` and `limit=1`, and read `addresses`.
+There are none for the United Kingdom, India or South Africa, among others. The nearest business from `/places` isn't a safe stand-in there: a business's listed address can be somewhere else entirely, such as a registered office.
 
 Fields vary by source. Italy, Japan and Taiwan have no `postcode`, for example, and streets are written the way the source writes them, such as `E 42 ST`.
 
