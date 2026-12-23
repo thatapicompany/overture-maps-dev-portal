@@ -79,4 +79,4 @@ You can store what you look up, so a property never has to be fetched twice. The
 
 The data stays open. Buildings are ODbL 1.0, and what you retrieve is yours to keep under [Overture's licences](/terms#data-licences) on any plan.
 
-Need footprints for a whole list of coordinates? [Tell us](/contact) what you are working on.
+Have a spreadsheet of properties? [This guide](/docs/guides/look-up-a-list-of-properties) fills it in with one script. For more than 5,000 a month, [tell us](/contact) what you are working on.

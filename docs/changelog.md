@@ -11,6 +11,10 @@ What's changed in the Overture Maps API and in the Overture data it serves, newe
 
 ---
 
+## 2026-12-24 · Docs: look up a list of properties
+
+- **New guide:** [Look up a list of properties](./guides/look-up-a-list-of-properties). A CSV of coordinates in, and a CSV out with each building's footprint area, height, floors and nearest address.
+
 ## 2026-12-23 · API — Distance on addresses
 
 - **`/addresses` now returns `ext_distance`**, the distance in metres from the point you asked about to each address. Results were already nearest first, so `limit=1` gives the nearest address, and now you can tell how near it is. If you use `includes`, add `ext_distance` to the list to get it.

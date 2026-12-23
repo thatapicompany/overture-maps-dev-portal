@@ -108,7 +108,8 @@ const BUILDS = [
     alt: 'The Empire State Building drawn as a tall red block on a pale map of Midtown Manhattan',
     links: [
       {label: 'Get the building at a coordinate', to: '/docs/guides/get-the-building-footprint-at-a-coordinate'},
-      {label: 'Building footprints API', to: '/building-footprints-api'},
+      {label: 'Look up a list of properties', to: '/docs/guides/look-up-a-list-of-properties'},
+      {label: 'What comes back, and pricing', to: '/building-footprints-api'},
     ],
   },
   {

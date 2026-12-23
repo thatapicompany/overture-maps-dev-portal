@@ -1,5 +1,5 @@
 ---
-sidebar_position: 14
+sidebar_position: 15
 image: /img/cards/map-every-location-of-a-retail-chain.jpg
 sidebar_custom_props:
   job: study

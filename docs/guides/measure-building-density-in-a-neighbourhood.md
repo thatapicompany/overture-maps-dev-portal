@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 4
 image: /img/guides/measure-building-density-in-a-neighbourhood.jpg
 sidebar_custom_props:
   job: property

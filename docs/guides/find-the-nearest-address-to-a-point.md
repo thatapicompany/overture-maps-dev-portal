@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 3
 image: /img/cards/find-the-nearest-address-to-a-point.jpg
 sidebar_custom_props:
   job: property

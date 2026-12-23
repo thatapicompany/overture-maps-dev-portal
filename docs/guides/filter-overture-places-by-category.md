@@ -1,5 +1,5 @@
 ---
-sidebar_position: 7
+sidebar_position: 8
 image: /img/cards/filter-overture-places-by-category.jpg
 sidebar_custom_props:
   job: product

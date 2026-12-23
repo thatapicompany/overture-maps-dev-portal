@@ -6,7 +6,7 @@ sidebar_custom_props:
   image: /img/cards/get-the-building-footprint-at-a-coordinate.jpg
   image_alt: "The Empire State Building drawn as a tall red block on a pale map of Midtown Manhattan"
 title: Get the building footprint and address at a coordinate
-description: Look up the Overture building footprint, height, floors and nearest address for any latitude and longitude with two API calls. For roofing, solar, insurance and property tools.
+description: Look up the building footprint, its area in square feet, height, floors and nearest address for any latitude and longitude with two API calls. For roofing, solar, insurance and property tools.
 keywords:
   - building footprint api
   - building footprint by lat lng
@@ -17,7 +17,7 @@ keywords:
 
 # Get the building footprint and address at a coordinate
 
-Property tools often start from one point: a customer's address, a pin on a map, a row in a spreadsheet. From that point you want the outline of the building, how tall it is, and the address on record. This guide does it with two requests.
+Property tools often start from one point: a customer's address, a pin on a map, a row in a spreadsheet. From that point you want the outline and area of the building, how tall it is, and the address on record. This guide does it with two requests.
 
 It suits roofing and solar estimates, insurance and lending checks, delivery and field-service apps, and anything else that needs to know what is built at a location.
 
@@ -72,8 +72,8 @@ const building = features.find((feature) => contains(feature.geometry, point));
 console.log(features.length, 'buildings nearby');
 console.log(building ? { id: building.id ?? building.properties.id, ...pick(building.properties) } : 'No footprint contains this point');
 
-function pick({ names, class: use, height, num_floors, roof_shape }) {
-  return { name: names?.primary ?? null, class: use, height, num_floors, roof_shape };
+function pick({ names, class: use, height, num_floors, ext_footprint_area_sqft: area_sqft }) {
+  return { name: names?.primary ?? null, class: use, height, num_floors, area_sqft };
 }
 ```
 
@@ -87,7 +87,7 @@ Run on 24 November 2026 with the demo key:
   class: 'office',
   height: 443.2,
   num_floors: 102,
-  roof_shape: null
+  area_sqft: 82802
 }
 ```
 
@@ -110,7 +110,7 @@ For the address on its own, and which countries have addresses, see [Find the ne
 
 ## What you can work out from it
 
-- **Footprint area.** Project the polygon to a local metric projection and take its area. For a pitched roof the true surface is larger than the footprint, so apply your own pitch factor.
+- **Footprint area.** `ext_footprint_area_sqft` and `ext_footprint_area_m2` are on every building: 82,802 sq ft for the Empire State Building. For a pitched roof the true surface is larger than the footprint, so apply your own pitch factor.
 - **Height and floors.** `height` is in metres. `num_floors` is present where a source supplies it.
 - **Roof and facade.** `roof_shape`, `roof_material` and `facade_material` are present where a source supplies them.
 - **A stable key.** The `id` is the building's GERS ID, which Overture keeps stable across releases. Store it against your own record.
@@ -119,7 +119,7 @@ For the address on its own, and which countries have addresses, see [Find the ne
 
 Every building has a footprint. The other properties depend on the sources behind it: within 450 m of St Paul's Cathedral in London, 68 of 376 buildings have a `height` and 217 have `num_floors` (see the [buildings page](../api-endpoints/buildings#whats-in-the-properties)). Footprints come from several sources, listed in each building's `sources`, and vary in precision, so check a sample in your area before quoting from them. Address coverage follows the open address datasets Overture draws on, which are strong in some countries and absent in others.
 
-Each lookup here is two requests. `includes=height,num_floors,class` trims the building response to the properties you use.
+Each lookup here is two requests. To run it over a spreadsheet, see [Look up a list of properties](./look-up-a-list-of-properties). `includes=height,num_floors,class,ext_footprint_area_sqft` trims the building response to the properties you use.
 
 ## Licence
 

@@ -27,7 +27,7 @@ export default function BusinessListings(): JSX.Element {
             your own code.
           </p>
 
-          <ListPicker />
+          <ListPicker showPrice />
 
           <Heading as="h2">Lists people build</Heading>
           <ul className={styles.cards}>
