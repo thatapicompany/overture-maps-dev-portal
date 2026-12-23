@@ -13,7 +13,7 @@ What's changed in the Overture Maps API and in the Overture data it serves, newe
 
 ## 2026-12-23 · API — Store pages, store numbers and branch names
 
-- **Three new fields for branches of chains.** `/places` and `/places/buildings` now return `ext_store_url`, the chain's own page for the location, `ext_store_ref`, its store number, and `ext_branch`, its branch name. About 1.5 million places have a store page and 2.3 million a store reference. They're on every plan with no parameter needed, and absent when not known. Like opening hours, they come from the open All The Places project (CC0), refreshed monthly. See [Store details](./store-details).
+- **Three new fields for branches of chains.** `/places` and `/places/buildings` now return `ext_store_url`, the chain's own page for the location, `ext_store_ref`, its store number, and `ext_branch`, its branch name. About 1.7 million places have a store page and 2.5 million a store reference. They're on every plan with no parameter needed, and absent when not known. Like opening hours, they come from the open All The Places project (CC0), refreshed monthly. See [Store details](./store-details).
 - **Exports from the account app** carry them as `branch`, `store_page` and `store_ref` columns.
 
 ## 2026-12-21 · API — Fewer requests for big areas

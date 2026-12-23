@@ -57,26 +57,26 @@ hours.getNextChange();   // Date of the next opening or closing
 
 ## Coverage
 
-About 1.8 million places worldwide have opening hours (measured 27 November 2026). They are mostly branches of chains: supermarkets, cafes, restaurants, banks, pharmacies, fuel stations and shops. Independent businesses are mostly not covered yet.
+About 1.9 million places worldwide have opening hours (1,868,958, measured 23 December 2026). They are mostly branches of chains: supermarkets, cafes, restaurants, banks, pharmacies, fuel stations and shops. Independent businesses are mostly not covered yet.
 
 Share of open places with a confidence of 0.5 or more that have opening hours:
 
 | Country | Places with hours | Share |
 | --- | --- | --- |
-| United States | 610,432 | 3.8% |
-| France | 141,687 | 4.2% |
-| United Kingdom | 132,795 | 3.4% |
-| Germany | 111,369 | 2.4% |
-| Japan | 84,940 | 3.0% |
-| Poland | 71,809 | 8.3% |
-| Italy | 66,020 | 1.9% |
-| Canada | 49,845 | 3.6% |
-| India | 46,832 | 1.5% |
-| Australia | 40,291 | 3.5% |
-| Spain | 30,948 | 1.3% |
-| South Africa | 26,729 | 5.6% |
+| United States | 628,431 | 3.9% |
+| France | 148,932 | 4.4% |
+| Japan | 134,484 | 4.8% |
+| United Kingdom | 132,185 | 3.4% |
+| Germany | 112,208 | 2.4% |
+| Russia | 102,891 | 16.2% |
+| Poland | 65,739 | 7.6% |
+| Italy | 59,131 | 1.7% |
+| Canada | 50,995 | 3.7% |
+| India | 46,000 | 1.5% |
+| Australia | 41,308 | 3.6% |
+| Spain | 33,728 | 1.4% |
 
-Coverage is far higher for chains. Worldwide, 46% of the places Overture marks with a brand have hours (748,367 of 1,641,896).
+Coverage is far higher for chains. Worldwide, 48% of the places Overture marks with a brand have hours (786,675 of 1,641,896).
 
 To pull only branded places, where hours are most likely, filter with `brand_name` or `brand_wikidata`. See [Map every location of a retail chain](./guides/map-every-location-of-a-retail-chain).
 
@@ -88,7 +88,7 @@ We would rather leave a place without hours than give it the wrong ones. A recor
 
 ## How fresh it is
 
-We refresh the hours once a month, after each Overture release. The source data is collected weekly from the businesses' sites, so a change to a shop's hours can take up to about five weeks to reach the API.
+We refresh the hours once a month, after each Overture release. The source data is collected weekly from the businesses' sites, so a change to a shop's hours usually takes up to about five weeks to reach the API. When a chain's store finder fails to collect for a week or more, we keep that chain's most recent complete week, up to four weeks old, rather than drop its hours. A change can then take up to about two months.
 
 Hours are regular weekly hours. Public holidays and one-off closures are included only where the business publishes them in its regular hours.
 

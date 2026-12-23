@@ -21,7 +21,7 @@ Overture's own quick start covers its Python CLI and DuckDB ([Overture documenta
 - **You query by place, not by file**: what's near a point, every location of a brand, a business looked up by its [name](/docs/guides/match-a-business-by-name). One request, no spatial SQL, no files measured in gigabytes.
 - **The data goes straight into an app or an AI assistant.** Requests come back as JSON or GeoJSON, and the [MCP server](/docs/use-with-ai-tools) lets Claude, ChatGPT and Cursor search places directly.
 - **You don't want to maintain a monthly import.** The API moves to each new Overture release, and the [changelog](/docs/changelog) says what changed for callers.
-- **You want what we add on top of Overture**: brand logos, official websites and parent companies from Wikidata ([enriched data](/docs/enriched-data)), opening hours for about 1.8 million places, mostly chains ([opening hours](/docs/opening-hours)), and filters such as `has_contact` and `operating_status`.
+- **You want what we add on top of Overture**: brand logos, official websites and parent companies from Wikidata ([enriched data](/docs/enriched-data)), opening hours for about 1.9 million places, mostly chains ([opening hours](/docs/opening-hours)), and filters such as `has_contact` and `operating_status`.
 
 ## Just need a list?
 
