@@ -109,7 +109,8 @@ const BUILDS = [
     links: [
       {label: 'Get the building at a coordinate', to: '/docs/guides/get-the-building-footprint-at-a-coordinate'},
       {label: 'Look up a list of properties', to: '/docs/guides/look-up-a-list-of-properties'},
-      {label: 'What comes back, and pricing', to: '/building-footprints-api'},
+      {label: 'For roofing', to: '/roof-area-api'},
+      {label: 'For solar', to: '/solar-building-data-api'},
     ],
   },
   {

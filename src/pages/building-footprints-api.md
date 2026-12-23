@@ -35,7 +35,8 @@ curl -H "x-api-key: DEMO-API-KEY" -G 'https://api.overturemapsapi.com/buildings'
 
 ## What people build with it
 
-- **Roofing and solar estimates.** Start a quote from the building's footprint area before anyone climbs a ladder. Multiply by your pitch factor to get roof area.
+- **[Roofing](/roof-area-api).** Start a quote from the footprint area before anyone climbs a ladder. Try the estimator to see roofing squares.
+- **[Solar](/solar-building-data-api).** Size a system for a lead, or sort a whole portfolio by roof size.
 - **Property and tax reports.** Put footprint area, floors and building class into a cost or depreciation study, with the source of each value.
 - **Insurance and lending.** Attach footprint size, height and floors to a property record.
 - **Fire safety and inspections.** See every building and address on a site, not only the one on the form.

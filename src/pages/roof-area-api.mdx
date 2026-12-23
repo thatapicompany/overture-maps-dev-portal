@@ -1,0 +1,87 @@
+---
+title: "Roof area API: footprint in square feet for any building"
+description: "Get a building's footprint area in square feet from its coordinates, then turn it into roof area and roofing squares. An API for roofing quote forms, estimating software and storm response. Try it on the page."
+image: /img/cards/for-roofing.jpg
+---
+
+import RoofEstimator from '@site/src/components/RoofEstimator';
+
+# Roof area for any building, from its coordinates
+
+Give a homeowner a price range while they are still on your website. Send us a point and get back the building's footprint in square feet. Multiply by the pitch, add waste, and you have squares.
+
+<p>
+  <a className="button button--primary button--lg" href="https://app.overturemapsapi.com">Get a free API key</a>{' '}
+  <a className="button button--secondary button--lg" href="/docs/guides/look-up-a-list-of-properties">Run it on your own list</a>
+</p>
+
+<RoofEstimator trade="roofing" />
+
+## What roofers use it for
+
+- **Instant quote forms.** The customer gives an address, your form shows a price range, and you get the lead.
+- **Sorting leads.** See the size of the job before you send anyone out.
+- **Storm response.** One request lists every building in an area, with its size. In one Sacramento suburb, a circle of 700 metres returned 1,334 buildings.
+- **Estimating software.** Fill in the building size for your users, so nobody traces an outline by hand.
+
+## From footprint to squares
+
+Multiply the footprint by the pitch factor, add your waste, and divide by 100.
+
+| Pitch | Factor | 2,000 sq ft footprint | Squares with 10% waste |
+| --- | --- | --- | --- |
+| Flat | 1.000 | 2,000 sq ft | 22.0 |
+| 4/12 | 1.054 | 2,108 sq ft | 23.2 |
+| 6/12 | 1.118 | 2,236 sq ft | 24.6 |
+| 8/12 | 1.202 | 2,404 sq ft | 26.4 |
+| 10/12 | 1.302 | 2,603 sq ft | 28.6 |
+| 12/12 | 1.414 | 2,828 sq ft | 31.1 |
+
+If you don't know the pitch, ask the customer to choose from low, medium or steep, and show a range.
+
+## What the data has, and what it doesn't
+
+We counted the buildings around a point in 12 US suburbs, from Phoenix to New Jersey, on 24 December 2026: 9,728 buildings in all.
+
+| | Buildings that have it |
+| --- | --- |
+| Outline and footprint area | All 9,728 |
+| Height | 8,279 (85%) |
+| Floor count | 425 (4%) |
+| Roof shape | 185 (2%) |
+
+Ten of the 12 suburbs also had street addresses. The ones we checked near Dallas and Atlanta had none.
+
+So the API gives you the size, and you supply the pitch. It has no ridge, hip or valley lengths, no facets, and nothing on the roof's condition. When you need those to order materials or settle an insurance claim, buy a measurement report or get on the roof. This is for the step before, when you want a fair number quickly for every enquiry.
+
+Two more things to know:
+
+- **Outlines are of buildings, not homes.** A terrace or a duplex can be one outline, and a detached garage is usually its own.
+- **You need coordinates.** The API doesn't turn a typed address into a point, so geocode it first with the service you already use.
+
+## The request
+
+```bash
+curl -H "x-api-key: DEMO-API-KEY" -G 'https://api.overturemapsapi.com/buildings' \
+  -d 'lat=40.6730' -d 'lng=-73.9846' -d 'radius=150' \
+  -d 'includes=height,num_floors,ext_footprint_area_sqft'
+```
+
+You get every building in the circle with its outline. Keep the one your point is inside. The [guide](/docs/guides/get-the-building-footprint-at-a-coordinate) has the code for that, and [a second one](/docs/guides/look-up-a-list-of-properties) does it for a whole spreadsheet.
+
+## What it costs
+
+One request finds a building. A second finds its nearest address, if you want one.
+
+| Properties a month | Footprint only | Footprint and address |
+| --- | --- | --- |
+| Up to 500 | Premium, $25 | Premium, $25 |
+| Up to 1,000 | Premium, $25 | Growth, $50 |
+| Up to 2,000 | Growth, $50 | Growth, $50 |
+| Up to 5,000 | Scale, $100 | Scale, $100 |
+
+That is 5 cents a property or less at the top of each row. The price is the same each month, and you can keep every result. Free gives you 100 requests a month to build and test with. Quoting for a business needs a [paid plan](/pricing). For more than 5,000 properties a month, [talk to us](/contact).
+
+Buildings are open data under ODbL 1.0 and need an OpenStreetMap credit when you show them. See [the data and its licences](/terms#data-licences).
+
+Installing solar too? See [building data for solar](/solar-building-data-api).

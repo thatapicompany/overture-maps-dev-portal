@@ -156,6 +156,8 @@ const config: Config = {
           position: 'left',
           items: [
             {to: '/building-footprints-api', label: 'Look up a property'},
+            {to: '/roof-area-api', label: 'Roofing: roof area'},
+            {to: '/solar-building-data-api', label: 'Solar: roof size and panels'},
             {to: '/poi-data-api', label: 'Places in your product'},
             {to: '/google-places-api-alternative', label: 'Google Places alternative'},
             {to: '/business-listings-api', label: 'Business lists'},
@@ -212,6 +214,8 @@ const config: Config = {
           title: 'Use cases',
           items: [
             {label: 'Look up a property', to: '/building-footprints-api'},
+            {label: 'Roofing', to: '/roof-area-api'},
+            {label: 'Solar', to: '/solar-building-data-api'},
             {label: 'Places in your product', to: '/poi-data-api'},
             {label: 'Google Places alternative', to: '/google-places-api-alternative'},
             {label: 'Business lists', to: '/business-listings-api'},

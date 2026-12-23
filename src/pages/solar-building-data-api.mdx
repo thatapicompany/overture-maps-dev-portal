@@ -1,0 +1,80 @@
+---
+title: "Building data API for solar: roof size from a coordinate"
+description: "Get any building's footprint area, outline and height from its coordinates, then estimate how many panels fit. For solar lead forms, sales tools and screening a whole portfolio of roofs. Try it on the page."
+image: /img/cards/for-solar.jpg
+---
+
+import RoofEstimator from '@site/src/components/RoofEstimator';
+
+# Size up any roof for solar, from its coordinates
+
+Know roughly how big a system could fit before you call the lead back. Send us a point and get back the building's footprint, outline and height. Your own panel and layout figures do the rest.
+
+<p>
+  <a className="button button--primary button--lg" href="https://app.overturemapsapi.com">Get a free API key</a>{' '}
+  <a className="button button--secondary button--lg" href="/docs/guides/look-up-a-list-of-properties">Run it on your own list</a>
+</p>
+
+<RoofEstimator trade="solar" />
+
+## What solar teams use it for
+
+- **Lead forms.** Show a first system size as soon as the customer gives an address.
+- **Qualifying leads.** Put the small roofs and the big ones in different queues before anyone picks up the phone.
+- **Commercial prospecting.** One request lists every building in an area. Sort by footprint and start with the warehouses.
+- **Screening a portfolio.** Turn a spreadsheet of sites into roof sizes [with one script](/docs/guides/look-up-a-list-of-properties).
+- **Drawing the site.** Put the outline and its neighbours on a proposal map, raised to their height where it is known.
+
+## What the data has, and what it doesn't
+
+We counted the buildings around a point in 12 US suburbs, from Phoenix to New Jersey, on 24 December 2026: 9,728 buildings in all.
+
+| | Buildings that have it |
+| --- | --- |
+| Outline and footprint area | All 9,728 |
+| Height | 8,279 (85%) |
+| Floor count | 425 (4%) |
+| Roof shape | 185 (2%) |
+
+Ten of the 12 suburbs also had street addresses. The ones we checked near Dallas and Atlanta had none.
+
+There is no pitch, no direction the roof faces, no shading and no sunshine figure. That makes this the tool for sizing and sorting, not for the final design.
+
+| Step | Use |
+| --- | --- |
+| Is this roof big enough? Which of these 5,000 sites come first? | This API |
+| Which side faces the sun, how much shade is there, where do the panels go? | A solar design tool, a site survey, or [Google's Solar API](https://developers.google.com/maps/documentation/solar/overview) where it has coverage |
+
+Many teams will want both: sort every lead with this, then design only the ones worth designing. What you retrieve here is open data, so you can store it with each lead for as long as you like.
+
+Two more things to know:
+
+- **Outlines are of buildings, not homes.** A terrace or a duplex can be one outline, and a detached garage is usually its own.
+- **You need coordinates.** The API doesn't turn a typed address into a point, so geocode it first with the service you already use.
+
+## The request
+
+```bash
+curl -H "x-api-key: DEMO-API-KEY" -G 'https://api.overturemapsapi.com/buildings' \
+  -d 'lat=40.6730' -d 'lng=-73.9846' -d 'radius=150' \
+  -d 'includes=height,num_floors,ext_footprint_area_sqft'
+```
+
+You get every building in the circle with its outline. Keep the one your point is inside. The [guide](/docs/guides/get-the-building-footprint-at-a-coordinate) has the code for that, and [a second one](/docs/guides/look-up-a-list-of-properties) does it for a whole spreadsheet.
+
+## What it costs
+
+One request finds a building. A second finds its nearest address, if you want one.
+
+| Properties a month | Footprint only | Footprint and address |
+| --- | --- | --- |
+| Up to 500 | Premium, $25 | Premium, $25 |
+| Up to 1,000 | Premium, $25 | Growth, $50 |
+| Up to 2,000 | Growth, $50 | Growth, $50 |
+| Up to 5,000 | Scale, $100 | Scale, $100 |
+
+That is 5 cents a property or less at the top of each row. The price is the same each month, and you can keep every result. Free gives you 100 requests a month to build and test with. Quoting for a business needs a [paid plan](/pricing). For more than 5,000 properties a month, [talk to us](/contact).
+
+Buildings are open data under ODbL 1.0 and need an OpenStreetMap credit when you show them. See [the data and its licences](/terms#data-licences).
+
+Roofing as well? See [roof area for roofers](/roof-area-api).
