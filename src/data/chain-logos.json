@@ -1,0 +1,186 @@
+{
+  "advance-auto-parts": {
+    "file": "advance-auto-parts.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:AAP_Logo_STK_2C.svg"
+  },
+  "arbys": {
+    "file": "arbys.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Arby%27s_logo.svg"
+  },
+  "autozone": {
+    "file": "autozone.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_of_AutoZone.png"
+  },
+  "baskin-robbins": {
+    "file": "baskin-robbins.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Baskin-Robbins_logo_2022.svg"
+  },
+  "best-buy": {
+    "file": "best-buy.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Best_Buy_logo_2018.svg"
+  },
+  "burger-king": {
+    "file": "burger-king.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Burger_King_2020.svg"
+  },
+  "carls-jr": {
+    "file": "carls-jr.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Carl%27s_Jr_logo.svg"
+  },
+  "chick-fil-a": {
+    "file": "chick-fil-a.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chick-fil-A_Logo.svg"
+  },
+  "costco": {
+    "file": "costco.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_logo_2010-10-26.svg"
+  },
+  "crumbl": {
+    "file": "crumbl.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Crumbl.png"
+  },
+  "dollar-general": {
+    "file": "dollar-general.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dollar_General_logo.svg"
+  },
+  "dollar-tree": {
+    "file": "dollar-tree.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dollar_Tree_logo.svg"
+  },
+  "dominos": {
+    "file": "dominos.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Domino%27s_2025.svg"
+  },
+  "dunkin": {
+    "file": "dunkin.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dunkin%27_2022.svg"
+  },
+  "firehouse-subs": {
+    "file": "firehouse-subs.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Firehosue_Subs_Logo_2024.png"
+  },
+  "five-guys": {
+    "file": "five-guys.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Five_Guys_logo.svg"
+  },
+  "hardees": {
+    "file": "hardees.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hardee_brand_logo.svg"
+  },
+  "home-depot": {
+    "file": "home-depot.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Home_Depot_logo.svg"
+  },
+  "homegoods": {
+    "file": "homegoods.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Homegoods_logo.png"
+  },
+  "in-n-out-burger": {
+    "file": "in-n-out-burger.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:InNOut_2021_logo.svg"
+  },
+  "jimmy-johns": {
+    "file": "jimmy-johns.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jimmy_Johns_logo.svg"
+  },
+  "kfc": {
+    "file": "kfc.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:KFC_2026_(wordmark).svg"
+  },
+  "kohls": {
+    "file": "kohls.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kohl%27s_logo.svg"
+  },
+  "marshalls": {
+    "file": "marshalls.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Marshalls_Logo.svg"
+  },
+  "mcdonalds": {
+    "file": "mcdonalds.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:McDonald%27s_with_slogan_2020.svg"
+  },
+  "old-navy": {
+    "file": "old-navy.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Navy_Logo.svg"
+  },
+  "oreilly-auto-parts": {
+    "file": "oreilly-auto-parts.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:O%27Reilly_Auto_Parts_Logo.svg"
+  },
+  "panera-bread": {
+    "file": "panera-bread.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Panera_Bread_wordmark.svg"
+  },
+  "papa-johns": {
+    "file": "papa-johns.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Papa_Johns_logo.svg"
+  },
+  "petco": {
+    "file": "petco.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Petco_Logo.svg"
+  },
+  "petsmart": {
+    "file": "petsmart.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:PetSmart.svg"
+  },
+  "publix": {
+    "file": "publix.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Publix_Logo.svg"
+  },
+  "ross": {
+    "file": "ross.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ross_Stores_logo.svg"
+  },
+  "sams-club": {
+    "file": "sams-club.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sam%27s_Club_logo_2026.svg"
+  },
+  "smoothie-king": {
+    "file": "smoothie-king.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Smoothie_King_logo.svg"
+  },
+  "sonic": {
+    "file": "sonic.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:SONIC_New_Logo_2020.svg"
+  },
+  "starbucks": {
+    "file": "starbucks.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Starbucks_coffee_wordmark.png"
+  },
+  "subway": {
+    "file": "subway.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Subway_2016_logo.svg"
+  },
+  "target": {
+    "file": "target.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Target_logo.svg"
+  },
+  "tj-maxx": {
+    "file": "tj-maxx.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_Logo.svg"
+  },
+  "tropical-smoothie-cafe": {
+    "file": "tropical-smoothie-cafe.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tropical_Smoothie_Cafe_logo.svg"
+  },
+  "ulta-beauty": {
+    "file": "ulta-beauty.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ulta_Beauty_logo.svg"
+  },
+  "walgreens": {
+    "file": "walgreens.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Walgreens_2020_primary_logo.svg"
+  },
+  "walmart": {
+    "file": "walmart.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Walmart_logo_(2025).svg"
+  },
+  "wendys": {
+    "file": "wendys.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wendy%27s_logo_2012.svg"
+  },
+  "whataburger": {
+    "file": "whataburger.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Whataburger_logo.svg"
+  }
+}

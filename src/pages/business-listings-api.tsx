@@ -4,6 +4,7 @@ import Heading from '@theme/Heading';
 import CodeBlock from '@theme/CodeBlock';
 
 import {APP_URL, CATEGORY_LISTS} from '@site/src/data/category-lists';
+import {CHAIN_LIST_USD} from '@site/src/data/chain-lists';
 import ListPicker from '@site/src/components/ListPage/Picker';
 import styles from '@site/src/components/ListPage/styles.module.css';
 
@@ -44,6 +45,15 @@ export default function BusinessListings(): JSX.Element {
             These are a few of the categories Overture has. Any of them works the same way: browse
             the full set in the <Link to="/explorer">Explorer</Link>, or ask the API for the categories
             in a country with <Link to="/docs/api-endpoints/places-categories">/places/categories</Link>.
+          </p>
+
+          <Heading as="h2">Store lists for US chains</Heading>
+          <p>
+            Every list above comes from Overture. For big US chains we also build{' '}
+            <Link to="/lists/chains">store lists from the chains&apos; own store finders</Link>, such as{' '}
+            <Link to="/lists/chains/walmart">Walmart</Link>, <Link to="/lists/chains/starbucks">Starbucks</Link>,{' '}
+            <Link to="/lists/chains/mcdonalds">McDonald&apos;s</Link> and <Link to="/lists/chains/target">Target</Link>.
+            They cost US${CHAIN_LIST_USD} each, come as Excel and CSV, and don&apos;t need an account.
           </p>
 
           <Heading as="h2">Without writing code</Heading>
