@@ -43,7 +43,7 @@ const PLANS: Plan[] = [
     name: 'Premium',
     price: '$25',
     period: '/month',
-    tagline: 'For a commercial product getting started.',
+    tagline: 'For a commercial product getting started, or up to 500 property lookups.',
     features: [
       '1,000 requests a month',
       'Keeps working up to 1,200, then refused until the 1st',
@@ -59,7 +59,7 @@ const PLANS: Plan[] = [
     name: 'Growth',
     price: '$50',
     period: '/month',
-    tagline: 'For a product with steady daily use.',
+    tagline: 'For steady daily use, or up to 2,000 property lookups.',
     features: [
       '4,000 requests a month',
       'Keeps working up to 4,800, then refused until the 1st',
