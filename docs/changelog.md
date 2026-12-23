@@ -11,6 +11,11 @@ What's changed in the Overture Maps API and in the Overture data it serves, newe
 
 ---
 
+## 2026-12-23 · API — Distance on addresses
+
+- **`/addresses` now returns `ext_distance`**, the distance in metres from the point you asked about to each address. Results were already nearest first, so `limit=1` gives the nearest address, and now you can tell how near it is. If you use `includes`, add `ext_distance` to the list to get it.
+- **New guide:** [Find the nearest address to a point](./guides/find-the-nearest-address-to-a-point), with coverage by country.
+
 ## 2026-12-23 · API — Store pages, store numbers and branch names
 
 - **Three new fields for branches of chains.** `/places` and `/places/buildings` now return `ext_store_url`, the chain's own page for the location, `ext_store_ref`, its store number, and `ext_branch`, its branch name. About 1.7 million places have a store page and 2.5 million a store reference. They're on every plan with no parameter needed, and absent when not known. Like opening hours, they come from the open All The Places project (CC0), refreshed monthly. See [Store details](./store-details).

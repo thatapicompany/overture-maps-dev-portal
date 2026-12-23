@@ -99,6 +99,8 @@ curl -H "x-api-key: DEMO-API-KEY" -G 'https://api.overturemapsapi.com/addresses'
 { "number": "2", "street": "W 34 ST", "postcode": "10118", "country": "US", "address_levels": ["NY"] }
 ```
 
+For the address on its own, and which countries have addresses, see [Find the nearest address to a point](./find-the-nearest-address-to-a-point).
+
 ## What you can work out from it
 
 - **Footprint area.** Project the polygon to a local metric projection and take its area. For a pitched roof the true surface is larger than the footprint, so apply your own pitch factor.

@@ -12,7 +12,7 @@ Consult the [Open API documentation](/reference) for the full list of query para
 
 ### By Latitude / Longitude / Radius
 
-`lat`, `lng`, `radius` — address points near a location, ordered by distance:
+`lat`, `lng`, `radius` — address points near a location, nearest first, each with its distance from your point in metres in `ext_distance`:
 
 ```bash
 curl -H "x-api-key: DEMO-API-KEY" -X GET -G 'https://api.overturemapsapi.com/addresses' \
@@ -24,16 +24,17 @@ Example response:
 ```json
 [
   {
-    "id": "90abd8ae-ed7f-41fd-b083-374ff701b2ce",
-    "geometry": { "type": "Point", "coordinates": [-74.0059, 40.7127] },
+    "id": "a518dcf5-5857-4ca9-8019-5cf3933e42e8",
+    "geometry": { "type": "Point", "coordinates": [-74.0063046, 40.7129115] },
     "properties": {
       "number": "254",
       "street": "BROADWAY",
       "unit": null,
       "postcode": "10007",
       "country": "US",
-      "address_levels": ["NY", "New York"],
-      "sources": [{ "dataset": "OpenAddresses/NY/NYC Open Data" }]
+      "address_levels": ["NY"],
+      "sources": [{ "dataset": "us/ny/city_of_new_york" }],
+      "ext_distance": 28.51
     }
   }
 ]
@@ -41,13 +42,13 @@ Example response:
 
 ### Other Parameters
 
-- `limit` — maximum number of results (default 25000)
-- `format` — `json` (default) or `geojson`
+- `limit` — maximum number of results (default 100, up to 25,000)
+- `format` — `json` (default), `geojson` or `csv`
 - `includes` — comma-separated list of property fields to keep, for lighter responses
 
 ## Use Cases
 
-- Reverse lookup: "what addresses are at/near this point?"
+- Reverse lookup: "what addresses are at/near this point?" See [Find the nearest address to a point](../guides/find-the-nearest-address-to-a-point), which also has coverage by country
 - Address density and delivery-area analysis
 - Validating or enriching your own address data against open sources
 
