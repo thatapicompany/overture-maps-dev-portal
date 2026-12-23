@@ -43,24 +43,24 @@ curl -H "x-api-key: DEMO-API-KEY" -G 'https://api.overturemapsapi.com/places' \
 
 ## Coverage
 
-Measured on 23 December 2026, on Overture release `2026-12-16.0`, over open places with a confidence of 0.5 or more. Worldwide, 1,455,187 places have a store page, 2,284,322 a store reference and 983,822 a branch name.
+Measured on 23 December 2026 on the live data, over open places with a confidence of 0.5 or more. Worldwide, 1,705,452 places have a store page, 2,531,583 a store reference and 1,081,773 a branch name.
 
 | Country | Store page | Store reference | Branch name |
 | --- | --- | --- | --- |
-| United States | 510,061 (2.8%) | 546,741 (3.0%) | 203,550 (1.1%) |
-| Japan | 236,798 (6.5%) | 359,881 (9.9%) | 176,152 (4.8%) |
-| United Kingdom | 146,163 (3.4%) | 145,222 (3.4%) | 75,631 (1.8%) |
-| France | 126,470 (3.2%) | 121,145 (3.1%) | 95,582 (2.4%) |
-| Germany | 56,884 (1.0%) | 107,285 (1.9%) | 25,031 (0.4%) |
-| Canada | 34,497 (2.0%) | 57,858 (3.3%) | 17,246 (1.0%) |
-| Poland | 32,981 (3.5%) | 86,019 (9.2%) | 10,544 (1.1%) |
-| Australia | 29,952 (2.3%) | 51,836 (3.9%) | 22,765 (1.7%) |
-| Italy | 26,532 (0.7%) | 62,344 (1.6%) | 34,768 (0.9%) |
-| India | 24,283 (0.7%) | 48,898 (1.4%) | 34,574 (1.0%) |
-| Spain | 22,839 (0.9%) | 43,326 (1.7%) | 21,198 (0.8%) |
-| South Africa | 20,700 (4.2%) | 39,563 (8.1%) | 34,992 (7.2%) |
+| United States | 637,217 (4.0%) | 668,986 (4.2%) | 230,696 (1.4%) |
+| Japan | 233,804 (8.4%) | 364,276 (13.0%) | 170,391 (6.1%) |
+| United Kingdom | 169,646 (4.3%) | 155,420 (4.0%) | 86,637 (2.2%) |
+| France | 143,489 (4.3%) | 131,997 (3.9%) | 109,864 (3.3%) |
+| Germany | 79,549 (1.7%) | 131,216 (2.8%) | 29,783 (0.6%) |
+| India | 49,987 (1.6%) | 53,474 (1.7%) | 56,854 (1.8%) |
+| Canada | 41,095 (3.0%) | 64,776 (4.7%) | 19,076 (1.4%) |
+| Poland | 34,417 (4.0%) | 90,497 (10.5%) | 11,361 (1.3%) |
+| Australia | 33,841 (3.0%) | 59,828 (5.2%) | 27,780 (2.4%) |
+| Italy | 28,254 (0.8%) | 78,030 (2.2%) | 44,293 (1.3%) |
+| Spain | 24,220 (1.0%) | 45,289 (1.9%) | 23,114 (1.0%) |
+| South Africa | 21,094 (4.5%) | 42,357 (9.0%) | 37,481 (7.9%) |
 
-They come from chains' store finders, so coverage is far higher for places Overture marks with a brand: 37% of branded places have a store page (626,597 of 1,696,742) and 72% a store reference (1,219,150). To pull only branded places, filter with `brand_name` or `brand_wikidata`. See [Map every location of a retail chain](./guides/map-every-location-of-a-retail-chain).
+They come from chains' store finders, so coverage is far higher for places Overture marks with a brand: 42% of branded places have a store page (695,586 of 1,641,896) and 78% a store reference (1,288,539). To pull only branded places, filter with `brand_name` or `brand_wikidata`. See [Map every location of a retail chain](./guides/map-every-location-of-a-retail-chain).
 
 ## Where the data comes from
 
@@ -79,7 +79,7 @@ We would rather leave a field empty than fill it with the wrong value, so we lea
 
 ## How fresh it is
 
-We refresh these fields once a month, after each Overture release, from the latest weekly All The Places collection.
+We refresh these fields once a month, after each Overture release, from the last four weekly All The Places collections. Each chain's details come from its most recent complete week, so a week when a chain's store finder fails to collect doesn't remove it.
 
 ## Credit
 

@@ -93,7 +93,7 @@ Places with known opening hours return them in `ext_opening_hours`, a string in 
 "ext_opening_hours": "Mo-Sa 09:00-20:00; Su 11:00-17:00"
 ```
 
-About 1.8 million places have hours, mostly branches of chains. See [Opening hours](../opening-hours) for the format, coverage by country and the source.
+About 1.9 million places have hours, mostly branches of chains. See [Opening hours](../opening-hours) for the format, coverage by country and the source.
 
 ### Store page, store number and branch name
 
@@ -105,7 +105,7 @@ Branches of chains can also carry the chain's own page for the location in `ext_
 "ext_branch": "Hanover Street"
 ```
 
-About 1.5 million places have a store page and 2.3 million a store reference, all of them branches of chains. See [Store details](../store-details) for coverage and the source.
+About 1.7 million places have a store page and 2.5 million a store reference, all of them branches of chains. See [Store details](../store-details) for coverage and the source.
 
 ### Contact details (websites, phones, emails, socials)
 

@@ -312,7 +312,7 @@ const ADDS = [
     title: 'Opening hours',
     text: (
       <>
-        Hours for about 1.8 million places, mostly chains, on every plan.{' '}
+        Hours for about 1.9 million places, mostly chains, on every plan.{' '}
         <Link to="/docs/opening-hours">Coverage</Link>
       </>
     ),
