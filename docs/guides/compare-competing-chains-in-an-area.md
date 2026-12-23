@@ -1,7 +1,8 @@
 ---
-sidebar_position: 9
+sidebar_position: 15
 image: /img/cards/compare-competing-chains-in-an-area.jpg
 sidebar_custom_props:
+  job: study
   image: /img/cards/compare-competing-chains-in-an-area.jpg
   image_alt: "Plain coffee cups in red, navy, teal and cream facing each other across a chessboard"
 title: Compare competing chains in an area

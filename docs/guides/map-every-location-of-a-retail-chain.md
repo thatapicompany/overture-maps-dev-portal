@@ -1,7 +1,8 @@
 ---
-sidebar_position: 2
+sidebar_position: 14
 image: /img/cards/map-every-location-of-a-retail-chain.jpg
 sidebar_custom_props:
+  job: study
   image: /img/cards/map-every-location-of-a-retail-chain.jpg
   image_alt: "Dozens of identical shops with blue and white awnings spread across orange hills"
 title: Map every location of a retail chain

@@ -45,13 +45,17 @@ There are no reviews, ratings or photos. If you need those, [join each place to 
 - **Flat pricing.** Plans are a fixed monthly price for a number of requests, and one request can return up to 25,000 places. See [pricing](/pricing).
 - **No lock-in.** The API is [open source](https://github.com/thatapicompany/overture-maps-api) and runs on your own Google Cloud account if you prefer.
 
-## Common uses
+## In your product
 
-- [Business lists by category and country](/business-listings-api), as a CSV or through the API
-- [A "what's near me" feature](/docs/guides/build-a-whats-near-me-feature)
-- [A local business directory](/docs/guides/build-a-local-business-directory)
-- [Every location of a retail chain](/docs/guides/map-every-location-of-a-retail-chain)
-- [A profile of a neighbourhood](/docs/guides/profile-a-neighbourhood)
-- [Places inside an AI assistant](/docs/use-with-ai-tools), through the MCP server or the OpenAPI spec
+- **Let users pick a real business.** [Type-ahead search](/docs/api-endpoints/places) on `name_prefix`, nearest first, or [match a name you already hold](/docs/guides/match-a-business-by-name).
+- **Show what is around them.** [A "what's near me" feature](/docs/guides/build-a-whats-near-me-feature), with category chips and walking distances.
+- **Fill a directory or marketplace.** [A local business directory](/docs/guides/build-a-local-business-directory), with contact details where Overture has them.
+- **Work inside an AI assistant.** [The MCP server or the OpenAPI spec](/docs/use-with-ai-tools).
+
+Moving from Google Places? [See what carries over and what doesn't](/google-places-api-alternative). Only need a file? [Download a business list](/business-listings-api).
+
+## Pricing and licence
+
+Build and test on the Free plan. When your product goes live for a business, Premium is $25 a month for 1,000 requests, Growth $50 for 4,000 and Scale $100 for 10,000. Results are yours to store, so a repeat search needn't be a new request. See [pricing](/pricing), or [talk to us](/contact) about many countries, bulk files or an invoice.
 
 Overture publishes a new release every month, and the [changelog](/docs/changelog) records what changed in each.

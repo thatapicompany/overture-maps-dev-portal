@@ -1,7 +1,8 @@
 ---
-sidebar_position: 8
+sidebar_position: 9
 image: /img/cards/geofence-places-with-overture-boundaries.jpg
 sidebar_custom_props:
+  job: product
   image: /img/cards/geofence-places-with-overture-boundaries.jpg
   image_alt: "A white picket fence zigzagging between orange land with orange shops and blue land with blue shops"
 title: Geofence places with Overture boundaries

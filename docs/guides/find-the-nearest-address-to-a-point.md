@@ -1,7 +1,8 @@
 ---
-sidebar_position: 1.62
+sidebar_position: 2
 image: /img/cards/find-the-nearest-address-to-a-point.jpg
 sidebar_custom_props:
+  job: property
   image: /img/cards/find-the-nearest-address-to-a-point.jpg
   image_alt: "A large red map pin on the pavement beside a red front door, lit by a porch lamp at dusk"
 title: Find the nearest address to a point (reverse geocoding)

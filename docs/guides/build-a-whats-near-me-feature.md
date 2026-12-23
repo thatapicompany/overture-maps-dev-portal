@@ -1,7 +1,8 @@
 ---
-sidebar_position: 3
+sidebar_position: 5
 image: /img/cards/build-a-whats-near-me-feature.jpg
 sidebar_custom_props:
+  job: product
   image: /img/cards/build-a-whats-near-me-feature.jpg
   image_alt: "A giant phone showing a map pin, standing in beach sand among a cafe, an ice cream cart and a surf shack"
 title: Build a "what's near me" feature

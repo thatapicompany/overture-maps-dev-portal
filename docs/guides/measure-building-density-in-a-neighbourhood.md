@@ -1,7 +1,8 @@
 ---
-sidebar_position: 1.65
+sidebar_position: 3
 image: /img/guides/measure-building-density-in-a-neighbourhood.jpg
 sidebar_custom_props:
+  job: property
   image: /img/guides/measure-building-density-in-a-neighbourhood.jpg
   image_alt: "Four round model city districts, from a cluster of towers to a low-rise beach suburb"
 title: Measure how built-up a neighbourhood is

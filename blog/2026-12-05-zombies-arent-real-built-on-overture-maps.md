@@ -9,7 +9,7 @@ image_alt: "Bondi Beach as a dark game map, with a bright green outbreak spreadi
 
 [Zombies Aren't Real](https://store.steampowered.com/app/5185890/Zombies_Arent_Real/) puts you in charge of the military response to a zombie outbreak in a real city. You get a top-down view of the streets, a budget and some time to plan, then the infection starts to spread and your score is the share of civilians still alive at the end. The indie studio Jogamedev released it in Early Access on Steam on 13 November 2026, and the part we keep coming back to is Free Play: type a town or a postal code, and the game builds a playable map of it.
 
-Those maps come almost entirely from Overture Maps. Jogamedev publishes the program that makes them, so we read it to see which Overture data a game like this needs, then rebuilt the idea on the Overture Maps API. The image above is Bondi Beach in Sydney, made from four API calls, with an outbreak just back from the beach.
+Those maps come almost entirely from Overture Maps. Jogamedev publishes the program that makes them, so we read it to see which Overture data a game like this needs, then rebuilt the idea on the Overture Maps API. The map below is Bondi Beach in Sydney, made from four API calls, with an outbreak just back from the beach.
 
 <!-- truncate -->
 

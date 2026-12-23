@@ -102,18 +102,8 @@ function HomepageHeader() {
 // The three jobs people pay for, each with the guides that show how.
 const BUILDS = [
   {
-    title: 'Places in your app',
-    text: 'Find places around a point by category, brand or name, with brand logos, opening hours and contact details where Overture has them.',
-    image: '/img/cards/build-a-whats-near-me-feature.jpg',
-    alt: 'A giant phone showing a map pin, standing in beach sand among a cafe, an ice cream cart and a surf shack',
-    links: [
-      {label: 'Match a business by name', to: '/docs/guides/match-a-business-by-name'},
-      {label: 'Compare competing chains', to: '/docs/guides/compare-competing-chains-in-an-area'},
-    ],
-  },
-  {
-    title: 'Building and address at a point',
-    text: 'The footprint, height, floors and nearest address for any latitude and longitude. For roofing, solar, estimating and insurance quoting.',
+    title: 'Look up a property',
+    text: 'The footprint area in square feet, outline, height, floors and nearest address for any latitude and longitude. For roofing, solar, estimating, inspections and insurance.',
     image: '/img/cards/get-the-building-footprint-at-a-coordinate.jpg',
     alt: 'The Empire State Building drawn as a tall red block on a pale map of Midtown Manhattan',
     links: [
@@ -122,7 +112,17 @@ const BUILDS = [
     ],
   },
   {
-    title: 'Business lists',
+    title: 'Put places in your product',
+    text: 'Find places around a point by category, brand or name, with brand logos, opening hours and contact details where Overture has them.',
+    image: '/img/cards/build-a-whats-near-me-feature.jpg',
+    alt: 'A giant phone showing a map pin, standing in beach sand among a cafe, an ice cream cart and a surf shack',
+    links: [
+      {label: 'Match a business by name', to: '/docs/guides/match-a-business-by-name'},
+      {label: 'Moving from Google Places', to: '/google-places-api-alternative'},
+    ],
+  },
+  {
+    title: 'Get a business list',
     text: 'Every business of one kind in a country or area, as a CSV with phone, website and email where Overture has them. Check the count and a free sample first.',
     image: '/img/cards/build-a-business-list-by-category.jpg',
     alt: 'A clipboard holding a list of rows, each with a spanner and a green tick, beside a spanner and a brass tap',

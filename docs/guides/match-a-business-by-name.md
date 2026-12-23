@@ -1,7 +1,8 @@
 ---
-sidebar_position: 1.55
+sidebar_position: 4
 image: /img/cards/match-a-business-by-name.jpg
 sidebar_custom_props:
+  job: product
   image: /img/cards/match-a-business-by-name.jpg
   image_alt: "Two jigsaw pieces about to join, one carrying a small shop and the other a map pin"
 title: Match a business name to an Overture place

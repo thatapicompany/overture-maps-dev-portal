@@ -1,7 +1,8 @@
 ---
-sidebar_position: 4
+sidebar_position: 16
 image: /img/cards/profile-a-neighbourhood.jpg
 sidebar_custom_props:
+  job: study
   image: /img/cards/profile-a-neighbourhood.jpg
   image_alt: "A slice of layer cake with coloured layers and a miniature neighbourhood on top"
 title: Profile a neighbourhood with Overture places data
