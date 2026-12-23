@@ -3,6 +3,8 @@ slug: enriched-place-data
 title: Enriched Place Data
 authors: [adenforshaw]
 tags: [places, pois, enriched, osm]
+image: /img/cards/enriched-place-data.jpg
+image_alt: "A red map pin in a flower pot, growing a clock, cutlery, a star and a telephone on its stems"
 ---
 
 
@@ -11,6 +13,8 @@ tags: [places, pois, enriched, osm]
 When we first launched [Overture Maps API](https://www.overturemapsapi.com), our goal was simple: make the power of the [Overture Maps Foundation](https://overturemaps.org) datasets easily accessible to developers through a modern API. The project started as an open-source codebase that anyone could deploy to Cloud Run with a free GCP account and some starter credits. That approach has been a success — developers around the world are now using the API to power location-based apps, retail search, analytics, and more.
 
 But for many customers, the question quickly became: *what comes next?*
+
+<!-- truncate -->
 
 ## Why Enriched Data?
 

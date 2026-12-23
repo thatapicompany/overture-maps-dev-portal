@@ -1,7 +1,9 @@
 ---
 sidebar_position: 1.65
+image: /img/guides/measure-building-density-in-a-neighbourhood.jpg
 sidebar_custom_props:
   image: /img/guides/measure-building-density-in-a-neighbourhood.jpg
+  image_alt: "Four round model city districts, from a cluster of towers to a low-rise beach suburb"
 title: Measure how built-up a neighbourhood is
 description: Pull every Overture building footprint around a point and work out building count, built-up coverage, typical footprint size, heights and floors. Worked example comparing Midtown Manhattan, the City of London, Le Marais and Bondi Beach.
 keywords:

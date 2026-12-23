@@ -1,7 +1,9 @@
 ---
 sidebar_position: 1.6
+image: /img/cards/get-the-building-footprint-at-a-coordinate.jpg
 sidebar_custom_props:
-  image: /img/guides/get-the-building-footprint-at-a-coordinate.png
+  image: /img/cards/get-the-building-footprint-at-a-coordinate.jpg
+  image_alt: "The Empire State Building drawn as a tall red block on a pale map of Midtown Manhattan"
 title: Get the building footprint and address at a coordinate
 description: Look up the Overture building footprint, height, floors and nearest address for any latitude and longitude with two API calls. For roofing, solar, insurance and property tools.
 keywords:
@@ -17,6 +19,10 @@ keywords:
 Property tools often start from one point: a customer's address, a pin on a map, a row in a spreadsheet. From that point you want the outline of the building, how tall it is, and the address on record. This guide does it with two requests.
 
 It suits roofing and solar estimates, insurance and lending checks, delivery and field-service apps, and anything else that needs to know what is built at a location.
+
+![The Empire State Building's footprint raised to its height in red on a map of Midtown Manhattan, with a panel giving its class, height, floors and nearest address](/img/guides/get-the-building-footprint-at-a-coordinate.png)
+
+<sub>What the two requests return for a point on the Empire State Building, with its footprint drawn to height. Map: OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors.</sub>
 
 ## Step 1: fetch the buildings round the point
 

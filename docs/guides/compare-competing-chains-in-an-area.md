@@ -1,7 +1,9 @@
 ---
 sidebar_position: 9
+image: /img/cards/compare-competing-chains-in-an-area.jpg
 sidebar_custom_props:
-  image: /img/guides/compare-competing-chains-in-an-area.png
+  image: /img/cards/compare-competing-chains-in-an-area.jpg
+  image_alt: "Plain coffee cups in red, navy, teal and cream facing each other across a chessboard"
 title: Compare competing chains in an area
 description: Use the Overture Maps API to see which chains compete in a category around any point, count each brand's locations, work out share of outlets and how close each one sits to a rival. Worked example with coffee chains around St Paul's in London.
 keywords:

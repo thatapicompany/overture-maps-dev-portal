@@ -2,6 +2,8 @@
 title: "New in the API: Places Taxonomy, Operating Status, and Division Admin Levels"
 authors: [adenforshaw]
 tags: [endpoints, places, divisions]
+image: /img/cards/places-taxonomy.jpg
+image_alt: "A tree with a coffee cup, a loaf, scissors, a book and a bicycle at the ends of its branches"
 ---
 
 Overture's 2026 schema releases brought a wave of useful new properties, and they're all live in the API today: a **hierarchical places taxonomy** you can filter by, an **operating status** on every place, **admin levels** on divisions, and **per-source licence info** across every theme. Everything is additive — your existing integrations keep working without touching a line of code.

@@ -4,13 +4,14 @@ description: "The Overture Maps API now returns opening hours for about 1.8 mill
 authors: [adenforshaw]
 tags: [places, endpoints]
 image: /img/blog/opening-hours.jpg
+image_alt: "Five shopfronts on a street map, three of them with a clock above"
 ---
 
 Overture places don't carry opening hours. It's the first thing people ask us for, so we've added them. From today, `/places` returns **`ext_opening_hours`** for about 1.8 million places worldwide, on every plan, with no extra parameter.
 
-![Five shopfronts on a street map: a cafe, a bakery, a pharmacy, a supermarket and a bank. Three have a clock above them, and one clock glows to show the shop is open](/img/blog/opening-hours.jpg)
+<!-- truncate -->
 
-<!--truncate-->
+![Five shopfronts on a street map: a cafe, a bakery, a pharmacy, a supermarket and a bank. Three have a clock above them, and one clock glows to show the shop is open](/img/blog/opening-hours.jpg)
 
 ## What it looks like
 

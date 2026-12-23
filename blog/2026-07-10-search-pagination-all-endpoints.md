@@ -2,6 +2,8 @@
 title: "Search Pagination Is Live on Every Endpoint"
 authors: [adenforshaw]
 tags: [endpoints, places, divisions]
+image: /img/cards/search-pagination.jpg
+image_alt: "A thick ring-bound book of map pages fanned open"
 ---
 
 You can now **page through search results** on every search endpoint — places, buildings, addresses, base, transportation and divisions — with a total match count on every response. No response format changes, no new SDK needed: add one parameter, read three headers.

@@ -2,6 +2,8 @@
 title: Securing Your Overture Maps API Keys with Domain Locking
 authors: [adenforshaw]
 tags: [security, api-keys, domain-locking, portal]
+image: /img/cards/domain-locking.jpg
+image_alt: "A large brass padlock and key on a gate, with a small town behind the bars"
 ---
 
 We are excited to introduce **API Key Domain Locking** for the Overture Maps API! 

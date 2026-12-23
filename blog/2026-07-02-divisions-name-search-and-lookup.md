@@ -2,6 +2,8 @@
 title: "Divisions API Upgrade: Search by Name, Filter by Viewport, Fetch by ID"
 authors: [adenforshaw]
 tags: [endpoints, divisions]
+image: /img/cards/divisions-name-search.jpg
+image_alt: "Four boxes from large to small, holding mountains, farmland, a town and a single house"
 ---
 
 The `/divisions` endpoint just got its biggest upgrade yet. You can now **search administrative areas by name** — countries, regions, counties, cities, neighborhoods — **filter by subtype and map viewport**, and **fetch any division's full polygon by ID**. Searches cover all 1M+ Overture division areas worldwide and typically return in well under a second, making them fast enough to power a live search box.

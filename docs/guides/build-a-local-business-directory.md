@@ -1,7 +1,9 @@
 ---
 sidebar_position: 1
+image: /img/cards/build-a-local-business-directory.jpg
 sidebar_custom_props:
-  image: /img/guides/build-a-local-business-directory.png
+  image: /img/cards/build-a-local-business-directory.jpg
+  image_alt: "An open pop-up book with a bakery, a florist and a cafe standing up from its pages"
 ---
 
 # Build a local business directory
@@ -9,6 +11,10 @@ sidebar_custom_props:
 A common use of the Overture Maps API is to build a **local business discovery or directory product**: find the businesses in a place, sort them by category, and enrich them with contact details so users (or your own pipeline) can reach out or verify them.
 
 This guide walks through that end to end. The running example builds a directory of **bakeries in France**, but every step works for any country and category — swap `country` and `categories` for your own.
+
+![Map of Montmartre in Paris with 96 bakeries inside a dashed 1 km circle, beside a list of six with their addresses and websites](/img/guides/build-a-local-business-directory.png)
+
+<sub>The same steps run on one neighbourhood: 96 bakeries with a website or social link within 1 km of Montmartre, from live `/places` responses. Map: OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors.</sub>
 
 ## What you'll build
 

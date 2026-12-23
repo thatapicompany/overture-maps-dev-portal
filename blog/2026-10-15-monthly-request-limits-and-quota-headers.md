@@ -3,14 +3,15 @@ title: "Monthly Request Limits and the X-Quota Headers"
 description: Every Overture Maps API plan now has a monthly request allowance, enforced in the API. How the allowance, warning and limit work, the X-Quota response headers, what counts as a request, and which queries need a paid plan.
 authors: [adenforshaw]
 tags: [endpoints, thatapicompany]
-image: /img/blog/monthly-request-limits.png
+image: /img/cards/monthly-request-limits.jpg
+image_alt: "A large gauge with green, amber and red sections, its needle in the amber"
 ---
 
 Every Overture Maps API plan now includes a monthly allowance of requests, and the API itself keeps count. You'll see your usage on every response, get a warning before anything is refused, and only successful requests count. Here's how it works and how to handle it in your code.
 
-![The monthly request allowance, the warning zone and the 429 limit, with the X-Quota headers that track them](/img/blog/monthly-request-limits.png)
+<!-- truncate -->
 
-<!--truncate-->
+![The monthly request allowance, the warning zone and the 429 limit, with the X-Quota headers that track them](/img/blog/monthly-request-limits.png)
 
 ## Why we count requests
 

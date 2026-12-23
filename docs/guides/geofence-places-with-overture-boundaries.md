@@ -1,7 +1,9 @@
 ---
 sidebar_position: 8
+image: /img/cards/geofence-places-with-overture-boundaries.jpg
 sidebar_custom_props:
-  image: /img/guides/geofence-places-with-overture-boundaries.png
+  image: /img/cards/geofence-places-with-overture-boundaries.jpg
+  image_alt: "A white picket fence zigzagging between orange land with orange shops and blue land with blue shops"
 title: Geofence places with Overture boundaries
 description: Find out which city, borough or neighbourhood a place sits in using Overture Maps division polygons from the API. Name lookup, boundary fetch, point-in-polygon in TypeScript, and what happens right on the line. Worked example at the Paris and Saint-Ouen border.
 keywords:

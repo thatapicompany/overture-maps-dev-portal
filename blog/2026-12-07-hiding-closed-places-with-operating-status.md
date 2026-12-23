@@ -4,18 +4,19 @@ description: "Overture's October and November releases added operating status to
 authors: [adenforshaw]
 tags: [places, endpoints]
 keywords: [overture maps operating status, overture closed places, permanently_closed, overture places api, operating_status filter]
-image: /img/guides/hiding-closed-places-with-operating-status.png
+image: /img/cards/hiding-closed-places.jpg
+image_alt: "A crane lifting a grey, shuttered shop out from between two open ones"
 ---
 
 Overture's last two releases changed how many places tell you whether they're still trading. October's release raised operating status coverage from 23.74% to 32.54% of places, and November's left about 30.3 million of Overture's 90.3 million places with a status. That makes the `operating_status` field worth a second look, and the `operating_status=open` filter worth using with care.
 
 This post measures it on one busy search: every food and drink place within 500 m of Oxford Circus in London.
 
+<!-- truncate -->
+
 ![Map of central London around Oxford Circus with a dashed 500 metre circle. Inside it, 429 green dots for open places, 504 grey dots for places with no status and 44 red dots for places marked permanently closed](/img/guides/hiding-closed-places-with-operating-status.png)
 
 <sub>Every `/places` result for `taxonomy=food_and_drink` within 500 m of Oxford Circus, fetched with the demo key on 7 December 2026. Map: OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors.</sub>
-
-<!-- truncate -->
 
 ## What changed upstream
 
