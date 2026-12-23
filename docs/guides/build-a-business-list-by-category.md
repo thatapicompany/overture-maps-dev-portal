@@ -20,7 +20,7 @@ If you would rather not write code, the [account app](https://app.overturemapsap
 
 ## What you get
 
-One row per business with its name, category, address, coordinates and Overture's confidence score, plus `phones`, `websites`, `emails` and `socials` where Overture has them. Branches of chains often carry [opening hours](../opening-hours) in `ext_opening_hours` too. It is the business's public listing. There are no named contacts or reviews.
+One row per business with its name, category, address, coordinates and Overture's confidence score, plus `phones`, `websites`, `emails` and `socials` where Overture has them. Branches of chains often carry [opening hours](../opening-hours) in `ext_opening_hours` too. They can also carry the chain's own page for the branch, its store number and its branch name, in `ext_store_url`, `ext_store_ref` and `ext_branch` ([store details](../store-details)). It is the business's public listing. There are no named contacts or reviews.
 
 ## Step 1: find the category
 
