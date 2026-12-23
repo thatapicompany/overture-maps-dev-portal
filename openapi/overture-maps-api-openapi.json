@@ -3058,6 +3058,19 @@
             "type": "string",
             "example": "Mo-Sa 09:00-20:00; Su 11:00-17:00",
             "description": "Opening hours in OpenStreetMap opening_hours syntax, as published by the business. Absent when not known. Source: All The Places (alltheplaces.xyz). Licence: CC0-1.0."
+          },
+          "ext_store_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "The business's own page for this location. Source: All The Places (alltheplaces.xyz). Licence: CC0-1.0."
+          },
+          "ext_store_ref": {
+            "type": "string",
+            "description": "The business's own reference for this location, such as a store number. Source: All The Places (alltheplaces.xyz). Licence: CC0-1.0."
+          },
+          "ext_branch": {
+            "type": "string",
+            "description": "The branch or location name the business uses, separate from the brand name. Source: All The Places (alltheplaces.xyz). Licence: CC0-1.0."
           }
         },
         "required": [
