@@ -204,7 +204,7 @@ Need more than that, or a one-off file for a large portfolio? [Tell us about it]
 
 `area_sqft` is the ground the building covers. It is a starting point for these, not the finished figure:
 
-- **Roof area.** Multiply by a pitch factor. A flat roof is 1.0, and a 6 in 12 pitch is about 1.12.
+- **Roof area.** Multiply by a pitch factor. A flat roof is 1.0, and a 6 in 12 pitch is about 1.12. The [roofing](/roof-area-api) and [solar](/solar-building-data-api) pages have an estimator and a table of factors.
 - **Floor area.** Multiply by `floors` where it is known. This overstates buildings that narrow as they rise.
 
 Footprints come from several open sources and vary in precision. Compare a few you know before you quote from them.

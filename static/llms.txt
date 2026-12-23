@@ -92,6 +92,8 @@ Downloading Overture's GeoParquet files instead, and when each fits: https://www
 ## Use cases
 
 - Look up a property: footprint area, height, floors and nearest address for any coordinate, with the cost per property: https://www.overturemapsapi.com/building-footprints-api
+- Roof area for roofers: footprint to roofing squares by pitch, instant quote forms, storm response, with an estimator and measured data coverage (no pitch, facets or ridge lengths in the data): https://www.overturemapsapi.com/roof-area-api
+- Building data for solar: roof size to panels and kW, lead qualification, portfolio screening (no roof direction, shading or sunshine in the data): https://www.overturemapsapi.com/solar-building-data-api
 - Put places in your product: POI data API overview: https://www.overturemapsapi.com/poi-data-api
 - Business lists by category and country, as CSV downloads or through the API: https://www.overturemapsapi.com/business-listings-api
 - How it compares with the Google Places API (no reviews, ratings or photos; opening hours for chains only; open data you can store): https://www.overturemapsapi.com/google-places-api-alternative
