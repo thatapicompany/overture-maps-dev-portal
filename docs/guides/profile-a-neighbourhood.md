@@ -1,5 +1,5 @@
 ---
-sidebar_position: 16
+sidebar_position: 17
 image: /img/cards/profile-a-neighbourhood.jpg
 sidebar_custom_props:
   job: study

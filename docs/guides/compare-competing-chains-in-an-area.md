@@ -1,5 +1,5 @@
 ---
-sidebar_position: 15
+sidebar_position: 16
 image: /img/cards/compare-competing-chains-in-an-area.jpg
 sidebar_custom_props:
   job: study

@@ -1,5 +1,5 @@
 ---
-sidebar_position: 8
+sidebar_position: 9
 image: /img/cards/choose-a-min-confidence-for-overture-places.jpg
 sidebar_custom_props:
   job: product

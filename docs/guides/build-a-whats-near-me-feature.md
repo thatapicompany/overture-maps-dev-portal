@@ -1,5 +1,5 @@
 ---
-sidebar_position: 5
+sidebar_position: 6
 image: /img/cards/build-a-whats-near-me-feature.jpg
 sidebar_custom_props:
   job: product
