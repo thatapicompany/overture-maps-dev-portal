@@ -95,6 +95,18 @@ Places with known opening hours return them in `ext_opening_hours`, a string in 
 
 About 1.8 million places have hours, mostly branches of chains. See [Opening hours](../opening-hours) for the format, coverage by country and the source.
 
+### Store page, store number and branch name
+
+Branches of chains can also carry the chain's own page for the location in `ext_store_url`, its store number in `ext_store_ref` and its branch name in `ext_branch`. Like opening hours, they need no parameter, are on every plan and are absent when not known.
+
+```json
+"ext_store_url": "https://www.ryman.co.uk/storefinder/ryman-hanover-street/",
+"ext_store_ref": "1005",
+"ext_branch": "Hanover Street"
+```
+
+About 1.5 million places have a store page and 2.3 million a store reference, all of them branches of chains. See [Store details](../store-details) for coverage and the source.
+
 ### Contact details (websites, phones, emails, socials)
 
 Every place returns its contact details **by default** — no special parameter is required:
