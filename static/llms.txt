@@ -61,6 +61,7 @@ Downloading Overture's GeoParquet files instead, and when each fits: https://www
 - Build a business list by category and area (CSV, lead lists): https://www.overturemapsapi.com/docs/guides/build-a-business-list-by-category.md
 - Match a business name to an Overture place (look up a known business by name and rough location; legal suffixes and punctuation ignored): https://www.overturemapsapi.com/docs/guides/match-a-business-by-name.md
 - Get the building footprint and address at a coordinate: https://www.overturemapsapi.com/docs/guides/get-the-building-footprint-at-a-coordinate.md
+- Find the nearest address to a point (reverse geocoding: latitude and longitude to street address, with distance and coverage by country): https://www.overturemapsapi.com/docs/guides/find-the-nearest-address-to-a-point.md
 - Measure how built-up a neighbourhood is (building count, built-up coverage, footprint size, heights and floors for any radius): https://www.overturemapsapi.com/docs/guides/measure-building-density-in-a-neighbourhood.md
 - Send Overture places to Google Sheets with n8n: https://www.overturemapsapi.com/docs/guides/send-overture-places-to-google-sheets-with-n8n.md
 - Build a local business directory: https://www.overturemapsapi.com/docs/guides/build-a-local-business-directory.md
