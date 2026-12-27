@@ -237,7 +237,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9465
+    "overture_id": 0.9391
    },
    "sample_rows": 100,
    "preview": [
@@ -585,12 +585,12 @@
     "city": 1,
     "state": 1,
     "zip": 1,
-    "phone": 0.0004,
+    "phone": 0.0007,
     "opening_hours": 1,
     "store_page": 0,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8393
+    "overture_id": 0.826
    },
    "sample_rows": 100,
    "preview": [
@@ -622,7 +622,7 @@
      "store_page": null,
      "latitude": 30.39017,
      "longitude": -86.477461,
-     "overture_id": "97e7b368-c163-4835-b200-5e8eeb1e395b"
+     "overture_id": null
     },
     {
      "chain": "Aldi",
@@ -978,7 +978,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.2722
+    "overture_id": 0.2747
    },
    "sample_rows": 100,
    "preview": [
@@ -1381,7 +1381,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9659
+    "overture_id": 0.9662
    },
    "sample_rows": 100,
    "preview": [
@@ -1754,7 +1754,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9144
+    "overture_id": 0.9168
    },
    "sample_rows": 100,
    "preview": [
@@ -2157,7 +2157,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9496
+    "overture_id": 0.9561
    },
    "sample_rows": 93,
    "preview": [
@@ -2174,7 +2174,7 @@
      "store_page": "https://stores.bestbuy.com/ak/anchorage/1200-n-muldoon-rd-1760.html",
      "latitude": 61.225576,
      "longitude": -149.746312,
-     "overture_id": "3badb4f1-71b3-4baa-83ef-a53ff84ce60b"
+     "overture_id": "13489ba0-a5cd-408c-a4c4-19a865238061"
     },
     {
      "chain": "Best Buy",
@@ -2415,12 +2415,12 @@
     "city": 1,
     "state": 1,
     "zip": 1,
-    "phone": 0.8947,
+    "phone": 0.9055,
     "opening_hours": 0,
     "store_page": 0,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8947
+    "overture_id": 0.9055
    },
    "sample_rows": 83,
    "preview": [
@@ -2507,12 +2507,12 @@
      "city": "Winston-Salem",
      "state": "NC",
      "zip": "27103",
-     "phone": null,
+     "phone": "(336) 765-1983",
      "opening_hours": null,
      "store_page": null,
      "latitude": 36.070031,
      "longitude": -80.304586,
-     "overture_id": null
+     "overture_id": "e74b5a8a-8b37-4464-9bdb-cff4d3a49502"
     },
     {
      "chain": "Bojangles",
@@ -2818,7 +2818,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9525
+    "overture_id": 0.9558
    },
    "sample_rows": 100,
    "preview": [
@@ -3041,7 +3041,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9551
+    "overture_id": 0.9561
    },
    "sample_rows": 93,
    "preview": [
@@ -3429,12 +3429,12 @@
     "city": 1,
     "state": 1,
     "zip": 1,
-    "phone": 0.9819,
+    "phone": 0.9825,
     "opening_hours": 0.9587,
     "store_page": 0.9997,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8642
+    "overture_id": 0.8763
    },
    "sample_rows": 100,
    "preview": [
@@ -3827,7 +3827,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9484
+    "overture_id": 0.9697
    },
    "sample_rows": 100,
    "preview": [
@@ -4215,7 +4215,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8323
+    "overture_id": 0.875
    },
    "sample_rows": 65,
    "preview": [
@@ -4322,7 +4322,7 @@
      "store_page": "https://www.costco.com/warehouse-locations/central-point-or-1287.html",
      "latitude": 42.374526,
      "longitude": -122.887037,
-     "overture_id": null
+     "overture_id": "cef97492-f783-4af7-af85-60039c3f1261"
     },
     {
      "chain": "Costco",
@@ -4613,7 +4613,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.4567
+    "overture_id": 0.4517
    },
    "sample_rows": 99,
    "preview": [
@@ -4675,7 +4675,7 @@
      "store_page": "https://crumblcookies.com/inavon",
      "latitude": 39.763649,
      "longitude": -86.365863,
-     "overture_id": "7d33e395-ccc1-4219-bea3-d5bf188f6e40"
+     "overture_id": null
     },
     {
      "chain": "Crumbl",
@@ -5001,12 +5001,12 @@
     "city": 1,
     "state": 1,
     "zip": 1,
-    "phone": 0.9957,
+    "phone": 0.9966,
     "opening_hours": 0,
     "store_page": 0.9995,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9552
+    "overture_id": 0.9547
    },
    "sample_rows": 100,
    "preview": [
@@ -5787,7 +5787,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9128
+    "overture_id": 0.9176
    },
    "sample_rows": 100,
    "preview": [
@@ -6190,7 +6190,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.931
+    "overture_id": 0.935
    },
    "sample_rows": 100,
    "preview": [
@@ -6568,12 +6568,12 @@
     "city": 1,
     "state": 1,
     "zip": 1,
-    "phone": 0.9243,
+    "phone": 0.924,
     "opening_hours": 0.9018,
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8881
+    "overture_id": 0.8972
    },
    "sample_rows": 100,
    "preview": [
@@ -6966,7 +6966,7 @@
     "store_page": 0.9993,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9396
+    "overture_id": 0.9404
    },
    "sample_rows": 100,
    "preview": [
@@ -7339,7 +7339,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8782
+    "overture_id": 0.8844
    },
    "sample_rows": 100,
    "preview": [
@@ -7732,12 +7732,12 @@
     "city": 1,
     "state": 1,
     "zip": 1,
-    "phone": 0.9249,
+    "phone": 0.9289,
     "opening_hours": 0.992,
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9508
+    "overture_id": 0.9568
    },
    "sample_rows": 100,
    "preview": [
@@ -7829,7 +7829,7 @@
      "store_page": "https://restaurants.fiveguys.com/1902-rt-35",
      "latitude": 40.158982,
      "longitude": -74.051977,
-     "overture_id": "1e51457e-884e-4e00-97ee-9e93cea66665"
+     "overture_id": "7ea05a0a-3e87-4d0a-866c-58f7d7da2d72"
     },
     {
      "chain": "Five Guys",
@@ -8040,7 +8040,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9296
+    "overture_id": 0.931
    },
    "sample_rows": 100,
    "preview": [
@@ -8443,7 +8443,7 @@
     "store_page": 0,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9282
+    "overture_id": 0.9302
    },
    "sample_rows": 100,
    "preview": [
@@ -8826,7 +8826,7 @@
     "store_page": 0,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.62
+    "overture_id": 0.6253
    },
    "sample_rows": 94,
    "preview": [
@@ -9019,12 +9019,12 @@
     "city": 1,
     "state": 1,
     "zip": 1,
-    "phone": 0,
+    "phone": 0.0045,
     "opening_hours": 0,
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9643
+    "overture_id": 0.9665
    },
    "sample_rows": 44,
    "preview": [
@@ -9402,7 +9402,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.936
+    "overture_id": 0.9402
    },
    "sample_rows": 100,
    "preview": [
@@ -10198,7 +10198,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.892
+    "overture_id": 0.8981
    },
    "sample_rows": 100,
    "preview": [
@@ -10511,12 +10511,12 @@
     "city": 1,
     "state": 1,
     "zip": 1,
-    "phone": 0.6727,
+    "phone": 0.6694,
     "opening_hours": 0.9992,
     "store_page": 0,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.7444
+    "overture_id": 0.7362
    },
    "sample_rows": 100,
    "preview": [
@@ -10573,7 +10573,7 @@
      "city": "New Haven",
      "state": "IN",
      "zip": "46774",
-     "phone": null,
+     "phone": "(260) 660-1222",
      "opening_hours": "Mon-Thu 11:00-23:00; Fri 11:00-24:00; Sat 00:00-00:00,11:00-24:00; Sun 00:00-00:00,11:00-23:00",
      "store_page": null,
      "latitude": 41.066521,
@@ -10909,7 +10909,7 @@
     "store_page": 0,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.6185
+    "overture_id": 0.6135
    },
    "sample_rows": 100,
    "preview": [
@@ -11312,7 +11312,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9843
+    "overture_id": 0.9857
    },
    "sample_rows": 100,
    "preview": [
@@ -11710,7 +11710,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.7493
+    "overture_id": 0.7502
    },
    "sample_rows": 100,
    "preview": [
@@ -12098,7 +12098,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9583
+    "overture_id": 0.9611
    },
    "sample_rows": 100,
    "preview": [
@@ -12496,7 +12496,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.0561
+    "overture_id": 0.0617
    },
    "sample_rows": 100,
    "preview": [
@@ -12543,7 +12543,7 @@
      "store_page": "https://www.pandaexpress.com/locations/ca/san-carlos/3985",
      "latitude": 37.500011,
      "longitude": -122.250404,
-     "overture_id": null
+     "overture_id": "1c90790a-e4e1-484b-8841-5bd7b344fc0a"
     },
     {
      "chain": "Panda Express",
@@ -12889,7 +12889,7 @@
     "store_page": 0.9964,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9526
+    "overture_id": 0.9544
    },
    "sample_rows": 100,
    "preview": [
@@ -13287,7 +13287,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8842
+    "overture_id": 0.8738
    },
    "sample_rows": 100,
    "preview": [
@@ -13690,7 +13690,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9847
+    "overture_id": 0.984
    },
    "sample_rows": 100,
    "preview": [
@@ -14093,7 +14093,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.4934
+    "overture_id": 0.4948
    },
    "sample_rows": 100,
    "preview": [
@@ -14486,7 +14486,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8664
+    "overture_id": 0.8687
    },
    "sample_rows": 100,
    "preview": [
@@ -14674,7 +14674,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8986
+    "overture_id": 0.9102
    },
    "sample_rows": 100,
    "preview": [
@@ -15052,7 +15052,7 @@
     "store_page": 0,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.84
+    "overture_id": 0.8505
    },
    "sample_rows": 100,
    "preview": [
@@ -15420,7 +15420,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8473
+    "overture_id": 0.9379
    },
    "sample_rows": 59,
    "preview": [
@@ -15527,7 +15527,7 @@
      "store_page": "https://www.samsclub.com/club/4847",
      "latitude": 40.308872,
      "longitude": -79.591662,
-     "overture_id": null
+     "overture_id": "f5b157a0-181d-4051-89bf-83cec066d403"
     },
     {
      "chain": "Sam's Club",
@@ -15723,12 +15723,12 @@
     "city": 1,
     "state": 1,
     "zip": 0.9969,
-    "phone": 0.7955,
+    "phone": 0.7986,
     "opening_hours": 0.9174,
     "store_page": 0,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8946
+    "overture_id": 0.9917
    },
    "sample_rows": 96,
    "preview": [
@@ -15745,7 +15745,7 @@
      "store_page": null,
      "latitude": 34.277687,
      "longitude": -86.209573,
-     "overture_id": "af20182e-4702-402a-9ed9-a94df3174c08"
+     "overture_id": "72253e41-1488-4e9f-b734-1628d7d15818"
     },
     {
      "chain": "Scooter's Coffee",
@@ -16071,7 +16071,7 @@
     "store_page": 0.9946,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8872
+    "overture_id": 0.8926
    },
    "sample_rows": 100,
    "preview": [
@@ -16454,7 +16454,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9624
+    "overture_id": 0.9643
    },
    "sample_rows": 100,
    "preview": [
@@ -16471,7 +16471,7 @@
      "store_page": "https://www.sonicdrivein.com/locations/us/ak/anchorage/1137-huffman-road/store-6818/",
      "latitude": 61.109051,
      "longitude": -149.860826,
-     "overture_id": null
+     "overture_id": "2c9166cf-48f9-464d-8da1-0063bf937101"
     },
     {
      "chain": "Sonic",
@@ -16852,12 +16852,12 @@
     "city": 1,
     "state": 1,
     "zip": 1,
-    "phone": 0.9738,
+    "phone": 0.9744,
     "opening_hours": 0.9904,
     "store_page": 0,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.7421
+    "overture_id": 0.7547
    },
    "sample_rows": 100,
    "preview": [
@@ -17255,12 +17255,12 @@
     "city": 1,
     "state": 1,
     "zip": 1,
-    "phone": 0.7,
+    "phone": 0.6889,
     "opening_hours": 0,
     "store_page": 0,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.7225
+    "overture_id": 0.7125
    },
    "sample_rows": 100,
    "preview": [
@@ -17337,7 +17337,7 @@
      "store_page": null,
      "latitude": 42.4904,
      "longitude": -83.1291,
-     "overture_id": "7ac70768-6aa7-4698-a139-ef314d48e572"
+     "overture_id": "127efa54-43b4-48ec-aaa5-9138332e3524"
     },
     {
      "chain": "Subway",
@@ -17663,7 +17663,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8899
+    "overture_id": 0.8945
    },
    "sample_rows": 100,
    "preview": [
@@ -18066,7 +18066,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9359
+    "overture_id": 0.9349
    },
    "sample_rows": 100,
    "preview": [
@@ -18464,7 +18464,7 @@
     "store_page": 0,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.2601
+    "overture_id": 0.2625
    },
    "sample_rows": 100,
    "preview": [
@@ -18832,12 +18832,12 @@
     "city": 1,
     "state": 1,
     "zip": 1,
-    "phone": 0.984,
+    "phone": 0.9846,
     "opening_hours": 0.9945,
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9307
+    "overture_id": 0.9444
    },
    "sample_rows": 100,
    "preview": [
@@ -19235,7 +19235,7 @@
     "store_page": 0.9994,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8702
+    "overture_id": 0.8882
    },
    "sample_rows": 100,
    "preview": [
@@ -19638,7 +19638,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.0282
+    "overture_id": 0.0335
    },
    "sample_rows": 100,
    "preview": [
@@ -19767,7 +19767,7 @@
   {
    "slug": "walmart",
    "name": "Walmart",
-   "stores": 4432,
+   "stores": 4517,
    "checked": "2026-12-05",
    "published": 4614,
    "published_source": "Walmart unit counts, 30 Apr 2026",
@@ -19775,17 +19775,17 @@
     {
      "code": "TX",
      "name": "Texas",
-     "stores": 499
+     "stores": 503
     },
     {
      "code": "FL",
      "name": "Florida",
-     "stores": 340
+     "stores": 342
     },
     {
      "code": "CA",
      "name": "California",
-     "stores": 235
+     "stores": 258
     },
     {
      "code": "NC",
@@ -19800,12 +19800,12 @@
     {
      "code": "IL",
      "name": "Illinois",
-     "stores": 144
+     "stores": 151
     },
     {
      "code": "OH",
      "name": "Ohio",
-     "stores": 139
+     "stores": 142
     },
     {
      "code": "TN",
@@ -19813,14 +19813,14 @@
      "stores": 136
     },
     {
+     "code": "MO",
+     "name": "Missouri",
+     "stores": 134
+    },
+    {
      "code": "VA",
      "name": "Virginia",
      "stores": 133
-    },
-    {
-     "code": "MO",
-     "name": "Missouri",
-     "stores": 131
     },
     {
      "code": "PA",
@@ -19835,12 +19835,12 @@
     {
      "code": "LA",
      "name": "Louisiana",
-     "stores": 121
+     "stores": 123
     },
     {
      "code": "OK",
      "name": "Oklahoma",
-     "stores": 116
+     "stores": 117
     },
     {
      "code": "AR",
@@ -19853,28 +19853,33 @@
      "stores": 112
     },
     {
+     "code": "IN",
+     "name": "Indiana",
+     "stores": 109
+    },
+    {
      "code": "SC",
      "name": "South Carolina",
      "stores": 109
     },
     {
-     "code": "IN",
-     "name": "Indiana",
-     "stores": 107
-    },
-    {
      "code": "NY",
      "name": "New York",
-     "stores": 96
+     "stores": 95
     },
     {
      "code": "MI",
      "name": "Michigan",
-     "stores": 92
+     "stores": 93
     },
     {
      "code": "KY",
      "name": "Kentucky",
+     "stores": 91
+    },
+    {
+     "code": "CO",
+     "name": "Colorado",
      "stores": 87
     },
     {
@@ -19883,14 +19888,9 @@
      "stores": 87
     },
     {
-     "code": "CO",
-     "name": "Colorado",
-     "stores": 82
-    },
-    {
      "code": "MS",
      "name": "Mississippi",
-     "stores": 77
+     "stores": 78
     },
     {
      "code": "KS",
@@ -19903,19 +19903,19 @@
      "stores": 66
     },
     {
-     "code": "NJ",
-     "name": "New Jersey",
-     "stores": 60
-    },
-    {
      "code": "WA",
      "name": "Washington",
-     "stores": 60
+     "stores": 62
     },
     {
      "code": "IA",
      "name": "Iowa",
-     "stores": 59
+     "stores": 60
+    },
+    {
+     "code": "NJ",
+     "name": "New Jersey",
+     "stores": 60
     },
     {
      "code": "UT",
@@ -19925,27 +19925,32 @@
     {
      "code": "MA",
      "name": "Massachusetts",
-     "stores": 43
-    },
-    {
-     "code": "MD",
-     "name": "Maryland",
-     "stores": 42
+     "stores": 47
     },
     {
      "code": "NM",
      "name": "New Mexico",
-     "stores": 42
+     "stores": 44
+    },
+    {
+     "code": "MD",
+     "name": "Maryland",
+     "stores": 43
     },
     {
      "code": "NE",
      "name": "Nebraska",
-     "stores": 41
+     "stores": 42
     },
     {
      "code": "NV",
      "name": "Nevada",
-     "stores": 40
+     "stores": 41
+    },
+    {
+     "code": "OR",
+     "name": "Oregon",
+     "stores": 41
     },
     {
      "code": "WV",
@@ -19953,14 +19958,9 @@
      "stores": 38
     },
     {
-     "code": "OR",
-     "name": "Oregon",
-     "stores": 36
-    },
-    {
      "code": "CT",
      "name": "Connecticut",
-     "stores": 26
+     "stores": 30
     },
     {
      "code": "ID",
@@ -19970,12 +19970,12 @@
     {
      "code": "NH",
      "name": "New Hampshire",
-     "stores": 24
+     "stores": 25
     },
     {
      "code": "ME",
      "name": "Maine",
-     "stores": 21
+     "stores": 22
     },
     {
      "code": "SD",
@@ -19998,29 +19998,29 @@
      "stores": 12
     },
     {
+     "code": "AK",
+     "name": "Alaska",
+     "stores": 9
+    },
+    {
      "code": "DE",
      "name": "Delaware",
      "stores": 9
     },
     {
-     "code": "AK",
-     "name": "Alaska",
+     "code": "HI",
+     "name": "Hawaii",
      "stores": 8
     },
     {
      "code": "RI",
      "name": "Rhode Island",
-     "stores": 7
+     "stores": 8
     },
     {
      "code": "VT",
      "name": "Vermont",
      "stores": 6
-    },
-    {
-     "code": "HI",
-     "name": "Hawaii",
-     "stores": 5
     },
     {
      "code": "DC",
@@ -20036,12 +20036,12 @@
     "city": 1,
     "state": 1,
     "zip": 1,
-    "phone": 0.8795,
-    "opening_hours": 0.9075,
+    "phone": 0.8884,
+    "opening_hours": 0.8904,
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8852
+    "overture_id": 0.9021
    },
    "sample_rows": 100,
    "preview": [
@@ -20062,108 +20062,108 @@
     },
     {
      "chain": "Walmart",
-     "store_name": "Roseville Lead Hill Blvd Supercenter",
-     "store_number": "4202",
-     "street": "1400 Lead Hill Blvd",
-     "city": "Roseville",
-     "state": "CA",
-     "zip": "95661",
-     "phone": "(916) 724-0012",
-     "opening_hours": "Mon-Sun 06:00-23:00",
-     "store_page": "https://www.walmart.com/store/4202-roseville-ca",
-     "latitude": 38.747175,
-     "longitude": -121.256975,
-     "overture_id": "5335a12b-5db7-428a-89b7-ee6091d4a52d"
-    },
-    {
-     "chain": "Walmart",
-     "store_name": "Alpharetta Atlanta Hwy Supercenter",
-     "store_number": "4436",
-     "street": "5455 Atlanta Hwy",
-     "city": "Alpharetta",
-     "state": "GA",
-     "zip": "30004",
-     "phone": "(770) 475-4101",
-     "opening_hours": "Mon-Sun 06:00-23:00",
-     "store_page": "https://www.walmart.com/store/4436-alpharetta-ga",
-     "latitude": 34.150315,
-     "longitude": -84.249366,
-     "overture_id": "c1d2850f-abce-43dc-806b-fe88387a5460"
-    },
-    {
-     "chain": "Walmart",
-     "store_name": "Fort Scott Supercenter",
-     "store_number": "39",
-     "street": "2500 S Main St",
-     "city": "Fort Scott",
-     "state": "KS",
-     "zip": "66701",
-     "phone": "(620) 223-2867",
-     "opening_hours": "Mon-Sun 06:00-23:00",
-     "store_page": "https://www.walmart.com/store/39-fort-scott-ks",
-     "latitude": 37.807935,
-     "longitude": -94.708803,
-     "overture_id": "d903c111-d04e-47d5-8d4b-67442c1e19ed"
-    },
-    {
-     "chain": "Walmart",
-     "store_name": "Aurora Supercenter",
-     "store_number": "92",
-     "street": "3020 S Elliott Ave",
-     "city": "Aurora",
-     "state": "MO",
-     "zip": "65605",
-     "phone": "(417) 678-5800",
-     "opening_hours": "Mon-Sun 06:00-23:00",
-     "store_page": "https://www.walmart.com/store/92-aurora-mo",
-     "latitude": 36.946462,
-     "longitude": -93.714993,
-     "overture_id": "72e5b77f-e71d-4303-9f76-7fed55278439"
-    },
-    {
-     "chain": "Walmart",
      "store_name": "Walmart",
-     "store_number": "2041",
-     "street": "709 S Broadway",
-     "city": "Pennsville",
-     "state": "NJ",
-     "zip": "08070",
-     "phone": "(856) 935-8200",
+     "store_number": "1755",
+     "street": "4625 Redwood Dr",
+     "city": "Rohnert Park",
+     "state": "CA",
+     "zip": "94928",
+     "phone": "(707) 586-3717",
      "opening_hours": null,
-     "store_page": "https://www.walmart.com/store/2041",
-     "latitude": 39.612052,
-     "longitude": -75.504742,
-     "overture_id": "eefdd792-04dd-4196-87df-9d3f6599d635"
+     "store_page": "https://www.walmart.com/store/1755",
+     "latitude": 38.36714,
+     "longitude": -122.715886,
+     "overture_id": "be1bf95f-9d0d-443e-b877-15a70cce52e9"
     },
     {
      "chain": "Walmart",
-     "store_name": "Greensburg Supercenter",
-     "store_number": "2059",
-     "street": "2200 Greengate Centre Cir",
-     "city": "Greensburg",
+     "store_name": "Wimauma Supercenter",
+     "store_number": "1203",
+     "street": "4928 State Road 674",
+     "city": "Wimauma",
+     "state": "FL",
+     "zip": "33598",
+     "phone": "(813) 633-1467",
+     "opening_hours": "Mon-Sun 06:00-23:00",
+     "store_page": "https://www.walmart.com/store/1203-wimauma-fl",
+     "latitude": 27.715061,
+     "longitude": -82.332556,
+     "overture_id": "88a56075-056f-4996-a3ab-081f763bec14"
+    },
+    {
+     "chain": "Walmart",
+     "store_name": "Warsaw Supercenter",
+     "store_number": "1304",
+     "street": "2501 Walton Blvd",
+     "city": "Warsaw",
+     "state": "IN",
+     "zip": "46582",
+     "phone": null,
+     "opening_hours": "Mon-Sun 06:00-23:00",
+     "store_page": "https://www.walmart.com/store/1304-warsaw-in",
+     "latitude": 41.271663,
+     "longitude": -85.856573,
+     "overture_id": null
+    },
+    {
+     "chain": "Walmart",
+     "store_name": "Princeton Supercenter",
+     "store_number": "3102",
+     "street": "300 21st Ave N",
+     "city": "Princeton",
+     "state": "MN",
+     "zip": "55371",
+     "phone": "(763) 389-7821",
+     "opening_hours": "Mon-Sun 06:00-23:00",
+     "store_page": "https://www.walmart.com/store/3102-princeton-mn",
+     "latitude": 45.572149,
+     "longitude": -93.602237,
+     "overture_id": "d4619bcb-e960-41cc-b059-c27e6ec6ff26"
+    },
+    {
+     "chain": "Walmart",
+     "store_name": "Ledgewood Supercenter",
+     "store_number": "3912",
+     "street": "461 Rt 10 Suite A100",
+     "city": "Ledgewood",
+     "state": "NJ",
+     "zip": "07852",
+     "phone": "(973) 598-4088",
+     "opening_hours": "Mon-Sun 06:00-23:00",
+     "store_page": "https://www.walmart.com/store/3912-ledgewood-nj",
+     "latitude": 40.873733,
+     "longitude": -74.653334,
+     "overture_id": "637d0f93-5ac6-4488-9ebe-b9af2c5a40b8"
+    },
+    {
+     "chain": "Walmart",
+     "store_name": "East Greenville Supercenter",
+     "store_number": "3810",
+     "street": "620 Gravel Pike",
+     "city": "East Greenville",
      "state": "PA",
-     "zip": "15601",
-     "phone": "(724) 830-2440",
+     "zip": "18041",
+     "phone": "(215) 679-2782",
      "opening_hours": "Mon-Sun 06:00-23:00",
-     "store_page": "https://www.walmart.com/store/2059-greensburg-pa",
-     "latitude": 40.308954,
-     "longitude": -79.581448,
-     "overture_id": "8f3d8670-ebd9-413f-b23d-58cc62e112a1"
+     "store_page": "https://www.walmart.com/store/3810-east-greenville-pa",
+     "latitude": 40.410725,
+     "longitude": -75.510578,
+     "overture_id": "75ac857e-bdfa-418a-b524-597b46c0b74c"
     },
     {
      "chain": "Walmart",
-     "store_name": "Friendswood Supercenter",
-     "store_number": "1062",
-     "street": "150 W El Dorado Blvd",
-     "city": "Friendswood",
+     "store_name": "Fort Worth Anderson Blvd Supercenter",
+     "store_number": "1455",
+     "street": "8401 Anderson Blvd",
+     "city": "Fort Worth",
      "state": "TX",
-     "zip": "77546",
-     "phone": "(281) 480-6134",
-     "opening_hours": "Mon-Sun 06:00-23:00",
-     "store_page": "https://www.walmart.com/store/1062-friendswood-tx",
-     "latitude": 29.551863,
-     "longitude": -95.159213,
-     "overture_id": "e0ec1594-5577-47fc-bedc-eea310b91cf8"
+     "zip": "76120",
+     "phone": "(817) 276-9021",
+     "opening_hours": "Mon 06:00-22:00; Tue-Sun 06:00-23:00",
+     "store_page": "https://www.walmart.com/store/1455-fort-worth-tx",
+     "latitude": 32.764633,
+     "longitude": -97.169316,
+     "overture_id": "8b28300d-bf7f-4c1d-b25f-f0681f312755"
     }
    ]
   },
@@ -20444,7 +20444,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9735
+    "overture_id": 0.976
    },
    "sample_rows": 100,
    "preview": [
@@ -20677,7 +20677,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.8628
+    "overture_id": 0.8661
    },
    "sample_rows": 100,
    "preview": [
@@ -21065,7 +21065,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.7137
+    "overture_id": 0.7291
    },
    "sample_rows": 100,
    "preview": [
@@ -21348,7 +21348,7 @@
     "store_page": 1,
     "latitude": 1,
     "longitude": 1,
-    "overture_id": 0.9596
+    "overture_id": 0.9731
    },
    "sample_rows": 100,
    "preview": [
