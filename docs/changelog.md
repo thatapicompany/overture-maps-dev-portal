@@ -11,6 +11,10 @@ What's changed in the Overture Maps API and in the Overture data it serves, newe
 
 ---
 
+## 2026-12-28 · API: brand_name ignores case and punctuation
+
+- **`brand_name` now ignores case, accents and punctuation.** `mcdonalds`, `MCDONALDS` and `McDonald's` find the same restaurants, and `7 eleven` finds `7-Eleven`. Where Overture stores one brand under more than one spelling, such as `BP` and `bp`, you now get all of them, so some chain counts go up. It still takes the brand's whole name, not a word from it. Works the same around a point and country-wide. See [Brands / Retail Chain](./api-endpoints/places#brands--retail-chain).
+
 ## 2026-12-28 · Docs: caching, and exact brand names
 
 - **New section: [Cache what you fetch](./limits#cache-what-you-fetch).** Every successful request counts towards your allowance, a repeat or a `304 Not Modified` included, so keep answers and reuse them until Overture's next monthly release. Short Python and TypeScript examples, and a tip in [Look up a list of properties](./guides/look-up-a-list-of-properties).
