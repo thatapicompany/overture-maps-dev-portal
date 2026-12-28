@@ -48,8 +48,12 @@ Pagination-Count: 2334
 
 That header is the total number of matching locations — 2,334 Greggs across the UK — so you know how many you're about to pull.
 
-:::tip Pin to the exact brand with `brand_wikidata`
-`brand_name` matches on the brand's name, which is usually exactly what you want. If you need to disambiguate a name shared by more than one company, use **`brand_wikidata`** with the brand's Wikidata QID instead — it matches the precise brand entity rather than a text string. Greggs, for example, is [`Q3403981`](https://www.wikidata.org/wiki/Q3403981).
+:::tip Use the brand's exact name
+`brand_name` matches the brand's name exactly as Overture stores it, capital letters and punctuation included, so `Greggs` works and `greggs` returns nothing. `McDonald's` works and `McDonalds` doesn't. If you're not sure of the spelling, list the brands in an area where the chain trades with [`/places/brands`](../api-endpoints/places-brands) and copy the name from there. To disambiguate a name shared by more than one company, use **`brand_wikidata`** with the brand's Wikidata QID instead: it matches the precise brand entity rather than a text string. Greggs, for example, is [`Q3403981`](https://www.wikidata.org/wiki/Q3403981).
+:::
+
+:::note Not every branch carries the brand
+Overture's brand tag comes from its sources, and for some chains it's missing on part of the estate: a branch may be named after the chain but have no brand, or a cash machine or counter inside the shop may carry another company's brand. If the count looks low for a chain you know well, compare it with a name search in the chain's category, for example `name_prefix=Greggs&categories=bakery`, and merge the two lists by `id`.
 :::
 
 ## Step 2 — Get it as GeoJSON
@@ -80,7 +84,7 @@ Because it's already GeoJSON, most mapping tools will read it with no conversion
 
 ## Step 3 — Pull the whole country
 
-Results are paginated at up to 100 per page (`limit`), with `page` 0-indexed. Drive the loop off the `Pagination-Count` header and collect every feature into one file:
+Results are paginated, with `page` 0-indexed. On a paid plan `limit` goes up to 25,000, so ask for big pages: most chains fit in one or two requests. Drive the loop off the `Pagination-Count` header and collect every feature into one file:
 
 ```javascript
 import { writeFileSync } from "node:fs";
@@ -90,7 +94,7 @@ const params = new URLSearchParams({
   brand_name: "Greggs",
   country: "GB",
   format: "geojson",
-  limit: "100",
+  limit: "25000",
 });
 
 let page = 0;
@@ -114,7 +118,7 @@ writeFileSync(
 console.log(`Saved ${features.length} locations to greggs-uk.geojson`);
 ```
 
-At ~100 per page that's 24 requests for the full 2,334 — a few seconds of work.
+At 25,000 a page the whole of Greggs comes back in a single request. At the default `limit` of 100 it would take two dozen.
 
 ## Step 4 — Put it on a map
 
@@ -171,7 +175,7 @@ L.geoJSON(data).bindPopup((l) => {
 
 ## Tips
 
-- **`brand_name` vs `brand_wikidata`**: `brand_name` is the simple, readable filter; `brand_wikidata` pins to the exact brand entity when a name is ambiguous.
+- **`brand_name` vs `brand_wikidata`**: `brand_name` is the simple, readable filter, matched exactly, case included; `brand_wikidata` pins to the exact brand entity when a name is ambiguous.
 - **Coverage varies by market**: well-mapped countries return a fuller set. The `Pagination-Count` header always tells you the true total for your filter before you pull it.
 - **Pagination**: drive the loop off `Pagination-Count`, not a fixed page count. See [Pagination](/docs/pagination).
 - **Confidence**: add `min_confidence` (default `0.5`) if you want to trade recall for precision on the long tail.

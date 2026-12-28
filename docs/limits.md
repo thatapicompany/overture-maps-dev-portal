@@ -26,7 +26,7 @@ Every response to a key with a monthly limit carries (the demo key has none):
 
 The headers are exposed via CORS, so browser code can read them.
 
-Only successful requests count. Errors (`4xx`/`5xx`), including validation errors, `403`s and `429`s, do not use up your allowance. Every page of a paged result is a request, so to fetch a whole area ask for large pages: see [Pagination](./pagination).
+Only successful requests count. Errors (`4xx`/`5xx`), including validation errors, `403`s and `429`s, do not use up your allowance. Every page of a paged result is a request, so to fetch a whole area ask for large pages: see [Pagination](./pagination). A request counts each time you send it, so asking for the same thing again counts again, and so does a `304 Not Modified`: see [Cache what you fetch](#cache-what-you-fetch).
 
 ## Results per request
 
@@ -100,6 +100,63 @@ export async function get(path: string, params: Record<string, string>, attempts
 ```
 
 To slow down before you reach a limit, watch `X-RateLimit-Remaining` within the minute and `X-Quota-Remaining` across the month.
+
+## Cache what you fetch
+
+Overture publishes new data about once a month, so the same request returns the same answer until the next release. Every successful request counts towards your allowance, a repeat included, so keep what you fetch and reuse it instead of asking again. This matters most when your app looks something up each time a user opens a page, or when a job re-runs over the same list.
+
+Key the cache on the full request: path plus parameters, in a fixed order. Round `lat` and `lng` to 5 decimal places (about a metre) first, so the same spot always makes the same request.
+
+Python, a small cache on disk that keeps answers for 30 days:
+
+```python
+import hashlib
+import json
+import pathlib
+import time
+
+import requests
+
+API = "https://api.overturemapsapi.com"
+HEADERS = {"x-api-key": "YOUR_API_KEY"}
+CACHE = pathlib.Path(".overture-cache")
+MAX_AGE = 30 * 24 * 3600  # Overture releases new data about once a month
+
+
+def get_cached(path: str, params: dict) -> dict | list:
+    key = hashlib.sha256(f"{path}?{sorted(params.items())}".encode()).hexdigest()
+    file = CACHE / f"{key}.json"
+    if file.exists() and time.time() - file.stat().st_mtime < MAX_AGE:
+        return json.loads(file.read_text())
+    resp = requests.get(f"{API}{path}", headers=HEADERS, params=params, timeout=120)
+    resp.raise_for_status()
+    CACHE.mkdir(exist_ok=True)
+    file.write_text(resp.text)
+    return resp.json()
+
+
+building = get_cached("/buildings", {"lat": round(51.5007123, 5), "lng": round(-0.1246018, 5), "radius": 150})
+```
+
+TypeScript, in memory for the life of the process (put the same idea in Redis or your database for a server that restarts):
+
+```typescript
+const API = "https://api.overturemapsapi.com";
+const HEADERS = { "x-api-key": "YOUR_API_KEY" };
+const cache = new Map<string, unknown>();
+
+export async function getCached(path: string, params: Record<string, string>): Promise<unknown> {
+  const url = `${API}${path}?${new URLSearchParams(Object.entries(params).sort())}`;
+  if (cache.has(url)) return cache.get(url);
+  const res = await fetch(url, { headers: HEADERS });
+  if (!res.ok) throw new Error(`Request failed: ${res.status} ${await res.text()}`);
+  const data = await res.json();
+  cache.set(url, data);
+  return data;
+}
+```
+
+Responses also carry an `ETag`. Sending it back in `If-None-Match` gets a `304 Not Modified` with no body, which saves bandwidth but still counts as a request, so a cache that answers without calling the API is what saves your allowance.
 
 ## Country-level place queries
 
