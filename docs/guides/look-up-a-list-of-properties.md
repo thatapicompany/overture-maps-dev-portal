@@ -190,6 +190,7 @@ Read `address_metres` the same way. A few metres is the property's own address; 
 - **It asks once, with a wide circle.** Only buildings that fit wholly inside the circle come back, so a tight radius can miss the building you are standing in. At 150 metres one request is enough for most buildings. For a very large one, such as a warehouse or a shopping centre, raise `radius` in `find_building`.
 - **It never repeats a row.** Each result is saved as it arrives. Run the same command again after adding rows, or after a break in your connection, and it looks up only the ones that are missing.
 - **It waits at the per-minute limit** and carries on. At the monthly limit it stops with an error, and what it has saved stays saved.
+- **Keep the answers in your own app too.** If your app looks a property up each time someone opens it, store the result against the property and reuse it. Buildings and addresses change with Overture's monthly release, and every repeat counts as a request. See [Cache what you fetch](../limits#cache-what-you-fetch).
 
 | Properties a month | Requests | Plan |
 | --- | --- | --- |
