@@ -11,6 +11,10 @@ What's changed in the Overture Maps API and in the Overture data it serves, newe
 
 ---
 
+## 2026-12-29 · API: has_contact skips blank values
+
+- **`has_contact` now returns only places with a real value.** Overture lists some places with a website field that's there but blank, and `has_contact=website` used to include them. It now leaves them out, so some counts go down slightly, most of all in Great Britain. The same rule applies to `phone`, `email` and `social`. There's nothing to change in your code. See [Places](./api-endpoints/places).
+
 ## 2026-12-28 · API: brand_name ignores case and punctuation
 
 - **`brand_name` now ignores case, accents and punctuation.** `mcdonalds`, `MCDONALDS` and `McDonald's` find the same restaurants, and `7 eleven` finds `7-Eleven`. Where Overture stores one brand under more than one spelling, such as `BP` and `bp`, you now get all of them, so some chain counts go up. It still takes the brand's whole name, not a word from it. Works the same around a point and country-wide. See [Brands / Retail Chain](./api-endpoints/places#brands--retail-chain).
