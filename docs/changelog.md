@@ -55,6 +55,19 @@ What's changed in the Overture Maps API and in the Overture data it serves, newe
 
 - **`name_prefix` matches more of what people type.** Around a point, names written with punctuation (`marios` finds Mario's) or with the words in a different order (`park ho` finds Hotel Park) now match, and the last word only has to start one. The closest matches still come first. See [Places](./api-endpoints/places).
 
+## 2026-12-16 · Data - Overture `2026-12-16.0` (schema v2.1.0)
+
+- **Places up 9.66% to 99.0M.** The growth is led by Foursquare, after Overture replaced its Foursquare ingest filter with a quality scorecard. Meta grew to 62.97M places, Uberall to 552,612 and PinMeTo to 161,339. Expect more results from [`/places`](./api-endpoints/places) for the same search, so check any `limit` you rely on to fetch a whole area.
+- **`operating_status`:** `open` grew 1.20% to 29.0M.
+- **Buildings up 0.04% to 2.545bn**, and building parts up 2.18% to 4.77M. Applies to [`/buildings`](./api-endpoints/buildings) and [`/places/buildings`](./api-endpoints/places-buildings).
+- **Addresses (still alpha upstream):** total up 0.01% to 475.3M. Address IDs churned by 0.11%. See [`/addresses`](./api-endpoints/addresses).
+- **Base:** `infrastructure` +0.69%, `land` +1.14%, `water` +0.70%, `land_use` +0.71%, `land_cover` and `bathymetry` unchanged. The OSM cut-off is 2026-12-04. See [`/base`](./api-endpoints/base).
+- **Divisions are unchanged.** Overture re-promoted the November data.
+- **Transportation:** road length is up 259,925 km (+0.28%) and TomTom segments are up 2.55%. GERS churn is 0.75% for connectors and 0.86% for segments. See [`/transportation`](./api-endpoints/transportation).
+- **Schema v2.1.0 reorders `bbox` in Overture's own files** to `xmin, ymin, xmax, ymax`. Field names and values are the same. It only matters if you also read Overture's files directly and take `bbox` by position.
+- **In the API since 25 December 2026** for places and buildings.
+- Full upstream notes: [Overture 2026-12-16 release](https://docs.overturemaps.org/blog/2026/12/16/release-notes/).
+
 ## 2026-11-27 · API — Opening hours
 
 - **Opening hours on places.** `/places` and `/places/buildings` now return `ext_opening_hours` for about 1.8 million places, mostly branches of chains, in OpenStreetMap's opening hours syntax. It is on every plan with no parameter needed, and absent when the hours are not known. Hours are the ones each business publishes, from the open All The Places project (CC0), refreshed monthly. See [Opening hours](./opening-hours).
